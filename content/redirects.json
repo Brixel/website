@@ -1,0 +1,1295 @@
+{
+	"redirects": [
+		{
+			"from": "/makerday-2026",
+			"to": "/posts/makerday-2026/",
+			"status": 301
+		},
+		{
+			"from": "/soldeerkit-autoloze-zondag",
+			"to": "/posts/soldeerkit-autoloze-zondag/",
+			"status": 301
+		},
+		{
+			"from": "/secret-santa-2023",
+			"to": "/posts/secret-santa-2023/",
+			"status": 301
+		},
+		{
+			"from": "/secret-santa-2021",
+			"to": "/posts/secret-santa-2021/",
+			"status": 301
+		},
+		{
+			"from": "/secret-santa-2020",
+			"to": "/posts/secret-santa-2020/",
+			"status": 301
+		},
+		{
+			"from": "/secret-santa-2019",
+			"to": "/posts/secret-santa-2019/",
+			"status": 301
+		},
+		{
+			"from": "/opendeurdag-2025",
+			"to": "/posts/opendeurdag-2025/",
+			"status": 301
+		},
+		{
+			"from": "/autloze-zondag-2025",
+			"to": "/posts/autloze-zondag-2025/",
+			"status": 301
+		},
+		{
+			"from": "/purrchestrion",
+			"to": "/posts/purrchestrion/",
+			"status": 301
+		},
+		{
+			"from": "/diy-ambient-led-kader",
+			"to": "/posts/diy-ambient-led-kader/",
+			"status": 301
+		},
+		{
+			"from": "/fri3d-camp-2024-en-opendeurdag",
+			"to": "/posts/fri3d-camp-2024-en-opendeurdag/",
+			"status": 301
+		},
+		{
+			"from": "/minipops-drumcomputer",
+			"to": "/posts/minipops-drumcomputer/",
+			"status": 301
+		},
+		{
+			"from": "/opendeurdag-2023",
+			"to": "/posts/opendeurdag-2023/",
+			"status": 301
+		},
+		{
+			"from": "/opendeurdag-2022",
+			"to": "/posts/opendeurdag-2022/",
+			"status": 301
+		},
+		{
+			"from": "/we-zijn-weer-open",
+			"to": "/posts/we-zijn-weer-open/",
+			"status": 301
+		},
+		{
+			"from": "/kamelenrace2",
+			"to": "/posts/kamelenrace2/",
+			"status": 301
+		},
+		{
+			"from": "/brixel-gesloten-tot-en-met-3-april",
+			"to": "/posts/brixel-gesloten-tot-en-met-3-april/",
+			"status": 301
+		},
+		{
+			"from": "/onze-secret-santa-inzending-wint-publieksprijs",
+			"to": "/posts/onze-secret-santa-inzending-wint-publieksprijs/",
+			"status": 301
+		},
+		{
+			"from": "/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace",
+			"to": "/posts/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace/",
+			"status": 301
+		},
+		{
+			"from": "/links-master-sword",
+			"to": "/posts/links-master-sword/",
+			"status": 301
+		},
+		{
+			"from": "/c64-recap-and-ram-replacement",
+			"to": "/posts/c64-recap-and-ram-replacement/",
+			"status": 301
+		},
+		{
+			"from": "/quiz-knoppen",
+			"to": "/posts/quiz-knoppen/",
+			"status": 301
+		},
+		{
+			"from": "/buster-sword",
+			"to": "/posts/buster-sword/",
+			"status": 301
+		},
+		{
+			"from": "/udmx-blinkenleds",
+			"to": "/posts/udmx-blinkenleds/",
+			"status": 301
+		},
+		{
+			"from": "/android-game-cheater",
+			"to": "/posts/android-game-cheater/",
+			"status": 301
+		},
+		{
+			"from": "/64pibreadbin",
+			"to": "/posts/64pibreadbin/",
+			"status": 301
+		},
+		{
+			"from": "/gehaakte-pannenlappen",
+			"to": "/posts/gehaakte-pannenlappen/",
+			"status": 301
+		},
+		{
+			"from": "/dungeon-tiles",
+			"to": "/posts/dungeon-tiles/",
+			"status": 301
+		},
+		{
+			"from": "/pixel-portal",
+			"to": "/posts/pixel-portal/",
+			"status": 301
+		},
+		{
+			"from": "/opendeurdag-2019",
+			"to": "/posts/opendeurdag-2019/",
+			"status": 301
+		},
+		{
+			"from": "/esp32-apparatenteller",
+			"to": "/posts/esp32-apparatenteller/",
+			"status": 301
+		},
+		{
+			"from": "/revenge-arcadekast",
+			"to": "/posts/revenge-arcadekast/",
+			"status": 301
+		},
+		{
+			"from": "/custom-ps4-controller-2",
+			"to": "/posts/custom-ps4-controller-2/",
+			"status": 301
+		},
+		{
+			"from": "/custom-ps4-controller-project-afgelopen",
+			"to": "/posts/custom-ps4-controller-project-afgelopen/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-23-07-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-23-07-2019/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-22-05-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-22-05-2019/",
+			"status": 301
+		},
+		{
+			"from": "/soft-circuits-workshop",
+			"to": "/posts/soft-circuits-workshop/",
+			"status": 301
+		},
+		{
+			"from": "/soft-circuits",
+			"to": "/posts/soft-circuits/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-17-04-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-17-04-2019/",
+			"status": 301
+		},
+		{
+			"from": "/makerfaire-gent",
+			"to": "/posts/makerfaire-gent/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-08-04-2019-2",
+			"to": "/posts/bestaande-controller-aanpassen-update-08-04-2019-2/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-08-04-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-08-04-2019/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-04-04-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-04-04-2019/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-03-04-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-03-04-2019/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-27-03-2019",
+			"to": "/posts/bestaande-controller-aanpassen-update-27-03-2019/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-4",
+			"to": "/posts/bestaande-controller-aanpassen-update-4/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-3",
+			"to": "/posts/bestaande-controller-aanpassen-update-3/",
+			"status": 301
+		},
+		{
+			"from": "/geocache-online",
+			"to": "/posts/geocache-online/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update-2",
+			"to": "/posts/bestaande-controller-aanpassen-update-2/",
+			"status": 301
+		},
+		{
+			"from": "/bestaande-controller-aanpassen-update",
+			"to": "/posts/bestaande-controller-aanpassen-update/",
+			"status": 301
+		},
+		{
+			"from": "/gimx-update-4",
+			"to": "/posts/gimx-update-4/",
+			"status": 301
+		},
+		{
+			"from": "/inktvisjes-voor-couveuse-kindjes",
+			"to": "/posts/inktvisjes-voor-couveuse-kindjes/",
+			"status": 301
+		},
+		{
+			"from": "/gimx-update-3",
+			"to": "/posts/gimx-update-3/",
+			"status": 301
+		},
+		{
+			"from": "/2287",
+			"to": "/posts/gimx-update-2/",
+			"status": 301
+		},
+		{
+			"from": "/optie-2-voortgang",
+			"to": "/posts/optie-2-voortgang/",
+			"status": 301
+		},
+		{
+			"from": "/custom-ps4-controller",
+			"to": "/posts/custom-ps4-controller/",
+			"status": 301
+		},
+		{
+			"from": "/eerste-overzicht",
+			"to": "/posts/eerste-overzicht/",
+			"status": 301
+		},
+		{
+			"from": "/secret-santa-2018",
+			"to": "/posts/secret-santa-2018/",
+			"status": 301
+		},
+		{
+			"from": "/muis-tom",
+			"to": "/posts/muis-tom/",
+			"status": 301
+		},
+		{
+			"from": "/secret-santa",
+			"to": "/posts/secret-santa/",
+			"status": 301
+		},
+		{
+			"from": "/powertool-racer-the-drag-queen",
+			"to": "/posts/powertool-racer-the-drag-queen/",
+			"status": 301
+		},
+		{
+			"from": "/hack-week-end-december-2018",
+			"to": "/posts/hack-week-end-december-2018/",
+			"status": 301
+		},
+		{
+			"from": "/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018",
+			"to": "/posts/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018/",
+			"status": 301
+		},
+		{
+			"from": "/yuri-gagarin-space-suit",
+			"to": "/posts/yuri-gagarin-space-suit/",
+			"status": 301
+		},
+		{
+			"from": "/barcode-hunt",
+			"to": "/posts/barcode-hunt/",
+			"status": 301
+		},
+		{
+			"from": "/paashaasrace",
+			"to": "/posts/paashaasrace/",
+			"status": 301
+		},
+		{
+			"from": "/focus-spel",
+			"to": "/posts/focus-spel/",
+			"status": 301
+		},
+		{
+			"from": "/led-tekeningen",
+			"to": "/posts/led-tekeningen/",
+			"status": 301
+		},
+		{
+			"from": "/buster-de-robot",
+			"to": "/posts/buster-de-robot/",
+			"status": 301
+		},
+		{
+			"from": "/mini-b",
+			"to": "/posts/mini-b/",
+			"status": 301
+		},
+		{
+			"from": "/ludolph-the-led-nosed-reindeer",
+			"to": "/posts/ludolph-the-led-nosed-reindeer/",
+			"status": 301
+		},
+		{
+			"from": "/harry-plotter",
+			"to": "/posts/harry-plotter/",
+			"status": 301
+		},
+		{
+			"from": "/de-tweetende-koffiepot",
+			"to": "/posts/de-tweetende-koffiepot/",
+			"status": 301
+		},
+		{
+			"from": "/tandenborstelrobots",
+			"to": "/posts/tandenborstelrobots/",
+			"status": 301
+		},
+		{
+			"from": "/flesraketten",
+			"to": "/posts/flesraketten/",
+			"status": 301
+		},
+		{
+			"from": "/spionnenspel",
+			"to": "/posts/spionnenspel/",
+			"status": 301
+		},
+		{
+			"from": "/aurora",
+			"to": "/posts/aurora/",
+			"status": 301
+		},
+		{
+			"from": "/arcaduino",
+			"to": "/posts/arcaduino/",
+			"status": 301
+		},
+		{
+			"from": "/3d-geprinte-portal-turret",
+			"to": "/posts/3d-geprinte-portal-turret/",
+			"status": 301
+		},
+		{
+			"from": "/3d-geprinte-pokebal",
+			"to": "/posts/3d-geprinte-pokebal/",
+			"status": 301
+		},
+		{
+			"from": "/3d-geprinte-schaakset",
+			"to": "/posts/3d-geprinte-schaakset/",
+			"status": 301
+		},
+		{
+			"from": "/3d-geprinte-grondbevochtiger",
+			"to": "/posts/3d-geprinte-grondbevochtiger/",
+			"status": 301
+		},
+		{
+			"from": "/3d-allen-key",
+			"to": "/posts/3d-allen-key/",
+			"status": 301
+		},
+		{
+			"from": "/projecten/ps4-controller-blog",
+			"to": "/ps4-controller-blog/",
+			"status": 301
+		},
+		{
+			"from": "/feed",
+			"to": "/rss.xml",
+			"status": 301
+		}
+	],
+	"manifest": [
+		{
+			"slug": "makerday-2026",
+			"kind": "post",
+			"oldUrl": "/makerday-2026/",
+			"newUrl": "/posts/makerday-2026/",
+			"title": "Makerday 2026",
+			"date": "2026-10-10T14:39:17"
+		},
+		{
+			"slug": "soldeerkit-autoloze-zondag",
+			"kind": "post",
+			"oldUrl": "/soldeerkit-autoloze-zondag/",
+			"newUrl": "/posts/soldeerkit-autoloze-zondag/",
+			"title": "Soldeerkit autoloze zondag",
+			"date": "2025-08-28T11:57:16"
+		},
+		{
+			"slug": "secret-santa-2023",
+			"kind": "post",
+			"oldUrl": "/secret-santa-2023/",
+			"newUrl": "/posts/secret-santa-2023/",
+			"title": "Secret santa 2023",
+			"date": "2025-08-28T11:52:21"
+		},
+		{
+			"slug": "secret-santa-2021",
+			"kind": "post",
+			"oldUrl": "/secret-santa-2021/",
+			"newUrl": "/posts/secret-santa-2021/",
+			"title": "Secret santa 2021",
+			"date": "2025-08-28T11:46:11"
+		},
+		{
+			"slug": "secret-santa-2020",
+			"kind": "post",
+			"oldUrl": "/secret-santa-2020/",
+			"newUrl": "/posts/secret-santa-2020/",
+			"title": "Secret santa 2020",
+			"date": "2025-08-28T11:38:40"
+		},
+		{
+			"slug": "secret-santa-2019",
+			"kind": "post",
+			"oldUrl": "/secret-santa-2019/",
+			"newUrl": "/posts/secret-santa-2019/",
+			"title": "Secret santa 2019",
+			"date": "2025-08-28T11:22:31"
+		},
+		{
+			"slug": "opendeurdag-2025",
+			"kind": "post",
+			"oldUrl": "/opendeurdag-2025/",
+			"newUrl": "/posts/opendeurdag-2025/",
+			"title": "Opendeurdag 2025",
+			"date": "2025-08-28T09:48:18"
+		},
+		{
+			"slug": "autloze-zondag-2025",
+			"kind": "post",
+			"oldUrl": "/autloze-zondag-2025/",
+			"newUrl": "/posts/autloze-zondag-2025/",
+			"title": "Autloze zondag 2025",
+			"date": "2025-08-28T09:45:23"
+		},
+		{
+			"slug": "purrchestrion",
+			"kind": "post",
+			"oldUrl": "/purrchestrion/",
+			"newUrl": "/posts/purrchestrion/",
+			"title": "purrChestrion",
+			"date": "2025-08-26T15:28:28"
+		},
+		{
+			"slug": "diy-ambient-led-kader",
+			"kind": "post",
+			"oldUrl": "/diy-ambient-led-kader/",
+			"newUrl": "/posts/diy-ambient-led-kader/",
+			"title": "DIY ambient led-kader",
+			"date": "2025-08-08T19:26:06"
+		},
+		{
+			"slug": "fri3d-camp-2024-en-opendeurdag",
+			"kind": "post",
+			"oldUrl": "/fri3d-camp-2024-en-opendeurdag/",
+			"newUrl": "/posts/fri3d-camp-2024-en-opendeurdag/",
+			"title": "Fri3d Camp 2024 en opendeurdag",
+			"date": "2024-08-13T21:16:54"
+		},
+		{
+			"slug": "minipops-drumcomputer",
+			"kind": "post",
+			"oldUrl": "/minipops-drumcomputer/",
+			"newUrl": "/posts/minipops-drumcomputer/",
+			"title": "MiniPops drumcomputer",
+			"date": "2023-09-09T17:08:14"
+		},
+		{
+			"slug": "opendeurdag-2023",
+			"kind": "post",
+			"oldUrl": "/opendeurdag-2023/",
+			"newUrl": "/posts/opendeurdag-2023/",
+			"title": "Opendeurdag 2023",
+			"date": "2023-07-22T14:44:58"
+		},
+		{
+			"slug": "opendeurdag-2022",
+			"kind": "post",
+			"oldUrl": "/opendeurdag-2022/",
+			"newUrl": "/posts/opendeurdag-2022/",
+			"title": "Opendeurdag 2022",
+			"date": "2022-08-16T17:58:38"
+		},
+		{
+			"slug": "we-zijn-weer-open",
+			"kind": "post",
+			"oldUrl": "/we-zijn-weer-open/",
+			"newUrl": "/posts/we-zijn-weer-open/",
+			"title": "We zijn weer open!",
+			"date": "2021-08-27T09:31:29"
+		},
+		{
+			"slug": "kamelenrace2",
+			"kind": "post",
+			"oldUrl": "/kamelenrace2/",
+			"newUrl": "/posts/kamelenrace2/",
+			"title": "kamelenrace spel",
+			"date": "2021-08-27T06:56:35"
+		},
+		{
+			"slug": "brixel-gesloten-tot-en-met-3-april",
+			"kind": "post",
+			"oldUrl": "/brixel-gesloten-tot-en-met-3-april/",
+			"newUrl": "/posts/brixel-gesloten-tot-en-met-3-april/",
+			"title": "Brixel gesloten tot en met 3 april.",
+			"date": "2020-03-13T09:15:41"
+		},
+		{
+			"slug": "onze-secret-santa-inzending-wint-publieksprijs",
+			"kind": "post",
+			"oldUrl": "/onze-secret-santa-inzending-wint-publieksprijs/",
+			"newUrl": "/posts/onze-secret-santa-inzending-wint-publieksprijs/",
+			"title": "Onze secret santa inzending wint publieksprijs",
+			"date": "2020-01-08T10:48:39"
+		},
+		{
+			"slug": "brixel-helpt-team-scheire-tijdens-de-warmste-makerspace",
+			"kind": "post",
+			"oldUrl": "/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace/",
+			"newUrl": "/posts/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace/",
+			"title": "Brixel helpt Team Scheire tijdens de warmste makerspace",
+			"date": "2019-12-11T23:30:43"
+		},
+		{
+			"slug": "links-master-sword",
+			"kind": "post",
+			"oldUrl": "/links-master-sword/",
+			"newUrl": "/posts/links-master-sword/",
+			"title": "Link&#8217;s master sword",
+			"date": "2019-11-02T18:20:21"
+		},
+		{
+			"slug": "c64-recap-and-ram-replacement",
+			"kind": "post",
+			"oldUrl": "/c64-recap-and-ram-replacement/",
+			"newUrl": "/posts/c64-recap-and-ram-replacement/",
+			"title": "c64 recap and ram replacement",
+			"date": "2019-11-02T18:06:45"
+		},
+		{
+			"slug": "quiz-knoppen",
+			"kind": "post",
+			"oldUrl": "/quiz-knoppen/",
+			"newUrl": "/posts/quiz-knoppen/",
+			"title": "Quiz knoppen",
+			"date": "2019-11-02T17:56:43"
+		},
+		{
+			"slug": "buster-sword",
+			"kind": "post",
+			"oldUrl": "/buster-sword/",
+			"newUrl": "/posts/buster-sword/",
+			"title": "Buster Sword",
+			"date": "2019-11-02T17:47:36"
+		},
+		{
+			"slug": "udmx-blinkenleds",
+			"kind": "post",
+			"oldUrl": "/udmx-blinkenleds/",
+			"newUrl": "/posts/udmx-blinkenleds/",
+			"title": "uDMX Blinkenleds",
+			"date": "2019-11-02T17:04:13"
+		},
+		{
+			"slug": "android-game-cheater",
+			"kind": "post",
+			"oldUrl": "/android-game-cheater/",
+			"newUrl": "/posts/android-game-cheater/",
+			"title": "Android Game Cheater",
+			"date": "2019-11-02T16:53:55"
+		},
+		{
+			"slug": "64pibreadbin",
+			"kind": "post",
+			"oldUrl": "/64pibreadbin/",
+			"newUrl": "/posts/64pibreadbin/",
+			"title": "64pi Breadbin",
+			"date": "2019-11-02T16:38:49"
+		},
+		{
+			"slug": "gehaakte-pannenlappen",
+			"kind": "post",
+			"oldUrl": "/gehaakte-pannenlappen/",
+			"newUrl": "/posts/gehaakte-pannenlappen/",
+			"title": "Gehaakte pannenlappen",
+			"date": "2019-11-02T16:06:16"
+		},
+		{
+			"slug": "dungeon-tiles",
+			"kind": "post",
+			"oldUrl": "/dungeon-tiles/",
+			"newUrl": "/posts/dungeon-tiles/",
+			"title": "Dungeon Tiles",
+			"date": "2019-11-02T16:00:47"
+		},
+		{
+			"slug": "pixel-portal",
+			"kind": "post",
+			"oldUrl": "/pixel-portal/",
+			"newUrl": "/posts/pixel-portal/",
+			"title": "Pixel Portal",
+			"date": "2019-10-31T15:30:03"
+		},
+		{
+			"slug": "opendeurdag-2019",
+			"kind": "post",
+			"oldUrl": "/opendeurdag-2019/",
+			"newUrl": "/posts/opendeurdag-2019/",
+			"title": "Opendeurdag 2019",
+			"date": "2019-09-17T08:15:47"
+		},
+		{
+			"slug": "esp32-apparatenteller",
+			"kind": "post",
+			"oldUrl": "/esp32-apparatenteller/",
+			"newUrl": "/posts/esp32-apparatenteller/",
+			"title": "ESP32 Apparatenteller",
+			"date": "2019-07-25T09:21:18"
+		},
+		{
+			"slug": "revenge-arcadekast",
+			"kind": "post",
+			"oldUrl": "/revenge-arcadekast/",
+			"newUrl": "/posts/revenge-arcadekast/",
+			"title": "Revenge arcadekast",
+			"date": "2019-07-25T08:47:14"
+		},
+		{
+			"slug": "custom-ps4-controller-2",
+			"kind": "post",
+			"oldUrl": "/custom-ps4-controller-2/",
+			"newUrl": "/posts/custom-ps4-controller-2/",
+			"title": "Custom PS4 controller",
+			"date": "2019-07-23T12:52:05"
+		},
+		{
+			"slug": "custom-ps4-controller-project-afgelopen",
+			"kind": "post",
+			"oldUrl": "/custom-ps4-controller-project-afgelopen/",
+			"newUrl": "/posts/custom-ps4-controller-project-afgelopen/",
+			"title": "Custom PS4 controller project afgelopen.",
+			"date": "2019-07-23T12:39:35"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-23-07-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-23-07-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-23-07-2019/",
+			"title": "bestaande controller aanpassen update 23/07/2019",
+			"date": "2019-07-23T12:29:54"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-22-05-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-22-05-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-22-05-2019/",
+			"title": "bestaande controller aanpassen update 22/05/2019",
+			"date": "2019-05-22T07:22:48"
+		},
+		{
+			"slug": "soft-circuits-workshop",
+			"kind": "post",
+			"oldUrl": "/soft-circuits-workshop/",
+			"newUrl": "/posts/soft-circuits-workshop/",
+			"title": "Soft Circuits workshop",
+			"date": "2019-05-13T07:06:04"
+		},
+		{
+			"slug": "soft-circuits",
+			"kind": "post",
+			"oldUrl": "/soft-circuits/",
+			"newUrl": "/posts/soft-circuits/",
+			"title": "Soft Circuits",
+			"date": "2019-05-13T06:59:58"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-17-04-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-17-04-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-17-04-2019/",
+			"title": "bestaande controller aanpassen update 17/04/2019",
+			"date": "2019-04-17T16:50:30"
+		},
+		{
+			"slug": "makerfaire-gent",
+			"kind": "post",
+			"oldUrl": "/makerfaire-gent/",
+			"newUrl": "/posts/makerfaire-gent/",
+			"title": "Makerfaire Gent",
+			"date": "2019-04-10T17:09:22"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-08-04-2019-2",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-08-04-2019-2/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-08-04-2019-2/",
+			"title": "bestaande controller aanpassen update 08/04/2019-2",
+			"date": "2019-04-08T18:12:37"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-08-04-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-08-04-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-08-04-2019/",
+			"title": "bestaande controller aanpassen update 07/04/2019",
+			"date": "2019-04-08T12:13:40"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-04-04-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-04-04-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-04-04-2019/",
+			"title": "bestaande controller aanpassen update 04/04/2019",
+			"date": "2019-04-04T08:24:37"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-03-04-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-03-04-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-03-04-2019/",
+			"title": "bestaande controller aanpassen update 03/04/2019",
+			"date": "2019-04-03T12:46:45"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-27-03-2019",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-27-03-2019/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-27-03-2019/",
+			"title": "bestaande controller aanpassen update 27/03/2019",
+			"date": "2019-03-27T07:51:43"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-4",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-4/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-4/",
+			"title": "bestaande controller aanpassen update",
+			"date": "2019-03-20T20:49:48"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-3",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-3/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-3/",
+			"title": "bestaande controller aanpassen update",
+			"date": "2019-03-13T10:09:58"
+		},
+		{
+			"slug": "geocache-online",
+			"kind": "post",
+			"oldUrl": "/geocache-online/",
+			"newUrl": "/posts/geocache-online/",
+			"title": "Geocache online",
+			"date": "2019-03-13T10:05:41"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update-2",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update-2/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update-2/",
+			"title": "bestaande controller aanpassen update",
+			"date": "2019-03-04T15:43:55"
+		},
+		{
+			"slug": "bestaande-controller-aanpassen-update",
+			"kind": "post",
+			"oldUrl": "/bestaande-controller-aanpassen-update/",
+			"newUrl": "/posts/bestaande-controller-aanpassen-update/",
+			"title": "bestaande controller aanpassen update",
+			"date": "2019-02-19T12:33:18"
+		},
+		{
+			"slug": "gimx-update-4",
+			"kind": "post",
+			"oldUrl": "/gimx-update-4/",
+			"newUrl": "/posts/gimx-update-4/",
+			"title": "gimx update #4",
+			"date": "2019-02-04T14:47:54"
+		},
+		{
+			"slug": "inktvisjes-voor-couveuse-kindjes",
+			"kind": "post",
+			"oldUrl": "/inktvisjes-voor-couveuse-kindjes/",
+			"newUrl": "/posts/inktvisjes-voor-couveuse-kindjes/",
+			"title": "Inktvisjes voor couveuse kindjes",
+			"date": "2019-01-31T08:44:42"
+		},
+		{
+			"slug": "gimx-update-3",
+			"kind": "post",
+			"oldUrl": "/gimx-update-3/",
+			"newUrl": "/posts/gimx-update-3/",
+			"title": "gimx update #3",
+			"date": "2019-01-25T21:58:44"
+		},
+		{
+			"slug": "gimx-update-2",
+			"kind": "post",
+			"oldUrl": "/2287/",
+			"newUrl": "/posts/gimx-update-2/",
+			"title": "Gimx update #2",
+			"date": "2019-01-24T22:04:15"
+		},
+		{
+			"slug": "optie-2-voortgang",
+			"kind": "post",
+			"oldUrl": "/optie-2-voortgang/",
+			"newUrl": "/posts/optie-2-voortgang/",
+			"title": "Optie 2 voortgang",
+			"date": "2019-01-22T13:55:49"
+		},
+		{
+			"slug": "custom-ps4-controller",
+			"kind": "post",
+			"oldUrl": "/custom-ps4-controller/",
+			"newUrl": "/posts/custom-ps4-controller/",
+			"title": "Custom PS4 controller",
+			"date": "2019-01-22T13:48:41"
+		},
+		{
+			"slug": "eerste-overzicht",
+			"kind": "post",
+			"oldUrl": "/eerste-overzicht/",
+			"newUrl": "/posts/eerste-overzicht/",
+			"title": "Eerste overzicht",
+			"date": "2019-01-16T09:02:46"
+		},
+		{
+			"slug": "secret-santa-2018",
+			"kind": "post",
+			"oldUrl": "/secret-santa-2018/",
+			"newUrl": "/posts/secret-santa-2018/",
+			"title": "Secret santa 2018",
+			"date": "2019-01-07T09:00:22"
+		},
+		{
+			"slug": "muis-tom",
+			"kind": "post",
+			"oldUrl": "/muis-tom/",
+			"newUrl": "/posts/muis-tom/",
+			"title": "Aangepaste computermuis van Tom",
+			"date": "2018-12-16T20:04:11"
+		},
+		{
+			"slug": "secret-santa",
+			"kind": "post",
+			"oldUrl": "/secret-santa/",
+			"newUrl": "/posts/secret-santa/",
+			"title": "Secret Santa",
+			"date": "2018-12-03T22:17:01"
+		},
+		{
+			"slug": "powertool-racer-the-drag-queen",
+			"kind": "post",
+			"oldUrl": "/powertool-racer-the-drag-queen/",
+			"newUrl": "/posts/powertool-racer-the-drag-queen/",
+			"title": "Powertool racer: &#8216;the drag queen&#8217;",
+			"date": "2018-11-27T13:47:30"
+		},
+		{
+			"slug": "hack-week-end-december-2018",
+			"kind": "post",
+			"oldUrl": "/hack-week-end-december-2018/",
+			"newUrl": "/posts/hack-week-end-december-2018/",
+			"title": "Hack week-end December 2018",
+			"date": "2018-11-27T13:09:19"
+		},
+		{
+			"slug": "brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018",
+			"kind": "post",
+			"oldUrl": "/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018/",
+			"newUrl": "/posts/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018/",
+			"title": "Brixel nam deel aan het BK Powertool Dragracing 2018",
+			"date": "2018-11-26T13:35:12"
+		},
+		{
+			"slug": "yuri-gagarin-space-suit",
+			"kind": "post",
+			"oldUrl": "/yuri-gagarin-space-suit/",
+			"newUrl": "/posts/yuri-gagarin-space-suit/",
+			"title": "Yuri Gagarin space suit",
+			"date": "2018-11-14T10:50:43"
+		},
+		{
+			"slug": "barcode-hunt",
+			"kind": "post",
+			"oldUrl": "/barcode-hunt/",
+			"newUrl": "/posts/barcode-hunt/",
+			"title": "Barcode hunt",
+			"date": "2018-11-07T19:46:21"
+		},
+		{
+			"slug": "paashaasrace",
+			"kind": "post",
+			"oldUrl": "/paashaasrace/",
+			"newUrl": "/posts/paashaasrace/",
+			"title": "paashaasrace",
+			"date": "2018-11-07T19:37:04"
+		},
+		{
+			"slug": "focus-spel",
+			"kind": "post",
+			"oldUrl": "/focus-spel/",
+			"newUrl": "/posts/focus-spel/",
+			"title": "Focus spel",
+			"date": "2018-11-07T19:34:26"
+		},
+		{
+			"slug": "led-tekeningen",
+			"kind": "post",
+			"oldUrl": "/led-tekeningen/",
+			"newUrl": "/posts/led-tekeningen/",
+			"title": "LED tekeningen",
+			"date": "2018-11-07T19:31:05"
+		},
+		{
+			"slug": "buster-de-robot",
+			"kind": "post",
+			"oldUrl": "/buster-de-robot/",
+			"newUrl": "/posts/buster-de-robot/",
+			"title": "Buster de robot",
+			"date": "2018-11-07T19:25:47"
+		},
+		{
+			"slug": "mini-b",
+			"kind": "post",
+			"oldUrl": "/mini-b/",
+			"newUrl": "/posts/mini-b/",
+			"title": "Mini-B",
+			"date": "2018-11-07T19:21:43"
+		},
+		{
+			"slug": "ludolph-the-led-nosed-reindeer",
+			"kind": "post",
+			"oldUrl": "/ludolph-the-led-nosed-reindeer/",
+			"newUrl": "/posts/ludolph-the-led-nosed-reindeer/",
+			"title": "Ludolph the LED-nosed reindeer",
+			"date": "2018-11-07T19:17:08"
+		},
+		{
+			"slug": "harry-plotter",
+			"kind": "post",
+			"oldUrl": "/harry-plotter/",
+			"newUrl": "/posts/harry-plotter/",
+			"title": "Harry plotter",
+			"date": "2018-11-07T19:09:38"
+		},
+		{
+			"slug": "de-tweetende-koffiepot",
+			"kind": "post",
+			"oldUrl": "/de-tweetende-koffiepot/",
+			"newUrl": "/posts/de-tweetende-koffiepot/",
+			"title": "De tweetende koffiepot",
+			"date": "2018-11-07T19:01:46"
+		},
+		{
+			"slug": "tandenborstelrobots",
+			"kind": "post",
+			"oldUrl": "/tandenborstelrobots/",
+			"newUrl": "/posts/tandenborstelrobots/",
+			"title": "Tandenborstelrobots",
+			"date": "2018-11-07T18:44:02"
+		},
+		{
+			"slug": "flesraketten",
+			"kind": "post",
+			"oldUrl": "/flesraketten/",
+			"newUrl": "/posts/flesraketten/",
+			"title": "Flesraketten",
+			"date": "2018-11-07T18:29:20"
+		},
+		{
+			"slug": "spionnenspel",
+			"kind": "post",
+			"oldUrl": "/spionnenspel/",
+			"newUrl": "/posts/spionnenspel/",
+			"title": "Spionnenspel",
+			"date": "2018-11-07T18:16:55"
+		},
+		{
+			"slug": "aurora",
+			"kind": "post",
+			"oldUrl": "/aurora/",
+			"newUrl": "/posts/aurora/",
+			"title": "Aurora",
+			"date": "2018-11-07T15:29:27"
+		},
+		{
+			"slug": "arcaduino",
+			"kind": "post",
+			"oldUrl": "/arcaduino/",
+			"newUrl": "/posts/arcaduino/",
+			"title": "Arcaduino",
+			"date": "2018-11-07T15:08:43"
+		},
+		{
+			"slug": "3d-geprinte-portal-turret",
+			"kind": "post",
+			"oldUrl": "/3d-geprinte-portal-turret/",
+			"newUrl": "/posts/3d-geprinte-portal-turret/",
+			"title": "3D geprinte portal turret",
+			"date": "2018-11-07T14:57:05"
+		},
+		{
+			"slug": "3d-geprinte-pokebal",
+			"kind": "post",
+			"oldUrl": "/3d-geprinte-pokebal/",
+			"newUrl": "/posts/3d-geprinte-pokebal/",
+			"title": "3D geprinte pokébal",
+			"date": "2018-11-07T14:39:39"
+		},
+		{
+			"slug": "3d-geprinte-schaakset",
+			"kind": "post",
+			"oldUrl": "/3d-geprinte-schaakset/",
+			"newUrl": "/posts/3d-geprinte-schaakset/",
+			"title": "3D geprinte schaakset",
+			"date": "2018-11-07T14:15:15"
+		},
+		{
+			"slug": "3d-geprinte-grondbevochtiger",
+			"kind": "post",
+			"oldUrl": "/3d-geprinte-grondbevochtiger/",
+			"newUrl": "/posts/3d-geprinte-grondbevochtiger/",
+			"title": "3D Geprinte grondbevochtiger",
+			"date": "2018-11-07T10:06:38"
+		},
+		{
+			"slug": "3d-allen-key",
+			"kind": "post",
+			"oldUrl": "/3d-allen-key/",
+			"newUrl": "/posts/3d-allen-key/",
+			"title": "3D Allen Key",
+			"date": "2018-11-06T11:09:10"
+		},
+		{
+			"slug": "veiligheidstips",
+			"kind": "page",
+			"oldUrl": "/veiligheidstips/",
+			"newUrl": "/veiligheidstips/",
+			"title": "Veiligheidstips",
+			"date": "2025-08-26T13:21:27"
+		},
+		{
+			"slug": "ledenactie-2024",
+			"kind": "page",
+			"oldUrl": "/ledenactie-2024/",
+			"newUrl": "/ledenactie-2024/",
+			"title": "Ledenactie 2024",
+			"date": "2024-09-10T18:59:36"
+		},
+		{
+			"slug": "sample-page",
+			"kind": "page",
+			"oldUrl": "/sample-page/",
+			"newUrl": "/sample-page/",
+			"title": "Sample Page",
+			"date": "2024-07-13T00:08:28"
+		},
+		{
+			"slug": "kerstmarkt-feedback",
+			"kind": "page",
+			"oldUrl": "/kerstmarkt-feedback/",
+			"newUrl": "/kerstmarkt-feedback/",
+			"title": "Kerstmarkt feedback",
+			"date": "2023-12-12T21:14:54"
+		},
+		{
+			"slug": "ledenactie-2023",
+			"kind": "page",
+			"oldUrl": "/ledenactie-2023/",
+			"newUrl": "/ledenactie-2023/",
+			"title": "ledenactie 2023",
+			"date": "2023-09-12T19:16:56"
+		},
+		{
+			"slug": "ledenactie-2022",
+			"kind": "page",
+			"oldUrl": "/ledenactie-2022/",
+			"newUrl": "/ledenactie-2022/",
+			"title": "ledenactie 2022",
+			"date": "2022-09-01T08:10:34"
+		},
+		{
+			"slug": "ledenactie-2021",
+			"kind": "page",
+			"oldUrl": "/ledenactie-2021/",
+			"newUrl": "/ledenactie-2021/",
+			"title": "ledenactie 2021",
+			"date": "2021-08-27T09:27:54"
+		},
+		{
+			"slug": "ledenactie-2020-extra-shirts",
+			"kind": "page",
+			"oldUrl": "/ledenactie-2020-extra-shirts/",
+			"newUrl": "/ledenactie-2020-extra-shirts/",
+			"title": "ledenactie 2020 &#8211; extra shirts",
+			"date": "2020-08-27T12:02:08"
+		},
+		{
+			"slug": "ledenactie2020",
+			"kind": "page",
+			"oldUrl": "/ledenactie2020/",
+			"newUrl": "/ledenactie2020/",
+			"title": "ledenactie2020",
+			"date": "2020-08-04T21:35:37"
+		},
+		{
+			"slug": "t-shirts-hoodies-2019",
+			"kind": "page",
+			"oldUrl": "/t-shirts-hoodies-2019/",
+			"newUrl": "/t-shirts-hoodies-2019/",
+			"title": "T-shirts &#038; hoodies 2019",
+			"date": "2019-09-23T06:17:23"
+		},
+		{
+			"slug": "ps4-controller-blog",
+			"kind": "page",
+			"oldUrl": "/projecten/ps4-controller-blog/",
+			"newUrl": "/ps4-controller-blog/",
+			"title": "PS4 controller blog",
+			"date": "2019-01-16T09:00:16"
+		},
+		{
+			"slug": "bekende-belgen",
+			"kind": "page",
+			"oldUrl": "/bekende-belgen/",
+			"newUrl": "/bekende-belgen/",
+			"title": "Bekende belgen",
+			"date": "2018-12-28T10:07:35"
+		},
+		{
+			"slug": "cookie-policy",
+			"kind": "page",
+			"oldUrl": "/cookie-policy/",
+			"newUrl": "/cookie-policy/",
+			"title": "Cookie policy",
+			"date": "2018-12-12T07:33:59"
+		},
+		{
+			"slug": "statuten",
+			"kind": "page",
+			"oldUrl": "/statuten/",
+			"newUrl": "/statuten/",
+			"title": "statuten",
+			"date": "2018-12-12T07:29:47"
+		},
+		{
+			"slug": "huisregels",
+			"kind": "page",
+			"oldUrl": "/huisregels/",
+			"newUrl": "/huisregels/",
+			"title": "Huisregels",
+			"date": "2018-12-12T07:26:10"
+		},
+		{
+			"slug": "lid-worden",
+			"kind": "page",
+			"oldUrl": "/lid-worden/",
+			"newUrl": "/lid-worden/",
+			"title": "Lid worden",
+			"date": "2018-11-30T11:11:43"
+		},
+		{
+			"slug": "locatie",
+			"kind": "page",
+			"oldUrl": "/locatie/",
+			"newUrl": "/locatie/",
+			"title": "Locatie",
+			"date": "2018-11-30T09:47:16"
+		},
+		{
+			"slug": "projecten",
+			"kind": "page",
+			"oldUrl": "/projecten/",
+			"newUrl": "/projecten/",
+			"title": "Projecten",
+			"date": "2018-11-06T11:07:38"
+		},
+		{
+			"slug": "opendeurdag",
+			"kind": "page",
+			"oldUrl": "/opendeurdag/",
+			"newUrl": "/opendeurdag/",
+			"title": "Opendeurdag",
+			"date": "2017-06-26T10:01:19"
+		},
+		{
+			"slug": "fotos",
+			"kind": "page",
+			"oldUrl": "/fotos/",
+			"newUrl": "/fotos/",
+			"title": "Foto&#8217;s",
+			"date": "2016-11-27T21:49:20"
+		},
+		{
+			"slug": "slack",
+			"kind": "page",
+			"oldUrl": "/slack/",
+			"newUrl": "/slack/",
+			"title": "Slack",
+			"date": "2016-09-28T10:56:17"
+		},
+		{
+			"slug": "workshopday",
+			"kind": "page",
+			"oldUrl": "/workshopday/",
+			"newUrl": "/workshopday/",
+			"title": "WorkshopDay",
+			"date": "2016-09-16T12:02:34"
+		},
+		{
+			"slug": "events",
+			"kind": "page",
+			"oldUrl": "/events/",
+			"newUrl": "/events/",
+			"title": "Evenementen",
+			"date": "2015-09-10T06:29:16"
+		},
+		{
+			"slug": "meme-kitchen",
+			"kind": "page",
+			"oldUrl": "/meme-kitchen/",
+			"newUrl": "/meme-kitchen/",
+			"title": "Meme Kitchen",
+			"date": "2015-09-08T19:16:33"
+		},
+		{
+			"slug": "contact",
+			"kind": "page",
+			"oldUrl": "/contact/",
+			"newUrl": "/contact/",
+			"title": "Contact",
+			"date": "2015-09-01T18:40:35"
+		}
+	]
+}

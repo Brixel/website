@@ -1,0 +1,42 @@
+import { allCategories, allPages, allPosts } from '#lib/server/content';
+
+export const prerender = true;
+export const trailingSlash = 'never';
+
+const SITE = 'https://www.brixel.be';
+
+function esc(value: string): string {
+	return value
+		.replaceAll('&', '&amp;')
+		.replaceAll('<', '&lt;')
+		.replaceAll('>', '&gt;')
+		.replaceAll('"', '&quot;');
+}
+
+function url(path: string, lastmod?: string | null): string {
+	return `\t<url>\n\t\t<loc>${SITE}${path}</loc>\n${
+		lastmod ? `\t\t<lastmod>${new Date(lastmod).toISOString().split('T')[0]}</lastmod>\n` : ''
+	}\t\t<changefreq>${path === '/' || path === '/posts/' ? 'weekly' : 'monthly'}</changefreq>\n\t</url>`;
+}
+
+export async function GET(): Promise<Response> {
+	const [posts, pages, categories] = await Promise.all([allPosts(), allPages(), allCategories()]);
+
+	const urls = [
+		url('/', posts[0]?.updated),
+		url('/posts/'),
+		...posts.map((p) => url(`/posts/${p.slug}/`, p.updated)),
+		...pages
+			.filter((p) => p.slug !== 'home' && p.slug !== 'fotos')
+			.map((p) => url(`/${p.slug}/`, p.updated)),
+		url('/fotos/'),
+		...categories.map((c) => url(`/category/${c.slug}/`))
+	];
+
+	const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.join('\n')}
+</urlset>`;
+
+	return new Response(xml, { headers: { 'content-type': 'application/xml; charset=utf-8' } });
+}
