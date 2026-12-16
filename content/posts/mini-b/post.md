@@ -6,7 +6,7 @@ updated: '2025-08-28T08:41:41'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry '
-ogImage: '/media/shared/40647538_1515307211904724_2441468021902934016_n.jpg'
+ogImage: './40647538_1515307211904724_2441468021902934016_n.jpg'
 oldUrl: '/mini-b/'
 ---
 
@@ -31,4 +31,4 @@ Goeie vraag 😃 drang om te creëren denk ik? Tijdens het maken van Buster de r
 
 ### Foto’s:
 
-![](/media/posts/mini-b/IMG_20180814_025443-225x300.jpg) ![](/media/posts/mini-b/IMG_20180814_025456-225x300.jpg) ![](/media/posts/mini-b/40647538_1515307211904724_2441468021902934016_n-225x300.jpg)
+![](./IMG_20180814_025443-225x300.jpg) ![](./IMG_20180814_025456-225x300.jpg) ![](./40647538_1515307211904724_2441468021902934016_n-225x300.jpg)

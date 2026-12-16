@@ -6,7 +6,7 @@ updated: '2025-08-28T07:51:25'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het: Herstellen van een defecte homecomputer uit 1984 Hoe werkt het: Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te '
-ogImage: '/media/shared/c64recap.jpg'
+ogImage: './c64recap.jpg'
 oldUrl: '/c64-recap-and-ram-replacement/'
 ---
 

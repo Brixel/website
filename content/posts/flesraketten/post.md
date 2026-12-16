@@ -6,7 +6,7 @@ updated: '2025-08-28T09:06:31'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? Een fles voor een deel gevuld met water, opgepompt met lucht tot de druk hoog genoeg is om het water weg te spuiten door de hals van de fles. Hierdoor vliegt de fles meters de lucht in als'
-ogImage: '/media/shared/Waterrocket_intro.png'
+ogImage: './Waterrocket_intro.png'
 oldUrl: '/flesraketten/'
 ---
 
@@ -32,4 +32,4 @@ Als entertainment voor de kinderen op speelpleinwerking zowiezo. Het is een leuk
 
 ### Foto's:
 
-![](/media/posts/flesraketten/Waterrocket_6-300x200.jpg) ![](/media/posts/flesraketten/Waterrocket_7-200x300.jpg) ![](/media/posts/flesraketten/Waterrocket_8-200x300.jpg) ![](/media/posts/flesraketten/Waterrocket_intro-300x300.png)
+![](./Waterrocket_6-300x200.jpg) ![](./Waterrocket_7-200x300.jpg) ![](./Waterrocket_8-200x300.jpg) ![](./Waterrocket_intro-300x300.png)

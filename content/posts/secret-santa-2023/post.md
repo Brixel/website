@@ -6,7 +6,7 @@ updated: '2025-08-28T11:52:21'
 author: 'kefcom'
 categories: ['lasercutting', 'projects']
 description: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2023 (AT-AT) Gemaakt door'
-ogImage: '/media/posts/secret-santa-2023/515669532_10162979351539197_5222669275683520956_n.jpg'
+ogImage: './515669532_10162979351539197_5222669275683520956_n.jpg'
 oldUrl: '/secret-santa-2023/'
 ---
 
@@ -28,4 +28,4 @@ Vandaag in de spotlight: Secret santa 2023 (AT-AT)
 
 **Foto’s:**
 
-![](/media/posts/secret-santa-2023/515669532_10162979351539197_5222669275683520956_n-300x225.jpg) ![](/media/posts/secret-santa-2023/515743296_10162979351549197_6880926736668329387_n-300x225.jpg)
+![](./515669532_10162979351539197_5222669275683520956_n-300x225.jpg) ![](./515743296_10162979351549197_6880926736668329387_n-300x225.jpg)

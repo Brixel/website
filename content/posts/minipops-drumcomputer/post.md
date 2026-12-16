@@ -6,7 +6,7 @@ updated: '2025-01-15T08:53:13'
 author: 'admin'
 categories: ['projects']
 description: 'Gemaakt door: Steve Wat is het?Een toestel dat de legendarische MiniPops drumcomputer emuleert. De originele drumcomputer is onder andere gebruikt door Jean-Michel Jarre. Dit toestel is een kloon van '
-ogImage: '/media/posts/minipops-drumcomputer/Screenshot_2024-12-21-23-50-18-54_92460851df6f172a4592fca41cc2d2e6.jpg'
+ogImage: './Screenshot_2024-12-21-23-50-18-54_92460851df6f172a4592fca41cc2d2e6.jpg'
 oldUrl: '/minipops-drumcomputer/'
 ---
 
@@ -38,10 +38,10 @@ Het plan is om uiteindelijk later een modulaire versie te bouwen welke geintegre
 
 <iframe loading="lazy" title="Project: MiniPops drumcomputer" width="640" height="360" src="https://www.youtube.com/embed/F8POD-PNEbg?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
 
-![](/media/shared/Screenshot_2024-12-21-23-50-18-54_92460851df6f172a4592fca41cc2d2e6-1024x465.jpg)
+![](./Screenshot_2024-12-21-23-50-18-54_92460851df6f172a4592fca41cc2d2e6-1024x465.jpg)
 
 Voorzijde van de MiniPops drumcomputer
 
-![](/media/posts/minipops-drumcomputer/IMG_20230524_175625-1024x461-1.jpg)
+![](./IMG_20230524_175625-1024x461-1.jpg)
 
 Elektronica van de MiniPops drumcomputer

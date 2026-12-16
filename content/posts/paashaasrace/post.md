@@ -6,7 +6,7 @@ updated: '2025-08-28T08:28:53'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een spel waarin tot 4 spelers moeten strijden tot de finish doormiddel van het indrukken van knoppen. Een houten paneel met 2 knoppen is voorzien voor elke speler, en door alterner'
-ogImage: '/media/shared/paashaasrace.png'
+ogImage: './paashaasrace.png'
 oldUrl: '/paashaasrace/'
 ---
 

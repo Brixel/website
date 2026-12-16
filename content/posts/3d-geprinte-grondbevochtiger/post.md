@@ -6,7 +6,7 @@ updated: '2025-08-28T09:22:47'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? De 3D geprinte grondbevochter is een spuit die je op een standaard frisdrankflesje kan schroeven. Het zal de grond bevochtigen wanneer nodig. Hoe werkt het? Onderaan de spuit zitten gaatje'
-ogImage: '/media/posts/3d-geprinte-grondbevochtiger/WP_20150920_18_17_28_Pro.jpg'
+ogImage: './WP_20150920_18_17_28_Pro.jpg'
 oldUrl: '/3d-geprinte-grondbevochtiger/'
 ---
 

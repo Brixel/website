@@ -6,7 +6,7 @@ updated: '2025-08-28T07:50:00'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda Hoe werkt het: De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met'
-ogImage: '/media/shared/linkmastersword-rotated.jpg'
+ogImage: './linkmastersword-rotated.jpg'
 oldUrl: '/links-master-sword/'
 ---
 

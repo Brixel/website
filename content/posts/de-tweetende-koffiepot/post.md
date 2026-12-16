@@ -6,7 +6,7 @@ updated: '2025-08-28T08:55:23'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een koffiepot die een tweet stuurt als de koffie klaar is. Hoe werkt het? Met een arduino meten we of er nog conductiviteit is tussen 2 draadjes die in het waterreservoir van de kofifepot '
-ogImage: '/media/posts/de-tweetende-koffiepot/WP_20131017_003.jpg'
+ogImage: './WP_20131017_003.jpg'
 oldUrl: '/de-tweetende-koffiepot/'
 ---
 
@@ -34,4 +34,4 @@ Dit kan ook handig zijn als er koffie op een evenement geserveerd word, zo kan i
 
 ### Foto's:
 
-![](/media/posts/de-tweetende-koffiepot/WP_20131017_003-180x300.jpg) ![](/media/posts/de-tweetende-koffiepot/WP_20131017_005-180x300.jpg) ![](/media/posts/de-tweetende-koffiepot/WP_20131017_006-180x300.jpg) ![](/media/posts/de-tweetende-koffiepot/WP_20150310_19_07_05_Pro-1-168x300.jpg)
+![](./WP_20131017_003-180x300.jpg) ![](./WP_20131017_005-180x300.jpg) ![](./WP_20131017_006-180x300.jpg) ![](./WP_20150310_19_07_05_Pro-1-168x300.jpg)

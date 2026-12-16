@@ -6,7 +6,7 @@ updated: '2025-08-28T09:14:24'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Arcaduino is een zelfbouw arcade controller die je via usb aan de computer/spelconsole kan hangen. Met een joystick, 6 knoppen boven, 2 voor- en 2 knoppen aan de zijkant. Middels een schak'
-ogImage: '/media/posts/arcaduino/WP_20140319_001.jpg'
+ogImage: './WP_20140319_001.jpg'
 oldUrl: '/arcaduino/'
 ---
 
@@ -42,4 +42,4 @@ Oude spelkasten zijn pure nostalgie, maar nogal beperkt in hun aantal goede (lee
 
 ### Foto’s:
 
-![](/media/posts/arcaduino/WP_20140319_001-300x180.jpg) ![](/media/posts/arcaduino/WP_20140319_005-180x300.jpg) ![](/media/posts/arcaduino/WP_20140319_007-300x180.jpg) ![](/media/posts/arcaduino/2012-12-05-21.44.11-300x225.jpg)
+![](./WP_20140319_001-300x180.jpg) ![](./WP_20140319_005-180x300.jpg) ![](./WP_20140319_007-300x180.jpg) ![](./2012-12-05-21.44.11-300x225.jpg)

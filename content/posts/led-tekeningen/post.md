@@ -6,7 +6,7 @@ updated: '2025-08-28T08:35:17'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een reeks foto’s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e'
-ogImage: '/media/shared/ledtekeningen.jpg'
+ogImage: './ledtekeningen.jpg'
 oldUrl: '/led-tekeningen/'
 ---
 
@@ -29,4 +29,4 @@ Gewoon voor de fun 😝
 
 ### Foto’s:
 
-![](/media/posts/led-tekeningen/12901245_739317602837026_4098487020057112818_o-Gemiddeld-300x200.jpg) ![](/media/posts/led-tekeningen/10623675_739317562837030_695660075483867798_o-Gemiddeld-300x200.jpg) ![](/media/posts/led-tekeningen/10623717_739317516170368_103473831272337440_o-Gemiddeld-300x200.jpg) ![](/media/posts/led-tekeningen/12022433_739317599503693_4936454216844782564_o-Gemiddeld-300x200.jpg)
+![](./12901245_739317602837026_4098487020057112818_o-Gemiddeld-300x200.jpg) ![](./10623675_739317562837030_695660075483867798_o-Gemiddeld-300x200.jpg) ![](./10623717_739317516170368_103473831272337440_o-Gemiddeld-300x200.jpg) ![](./12022433_739317599503693_4936454216844782564_o-Gemiddeld-300x200.jpg)

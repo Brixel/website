@@ -6,7 +6,7 @@ updated: '2025-08-28T11:38:40'
 author: 'kefcom'
 categories: ['haken', 'lasercutting', 'projects']
 description: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2020 (Relaks bord) Gemaakt d'
-ogImage: '/media/posts/secret-santa-2020/133009582_2883442818555851_6057668449008385621_n.jpg'
+ogImage: './133009582_2883442818555851_6057668449008385621_n.jpg'
 oldUrl: '/secret-santa-2020/'
 ---
 
@@ -37,4 +37,4 @@ Vandaag in de spotlight: Secret santa 2020 (Relaks bord)
 
 **Foto’s:**
 
-![](/media/posts/secret-santa-2020/133009582_2883442818555851_6057668449008385621_n-300x225.jpg)
+![](./133009582_2883442818555851_6057668449008385621_n-300x225.jpg)

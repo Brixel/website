@@ -6,7 +6,7 @@ updated: '2025-08-28T08:12:42'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Voor het secret santa event van facebook groep ‘make in belgium’ maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D'
-ogImage: '/media/shared/secretsanta2018.jpg'
+ogImage: './secretsanta2018.jpg'
 oldUrl: '/secret-santa-2018/'
 ---
 

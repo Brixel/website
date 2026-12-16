@@ -6,7 +6,7 @@ updated: '2025-08-28T08:01:15'
 author: 'admin'
 categories: ['projects']
 description: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen en waar we mee bezig zijn gaan we regelmatig een van onze projecten in de spotlight zetten. We leggen uit wat het is, hoe het werkt, waarom '
-ogImage: '/media/shared/dungeontiles.jpg'
+ogImage: './dungeontiles.jpg'
 oldUrl: '/dungeon-tiles/'
 ---
 

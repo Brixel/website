@@ -18,39 +18,27 @@ const MIME: Record<string, string> = {
 };
 
 /**
- * Media lives with the content it belongs to and is bundled by Vite:
+ * Media lives next to the Markdown file it belongs to and is bundled by Vite:
  *
- *   content/posts/<slug>/images/<file> -> /media/posts/<slug>/<file>
- *   content/pages/<slug>/images/<file> -> /media/pages/<slug>/<file>
- *   content/images/<file>              -> /media/shared/<file>
+ *   content/posts/<slug>/<file> -> /media/posts/<slug>/<file>
+ *   content/pages/<slug>/<file> -> /media/pages/<slug>/<file>
+ *
+ * (Only files with a MIME type below count as media; post.md/page.md don't.)
  */
-const MEDIA_ROUTES: [RegExp, string][] = [
-	[/^posts\/([^/]+)\/images\/(.+)$/, 'media/posts/$1/$2'],
-	[/^pages\/([^/]+)\/images\/(.+)$/, 'media/pages/$1/$2'],
-	[/^images\/(.+)$/, 'media/shared/$1']
-];
+const MEDIA_ROUTE = /^(posts|pages)\/([^/]+)\/(.+)$/;
 
 /** content-relative path -> emitted fileName, or null for non-media files. */
 function mediaNameFor(rel: string): string | null {
-	for (const [re, out] of MEDIA_ROUTES) {
-		if (re.test(rel)) return rel.replace(re, out);
-	}
-	return null;
+	return MEDIA_ROUTE.test(rel) ? rel.replace(MEDIA_ROUTE, 'media/$1/$2/$3') : null;
 }
 
 /** Public /media/... URL -> file in content/, or null (also guards traversal). */
 function mediaPathFor(url: string): string | null {
 	const m = url.match(/^\/?media\/(posts|pages)\/([^/]+)\/(.+)$/);
-	if (m) {
-		const file = path.join(MEDIA_SOURCE, m[1], m[2], 'images', ...m[3].split('/'));
-		return file.startsWith(MEDIA_SOURCE) ? file : null;
-	}
-	const shared = url.match(/^\/?media\/shared\/(.+)$/);
-	if (shared) {
-		const file = path.join(MEDIA_SOURCE, 'images', ...shared[1].split('/'));
-		return file.startsWith(path.join(MEDIA_SOURCE, 'images')) ? file : null;
-	}
-	return null;
+	if (!m || !MIME[path.extname(m[3]).toLowerCase()]) return null;
+	const root = path.join(MEDIA_SOURCE, m[1], m[2]);
+	const file = path.join(root, ...m[3].split('/'));
+	return file.startsWith(root + path.sep) ? file : null;
 }
 
 /**

@@ -6,7 +6,7 @@ updated: '2025-08-28T08:03:18'
 author: 'admin'
 categories: ['projects']
 description: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Apparatenteller 📱 Gemaakt door: Alex '
-ogImage: '/media/shared/espapparatenteller.jpg'
+ogImage: './espapparatenteller.jpg'
 oldUrl: '/esp32-apparatenteller/'
 ---
 

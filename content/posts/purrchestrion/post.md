@@ -6,7 +6,7 @@ updated: '2025-08-26T15:28:31'
 author: 'noctis'
 categories: ['projects']
 description: 'purrChestrion Wat is het? Een circuit om een speelgoedkeyboard (in de vorm van een poes) te voorzien van MIDI input. MIDI (Musical Instrument Digital Interface) is een communicatiestandaard tussen syn'
-ogImage: '/media/posts/purrchestrion/meowsic-re.jpg'
+ogImage: './meowsic-re.jpg'
 oldUrl: '/purrchestrion/'
 ---
 
@@ -24,7 +24,7 @@ Het keyboard heeft een kolom/rijmatrix voor de toetsen. Een Arduino Nano (in com
 
 Er is ook een MIDI “through” poort, welke ervoor zorgt dat je andere apparatuur kan daisychainen om zo het signaal verder door te sturen. De op maat gemaakte printplaat zorgt voor een propere installatie in het keyboard.
 
-![](/media/posts/purrchestrion/IMG_20250430_100819-300x225.jpg)
+![](./IMG_20250430_100819-300x225.jpg)
 
 #### Waarom heb je het gemaakt?
 

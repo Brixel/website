@@ -6,7 +6,7 @@ updated: '2025-08-28T11:57:16'
 author: 'kefcom'
 categories: ['pcb-design', 'projects']
 description: "Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag Gemaakt doo\ud835"
-ogImage: '/media/posts/soldeerkit-autoloze-zondag/image6.png'
+ogImage: './image6.png'
 oldUrl: '/soldeerkit-autoloze-zondag/'
 ---
 
@@ -25,4 +25,4 @@ Vandaag in de spotlight: Soldeerkit autoloze zondag
 
 **Foto’s:**
 
-![](/media/posts/soldeerkit-autoloze-zondag/IMG_20250729_2054201-300x135.jpg) ![](/media/posts/soldeerkit-autoloze-zondag/image5-300x207.png) ![](/media/posts/soldeerkit-autoloze-zondag/image6-300x194.png)
+![](./IMG_20250729_2054201-300x135.jpg) ![](./image5-300x207.png) ![](./image6-300x194.png)

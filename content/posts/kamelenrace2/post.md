@@ -6,7 +6,7 @@ updated: '2025-08-28T07:47:32'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Houten bakken waar men moet proberen knikkers in gekleurde gaten te rollen. Een succesvolle worp doet een kameel op het scherm vooruit lopen. De eerste kameel die de finish bereikt'
-ogImage: '/media/shared/kamelenrace.jpg'
+ogImage: './kamelenrace.jpg'
 oldUrl: '/kamelenrace2/'
 ---
 

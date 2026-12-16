@@ -6,7 +6,7 @@ updated: '2025-08-28T08:10:53'
 author: 'admin'
 categories: ['haken', 'projects']
 description: 'Gemaakt door: Dorien Wat is het? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble'
-ogImage: '/media/shared/inktvisjes.jpg'
+ogImage: './inktvisjes.jpg'
 oldUrl: '/inktvisjes-voor-couveuse-kindjes/'
 ---
 

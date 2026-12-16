@@ -6,7 +6,7 @@ updated: '2025-08-28T09:19:22'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? Een ge 3D printe pokébal die open kan, en licht geeft. Hoe werkt het? de 2 helften zijn met elkaar verbonden middels een tandenstoker achteraan, een knop vooraan sluit het geheel mooi af. '
-ogImage: '/media/posts/3d-geprinte-pokebal/WP_20150207_15_02_33_Pro.jpg'
+ogImage: './WP_20150207_15_02_33_Pro.jpg'
 oldUrl: '/3d-geprinte-pokebal/'
 ---
 
@@ -30,4 +30,4 @@ Ik kwam de design tegen op thingiverse ([oringinele link](https://web.archive.or
 
 ### Foto’s:
 
-![](/media/posts/3d-geprinte-pokebal/WP_20150207_15_01_48_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-pokebal/WP_20150207_15_02_06_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-pokebal/WP_20150207_18_28_04_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-pokebal/WP_20150207_18_28_56_Pro-300x168.jpg)
+![](./WP_20150207_15_01_48_Pro-300x168.jpg) ![](./WP_20150207_15_02_06_Pro-300x168.jpg) ![](./WP_20150207_18_28_04_Pro-300x168.jpg) ![](./WP_20150207_18_28_56_Pro-300x168.jpg)

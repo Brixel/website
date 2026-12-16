@@ -6,7 +6,7 @@ updated: '2025-08-28T08:27:07'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een zelfgemaakt ruimtepak, ongeveer zoals het pak dat Yuri Gagarin (eerste man in de ruimte) droeg tijdens zijn ruimtereis. Hoe werkt het? De helm is gemaakt van een oud'
-ogImage: '/media/shared/gagarin.jpg'
+ogImage: './gagarin.jpg'
 oldUrl: '/yuri-gagarin-space-suit/'
 ---
 

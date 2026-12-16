@@ -6,7 +6,7 @@ updated: '2025-08-28T07:55:41'
 author: 'admin'
 categories: ['projects']
 description: 'Vandaag in de spotlight: uDMX BlinkenLeds 💡 Wat is het: 10 Lampionnetjes met RGB Leds voor sfeerverlichting. Hoe werkt het: De lampionnetjes zijn met een central con'
-ogImage: '/media/shared/udmx-rotated.jpg'
+ogImage: './udmx-rotated.jpg'
 oldUrl: '/udmx-blinkenleds/'
 ---
 

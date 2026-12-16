@@ -6,7 +6,7 @@ updated: '2025-08-28T08:29:52'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een spel waarbij je een ringetje over een draad die gebogen is moet loodsen zonder de draad aan te raken. Een oude klassieker. Hoe werkt het? Een batterij is met 1 pool '
-ogImage: '/media/shared/focusspel.jpg'
+ogImage: './focusspel.jpg'
 oldUrl: '/focus-spel/'
 ---
 

@@ -6,7 +6,7 @@ updated: '2025-08-28T08:24:33'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. Hoe werkt het? De '
-ogImage: '/media/shared/powertool.jpg'
+ogImage: './powertool.jpg'
 oldUrl: '/powertool-racer-the-drag-queen/'
 ---
 

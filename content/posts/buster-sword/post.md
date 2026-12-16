@@ -6,7 +6,7 @@ updated: '2025-08-28T07:54:21'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay. Hoe werkt het: Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe'
-ogImage: '/media/shared/bustersword.jpg'
+ogImage: './bustersword.jpg'
 oldUrl: '/buster-sword/'
 ---
 

@@ -6,7 +6,7 @@ updated: '2025-08-28T08:28:01'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Een herwerkte versie van het klassieke spel Duck Hunt. Bij Duck Hunt hoorde een pistool waarmee je op eenden moet schieten. Dit pistool werkt echter niet goed meer op moderne telev'
-ogImage: '/media/shared/barcodehunt.png'
+ogImage: './barcodehunt.png'
 oldUrl: '/barcode-hunt/'
 ---
 

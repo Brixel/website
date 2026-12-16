@@ -21,7 +21,7 @@
 	/>
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://www.brixel.be/" />
-	<meta property="og:image" content="https://www.brixel.be/media/shared/logo.png" />
+	<meta property="og:image" content="https://www.brixel.be/logo.png" />
 	<meta name="twitter:card" content="summary" />
 	<script type="application/ld+json">
 {JSON.stringify(
@@ -31,7 +31,7 @@
 			name: 'Brixel',
 			alternateName: 'Hackerspace Hasselt',
 			url: 'https://www.brixel.be/',
-			logo: 'https://www.brixel.be/media/shared/logo.png',
+			logo: 'https://www.brixel.be/logo.png',
 			email: 'info@brixel.be',
 			address: {
 				'@type': 'PostalAddress',

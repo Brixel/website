@@ -6,7 +6,7 @@ updated: '2025-08-28T08:51:25'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? De HP7475 is een pen plotter, uitgebracht in 1983 met een toenmalig prijskaartje van $1895. We hebben het toestel bestudeerd en uitgezocht uit of we het wat coolere dingen kunnen laten doe'
-ogImage: '/media/posts/harry-plotter/WP_20150407_23_01_38_Pro.jpg'
+ogImage: './WP_20150407_23_01_38_Pro.jpg'
 oldUrl: '/harry-plotter/'
 ---
 
@@ -52,4 +52,4 @@ Originele documentatie van de printer: [http://www.hpmuseum.net/document.php?hwf
 
 ### Foto's:
 
-![](/media/posts/harry-plotter/WP_20150407_23_01_32_Pro-1-300x168.jpg) ![](/media/posts/harry-plotter/WP_20150407_23_01_38_Pro-300x168.jpg) ![](/media/posts/harry-plotter/WP_20151218_23_40_33_Pro-300x168.jpg) ![](/media/posts/harry-plotter/WP_20151218_23_40_51_Pro-300x168.jpg)
+![](./WP_20150407_23_01_32_Pro-1-300x168.jpg) ![](./WP_20150407_23_01_38_Pro-300x168.jpg) ![](./WP_20151218_23_40_33_Pro-300x168.jpg) ![](./WP_20151218_23_40_51_Pro-300x168.jpg)

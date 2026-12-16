@@ -8,6 +8,8 @@
  *
  *   content/posts/<slug>/post.md    -> /posts/<slug>    (route posts/[slug])
  *   content/pages/<slug>/page.md    -> /<slug>
+ *   content/<posts|pages>/<slug>/<image> -> /media/<posts|pages>/<slug>/<image>
+ *     (referenced from the Markdown as ./<image>, see resolveBody/resolveData)
  *
  * A page's frontmatter `template` field decides which route renders it:
  * the default ('default') is the generic markdown route src/routes/[slug]/,
@@ -96,9 +98,41 @@ function toDate(value: unknown): string {
 	return String(value ?? '');
 }
 
+/**
+ * Images live next to the piece's Markdown file and are referenced
+ * relatively (`![](./foto.jpg)`, `ogImage: './foto.jpg'`). The Vite media
+ * plugin publishes them at /media/<posts|pages>/<folder>/<file>; rewrite the
+ * relative references to those URLs (page URLs have no trailing slash, so a
+ * browser could not resolve `./` itself).
+ */
+function mediaBase(kind: 'post' | 'page', folder: string): string {
+	return `/media/${kind === 'post' ? 'posts' : 'pages'}/${folder}/`;
+}
+
+function resolveBody(body: string, base: string): string {
+	return body.replace(/(\]\(\s*<?|(?:src|href)=["'])\.\//g, `$1${base}`);
+}
+
+const RELATIVE_FILE = /^\.\/[^/]+\.[a-z0-9]+$/i;
+
+/** Frontmatter values like './foto.jpg' (ogImage, template data) -> /media/... */
+function resolveData(value: unknown, base: string): unknown {
+	if (typeof value === 'string') {
+		return RELATIVE_FILE.test(value) ? base + value.slice(2) : value;
+	}
+	if (Array.isArray(value)) return value.map((v) => resolveData(v, base));
+	if (value && typeof value === 'object' && !(value instanceof Date)) {
+		return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, resolveData(v, base)]));
+	}
+	return value;
+}
+
 async function readPiece(file: string, dirSlug: string, kind: 'post' | 'page'): Promise<Piece> {
 	const raw = await readFile(file, 'utf8');
-	const { fm, body } = parseFrontmatter(raw);
+	const parsed = parseFrontmatter(raw);
+	const base = mediaBase(kind, dirSlug);
+	const fm = resolveData(parsed.fm, base) as Record<string, unknown>;
+	const body = resolveBody(parsed.body, base);
 	return {
 		title: String(fm.title ?? ''),
 		// Posts: the folder name is the slug (the `slug:` frontmatter line is
@@ -211,12 +245,12 @@ const isPhotoFile = (file: string) =>
 
 /**
  * The picture for a post card: the featured image if set, otherwise the
- * first usable photo in the post's images/ folder (deterministic order).
+ * first usable photo in the post's folder (deterministic order).
  */
 export async function postImage(post: ContentMeta): Promise<string | null> {
 	if (post.ogImage) return post.ogImage;
-	const dir = path.join(CONTENT_DIR, 'posts', post.slug, 'images');
+	const dir = path.join(CONTENT_DIR, 'posts', post.slug);
 	if (!existsSync(dir)) return null;
 	const files = (await readdir(dir)).filter(isPhotoFile).sort();
-	return files.length ? `/media/posts/${post.slug}/${files[0]}` : null;
+	return files.length ? `${mediaBase('post', post.slug)}${files[0]}` : null;
 }

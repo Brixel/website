@@ -6,7 +6,7 @@ updated: '2025-08-28T08:04:58'
 author: 'admin'
 categories: ['projects']
 description: "Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Revenge arcade 🎮 Gemaakt d\ud835"
-ogImage: '/media/shared/revenge.jpg'
+ogImage: './revenge.jpg'
 oldUrl: '/revenge-arcadekast/'
 ---
 

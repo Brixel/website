@@ -6,7 +6,7 @@ updated: '2025-08-28T09:09:42'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het? Het spionnenspel werd gemaakt om tijdens ons bezoek aan speelplein zowiezo te gebruiken in 2014. Hoe werkt het? In de bom zit een arduino met een schermpje, een speaker en een numeriek toe'
-ogImage: '/media/posts/spionnenspel/WP_20140131_003.jpg'
+ogImage: './WP_20140131_003.jpg'
 oldUrl: '/spionnenspel/'
 ---
 
@@ -31,4 +31,4 @@ Als entertainment voor de kinderen op speelpleinwerking zowiezo. Het is leuk én
 
 ### Foto’s:
 
-![](/media/posts/spionnenspel/WP_20140131_001-300x180.jpg) ![](/media/posts/spionnenspel/WP_20140131_002-300x180.jpg) ![](/media/posts/spionnenspel/WP_20140131_003-300x180.jpg) ![](/media/posts/spionnenspel/WP_20140131_004-300x180.jpg)
+![](./WP_20140131_001-300x180.jpg) ![](./WP_20140131_002-300x180.jpg) ![](./WP_20140131_003-300x180.jpg) ![](./WP_20140131_004-300x180.jpg)

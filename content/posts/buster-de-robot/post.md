@@ -6,7 +6,7 @@ updated: '2025-08-28T08:40:12'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? Buster is een decoratieve robot van bijna 3 meter hoog gemaakt van PVC buizen en een meubel bescherm hoes. Met een ingebouwde computer, lichtjes en een scherm als gezicht waar anim'
-ogImage: '/media/shared/busterrobot.jpg'
+ogImage: './busterrobot.jpg'
 oldUrl: '/buster-de-robot/'
 ---
 
@@ -38,4 +38,4 @@ Het zou ook een keer de mogelijkheid bieden om met meerdere mensen tegelijkertij
 
 ### Foto’s:
 
-![](/media/posts/buster-de-robot/2018-07-10-22.13.35-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_191915-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_191947-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_192051-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_192110-225x300.jpg)
+![](./2018-07-10-22.13.35-225x300.jpg) ![](./IMG_20180514_191915-225x300.jpg) ![](./IMG_20180514_191947-225x300.jpg) ![](./IMG_20180514_192051-225x300.jpg) ![](./IMG_20180514_192110-225x300.jpg)

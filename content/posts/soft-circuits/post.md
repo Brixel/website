@@ -6,7 +6,7 @@ updated: '2025-08-28T08:09:39'
 author: 'admin'
 categories: ['projects']
 description: 'Soft circuits en de workshop soft circuits Gemaakt door: Dorien Wat is het: Dit is een projectje dat borduren combineert met ledlampjes. Dit levert een decoratief geheel. Van hieruit kan je led'
-ogImage: '/media/shared/softcircuits.jpg'
+ogImage: './softcircuits.jpg'
 oldUrl: '/soft-circuits/'
 ---
 

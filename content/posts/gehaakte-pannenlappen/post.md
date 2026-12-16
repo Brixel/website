@@ -6,7 +6,7 @@ updated: '2025-08-28T07:59:44'
 author: 'admin'
 categories: ['haken', 'projects']
 description: 'Vandaag in de spotlight: Gehaakte pannenlappen 🧶 Wat is het: Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt'
-ogImage: '/media/shared/pannenlappen.jpg'
+ogImage: './pannenlappen.jpg'
 oldUrl: '/gehaakte-pannenlappen/'
 ---
 

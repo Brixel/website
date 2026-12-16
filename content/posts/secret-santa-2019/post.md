@@ -6,7 +6,7 @@ updated: '2025-08-28T11:22:31'
 author: 'kefcom'
 categories: ['lasercutting', 'projects']
 description: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2019 (AT-AT) Gemaakt door'
-ogImage: '/media/shared/IMG_0405-rotated.jpg'
+ogImage: './IMG_0405-rotated.jpg'
 oldUrl: '/secret-santa-2019/'
 ---
 
@@ -28,4 +28,4 @@ Vandaag in de spotlight: Secret santa 2019 (AT-AT)
 
 **Foto’s:**
 
-![](/media/posts/secret-santa-2019/IMG_0384-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0386-225x300.jpg) ![](/media/posts/secret-santa-2019/IMG_0405-225x300.jpg) ![](/media/posts/secret-santa-2019/IMG_0410-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0411-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0413-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0414-300x225.jpg)
+![](./IMG_0384-300x225.jpg) ![](./IMG_0386-225x300.jpg) ![](./IMG_0405-225x300.jpg) ![](./IMG_0410-300x225.jpg) ![](./IMG_0411-300x225.jpg) ![](./IMG_0413-300x225.jpg) ![](./IMG_0414-300x225.jpg)

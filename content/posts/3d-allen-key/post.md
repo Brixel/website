@@ -6,7 +6,7 @@ updated: '2025-08-28T11:29:38'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Intro The right tools for the right job! But what if you don’t have the required tool, but merely a 3D printer? Well, let’s print the needed tool! For a repair I needed an “Allen Key'
-ogImage: '/media/posts/3d-allen-key/allenkey.png'
+ogImage: './allenkey.png'
 oldUrl: '/3d-allen-key/'
 ---
 
@@ -174,4 +174,4 @@ cube([4*Bocht,2*Maat,2*Bocht],center=false);
 
 ### Result
 
-![](/media/posts/3d-allen-key/allenkey-300x199.png) ![](/media/posts/3d-allen-key/allenkey-scad-300x236.png)
+![](./allenkey-300x199.png) ![](./allenkey-scad-300x236.png)

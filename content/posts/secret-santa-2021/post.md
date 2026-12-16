@@ -6,7 +6,7 @@ updated: '2025-08-28T11:46:11'
 author: 'kefcom'
 categories: ['3d-printing', 'lasercutting', 'projects', 'vinylcutting']
 description: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2021 (Calvin & Hobbes canvas &am'
-ogImage: '/media/posts/secret-santa-2021/476837728_8567351000033608_8217521738773063197_n.jpg'
+ogImage: './476837728_8567351000033608_8217521738773063197_n.jpg'
 oldUrl: '/secret-santa-2021/'
 ---
 
@@ -29,4 +29,4 @@ Vandaag in de spotlight: Secret santa 2021 (Calvin & Hobbes canvas & rompertjes)
 
 **Foto’s:**
 
-![](/media/posts/secret-santa-2021/476837728_8567351000033608_8217521738773063197_n-300x268.jpg)
+![](./476837728_8567351000033608_8217521738773063197_n-300x268.jpg)

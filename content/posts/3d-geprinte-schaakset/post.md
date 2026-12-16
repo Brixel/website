@@ -6,7 +6,7 @@ updated: '2025-08-28T09:21:42'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? Een volledige schaakset inclusief bord zelf getekend en geprint. Hoe werkt het? Het schaakbord is in puzzelvorm gemaakt zodat je de witte en zwarte tegels in elkaar kan klikken. De volledi'
-ogImage: '/media/posts/3d-geprinte-schaakset/WP_20131214_002.jpg'
+ogImage: './WP_20131214_002.jpg'
 oldUrl: '/3d-geprinte-schaakset/'
 ---
 
@@ -34,4 +34,4 @@ Toen ik pas de 3D printer had zocht ik een leuke uitdaging om iets ‘nuttig’ 
 
 ### Foto’s:
 
-![](/media/posts/3d-geprinte-schaakset/WP_20131214_002-300x180.jpg) ![](/media/posts/3d-geprinte-schaakset/WP_20150522_21_27_38_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-schaakset/WP_20131206_006-300x180.jpg)
+![](./WP_20131214_002-300x180.jpg) ![](./WP_20150522_21_27_38_Pro-300x168.jpg) ![](./WP_20131206_006-300x180.jpg)

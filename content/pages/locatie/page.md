@@ -8,7 +8,7 @@ updated: '2026-12-16T16:03:43'
 author: 'admin'
 categories: []
 description: 'Hackerspace Brixel ligt op de Spalbeekstraat 34 in Spalbeek (Hasselt). De ingang bevindt zich aan de achterzijde van het gebouw.'
-ogImage: '/media/pages/locatie/DSC_0116-scaled.jpg'
+ogImage: './DSC_0116-scaled.jpg'
 oldUrl: '/locatie/'
 locatie:
   lat: 50.951
@@ -72,7 +72,7 @@ locatie:
     - '3D-printerhoek met 3 printers en een assortiment filament'
     - 'Varia: printplaten etsen, belichtingsbak, lockpickset en een assortiment sloten'
   photo:
-    src: '/media/pages/locatie/DSC_0116-scaled.jpg'
+    src: './DSC_0116-scaled.jpg'
     alt: 'Binnenkant van de ruimte van hackerspace Brixel'
   food:
     intro:

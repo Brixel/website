@@ -44,7 +44,7 @@
 	<div class="mx-auto flex h-16 max-w-5xl items-center gap-4 px-4">
 		<a href="/" class="flex items-center" aria-label="Brixel home">
 			<img
-				src="/media/shared/logo-full.svg"
+				src="/logo-full.svg"
 				alt="Brixel"
 				class="h-8 w-auto"
 				width="600"

@@ -6,7 +6,7 @@ updated: '2025-08-28T09:01:00'
 author: 'admin'
 categories: ['3d-printing', 'projects']
 description: 'Wat is het? Tandenborstelrobotjes zijn de kopjes van een tandenborstel, met een trilmotortje en een batterij. Door het trillen van de motor beweegt het geheel. Hoe werkt het? Door het trilmotortje van'
-ogImage: '/media/posts/tandenborstelrobots/WP_20140325_004.jpg'
+ogImage: './WP_20140325_004.jpg'
 oldUrl: '/tandenborstelrobots/'
 ---
 

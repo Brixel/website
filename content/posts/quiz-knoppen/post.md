@@ -6,7 +6,7 @@ updated: '2025-08-28T07:52:52'
 author: 'admin'
 categories: ['projects']
 description: 'Wat is het: Een reeks knoppen die gebruikt kunnen worden bij een quiz. Hoe werkt het: Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing.'
-ogImage: '/media/shared/quizbtns.jpg'
+ogImage: './quizbtns.jpg'
 oldUrl: '/quiz-knoppen/'
 ---
 
