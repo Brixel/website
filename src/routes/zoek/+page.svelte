@@ -54,7 +54,7 @@
 </script>
 
 <svelte:head>
-	<title>Zoeken — Brixel</title>
+	<title>Zoeken | Brixel</title>
 	<meta name="description" content="Zoek in alle berichten en pagina's van hackerspace Brixel." />
 	<meta name="robots" content="noindex" />
 </svelte:head>

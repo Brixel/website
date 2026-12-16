@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-	<title>{data.page.title} — Brixel</title>
+	<title>{data.page.title} | Brixel</title>
 	{#if data.page.description}
 		<meta name="description" content={data.page.description} />
 	{/if}

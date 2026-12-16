@@ -14,7 +14,7 @@
  * any other value names a custom route directory, e.g. `template: 'locatie'`
  * is rendered by src/routes/locatie/. Custom templates may carry their own
  * structured data in frontmatter (exposed as `data`), which is what their
- * route consumes — the markdown stays the single place where you can see
+ * route consumes; the markdown stays the single place where you can see
  * everything that ends up on the page.
  */
 import { readdir, readFile } from 'node:fs/promises';
@@ -147,7 +147,7 @@ export async function allPages(): Promise<Page[]> {
 }
 
 /**
- * Pages rendered by the generic markdown route src/routes/[slug]/ — every
+ * Pages rendered by the generic markdown route src/routes/[slug]/: every
  * page whose frontmatter does not declare a custom `template`. This is the
  * single source of truth for "which pages are standard"; routes, sitemap
  * and search all derive from it instead of hardcoding slugs.
@@ -212,7 +212,7 @@ export function summary(post: Piece): ContentMeta {
 
 const PHOTO_EXT = /\.(jpe?g|png|webp|gif)$/i;
 const NOT_A_PHOTO = /(logo|icon|avatar|banner|sidebar|button|favicon|cropped)/i;
-/** WordPress thumbnail variants like name-300x194.jpg — the original is kept. */
+/** WordPress thumbnail variants like name-300x194.jpg; the original is kept. */
 const WP_THUMBNAIL = /-\d{2,4}x\d{2,4}\.(jpe?g|png|webp)$/i;
 
 const isPhotoFile = (file: string) =>

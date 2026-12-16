@@ -1,4 +1,4 @@
-# Brixel — Hackerspace Hasselt (https://www.brixel.be)
+# Brixel | Hackerspace Hasselt (https://www.brixel.be)
 # Search crawlers, including AI search assistants, are welcome.
 # Training crawlers are excluded: search=yes, ai-input=yes, ai-train=no.
 

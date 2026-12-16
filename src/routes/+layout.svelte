@@ -19,7 +19,7 @@
 	<link rel="apple-touch-icon" href="/favicon.png" />
 	<link rel="canonical" href={canonical} />
 	<link rel="alternate" type="application/rss+xml" title="Brixel RSS" href="/rss.xml" />
-	<meta property="og:site_name" content="Brixel — Hackerspace Hasselt" />
+	<meta property="og:site_name" content="Brixel | Hackerspace Hasselt" />
 	<meta property="og:locale" content="nl_BE" />
 </svelte:head>
 

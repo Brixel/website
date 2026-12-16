@@ -6,11 +6,11 @@
 </script>
 
 <svelte:head>
-	<title>{data.page.title} — Brixel</title>
+	<title>{data.page.title} | Brixel</title>
 	{#if data.page.description}
 		<meta name="description" content={data.page.description} />
 	{/if}
-	<meta property="og:title" content="{data.page.title} — Brixel" />
+	<meta property="og:title" content="{data.page.title} | Brixel" />
 	{#if data.page.description}
 		<meta property="og:description" content={data.page.description} />
 	{/if}

@@ -49,7 +49,7 @@
 	href="/events/"
 	class="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1.5
 		font-mono text-xs tracking-wider uppercase transition-colors hover:bg-surface-alt"
-	title="Spacestatus — klik voor onze openingsuren"
+	title="Spacestatus: klik voor onze openingsuren"
 >
 	{@render dot()}
 	{#if status === 'open'}

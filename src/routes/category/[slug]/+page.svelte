@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-	<title>Categorie: {data.slug} — Brixel</title>
+	<title>Categorie: {data.slug} | Brixel</title>
 	<meta name="description" content="Alle berichten in de categorie '{data.slug}'." />
 </svelte:head>
 

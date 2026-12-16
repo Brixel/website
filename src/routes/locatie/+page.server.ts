@@ -5,7 +5,7 @@ import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 
 /**
- * Structured content of content/pages/locatie/page.md — the `locatie:` block
+ * Structured content of content/pages/locatie/page.md: the `locatie:` block
  * in its frontmatter. The markdown file is the single place to edit address,
  * coordinates, parking, public transport and available material.
  */

@@ -7,9 +7,9 @@
 </script>
 
 <svelte:head>
-	<title>Nieuws — Brixel</title>
+	<title>Nieuws | Brixel</title>
 	<meta name="description" content="Alle nieuwsberichten van hackerspace Brixel." />
-	<meta property="og:title" content="Nieuws — Brixel" />
+	<meta property="og:title" content="Nieuws | Brixel" />
 	<meta property="og:description" content="Alle nieuwsberichten van hackerspace Brixel." />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="https://www.brixel.be/posts/" />

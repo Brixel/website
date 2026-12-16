@@ -189,7 +189,7 @@ async function download(absUrl, destAbs) {
 
 function yamlFrontmatter(fields) {
 	// JSON.stringify output is valid YAML 1.2 (double-quoted scalars); never
-	// unquote — descriptions and titles contain colons, quotes and more.
+	// unquote: descriptions and titles contain colons, quotes and more.
 	return Object.entries(fields)
 		.map(([k, v]) => `${k}: ${JSON.stringify(v)}`)
 		.join('\n');
@@ -413,14 +413,14 @@ async function main() {
 
 	if (reviewHits.length) {
 		const md = reviewHits
-			.map((h) => `- [ ] ${h.kind} \`${h.slug}\` (${h.oldUrl}) — patterns: ${h.hits.join(', ')}`)
+			.map((h) => `- [ ] ${h.kind} \`${h.slug}\` (${h.oldUrl}): patterns: ${h.hits.join(', ')}`)
 			.join('\n');
 		await writeFile(
 			path.join(CONTENT, 'REVIEW.md'),
 			`# Human review needed\n\nFlagged by the export script; content was NOT altered.\n\n${md}\n`,
 			'utf8'
 		);
-		console.log(`\n${reviewHits.length} pieces need review — see content/REVIEW.md`);
+		console.log(`\n${reviewHits.length} pieces need review, see content/REVIEW.md`);
 	}
 
 	const summary = {

@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-	<title>Nieuws (pagina {data.page}) — Brixel</title>
+	<title>Nieuws (pagina {data.page}) | Brixel</title>
 	<meta name="robots" content="noindex" />
 </svelte:head>
 

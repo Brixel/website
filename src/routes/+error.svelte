@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-	<title>{page.status === 404 ? '404' : 'Fout'} — Brixel</title>
+	<title>{page.status === 404 ? '404' : 'Fout'} | Brixel</title>
 	<meta name="robots" content="noindex" />
 </svelte:head>
 

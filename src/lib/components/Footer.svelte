@@ -33,7 +33,7 @@
 				vanaf 19:00
 			</p>
 			<p class="mt-2 text-sm text-muted">
-				<a href="/lid-worden/" class="underline decoration-border hover:text-text">Lid worden</a> — €15/maand
+				<a href="/lid-worden/" class="underline decoration-border hover:text-text">Lid worden</a>: €15/maand
 				(€10 studenten)
 			</p>
 		</div>

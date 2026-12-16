@@ -1,8 +1,8 @@
-# Brixel — Hackerspace Hasselt
+# Brixel | Hackerspace Hasselt
 
 > Brixel is de hackerspace van Hasselt (Spalbeek, België). Elke dinsdag en
 > vrijdag open vanaf 19:00. Elektronica, 3D-printen, lasercutting, haken,
-> vinyl cutting, programmeren — iedereen is welkom.
+> vinyl cutting, programmeren: iedereen is welkom.
 
 Belangrijke pagina's:
 
@@ -3793,7 +3793,7 @@ locatie:
 
 - URL: https://www.brixel.be/projecten/
 
-Projecten waar onze leden zoal mee bezig zijn (geweest) — van oud naar nieuw onderaan, nieuwste bovenaan.
+Projecten waar onze leden zoal mee bezig zijn (geweest), van oud naar nieuw onderaan, nieuwste bovenaan.
 
 ## Opendeurdag
 

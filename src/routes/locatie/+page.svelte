@@ -24,11 +24,11 @@
 </script>
 
 <svelte:head>
-	<title>{data.page.title} — Brixel</title>
+	<title>{data.page.title} | Brixel</title>
 	{#if data.page.description}
 		<meta name="description" content={data.page.description} />
 	{/if}
-	<meta property="og:title" content="{data.page.title} — Brixel" />
+	<meta property="og:title" content="{data.page.title} | Brixel" />
 	{#if data.page.description}
 		<meta property="og:description" content={data.page.description} />
 	{/if}
@@ -147,7 +147,7 @@
 						<a href={stop.url} class="font-medium underline decoration-border hover:text-text">
 							{stop.name}
 						</a>
-						<span class="text-muted"> — lijnen {stop.lines}</span>
+						<span class="text-muted">: lijnen {stop.lines}</span>
 					</li>
 				{/each}
 			</ul>
@@ -202,7 +202,7 @@
 						<a href={place.url} class="font-medium underline decoration-border hover:text-text">
 							{place.name}
 						</a>
-						<span class="text-muted"> — {place.address}</span>
+						<span class="text-muted">, {place.address}</span>
 					</li>
 				{/each}
 			</ul>

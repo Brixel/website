@@ -19,6 +19,6 @@ De uitnodigingslink staat achter een Turnstile-check (anti-spam). Vink hieronder
 <!--
   `template: 'slack'` routes this page to src/routes/slack/, which gates the
   invite link behind Cloudflare Turnstile (src/routes/slack/verify/+server.ts).
-  The invite URL deliberately does NOT appear in this file — it lives only in
+  The invite URL deliberately does NOT appear in this file: it lives only in
   the SLACK_INVITE_URL env var on the Worker.
 -->

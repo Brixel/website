@@ -9,12 +9,12 @@
 </script>
 
 <svelte:head>
-	<title>Brixel — Hackerspace Hasselt</title>
+	<title>Brixel | Hackerspace Hasselt</title>
 	<meta
 		name="description"
 		content="Brixel is de hackerspace van Hasselt: elke dinsdag en vrijdag open vanaf 19:00 in Spalbeek. Kom langs, maak, leer en experimenteer met ons."
 	/>
-	<meta property="og:title" content="Brixel — Hackerspace Hasselt" />
+	<meta property="og:title" content="Brixel | Hackerspace Hasselt" />
 	<meta
 		property="og:description"
 		content="Brixel is de hackerspace van Hasselt: elke dinsdag en vrijdag open vanaf 19:00 in Spalbeek."
@@ -58,7 +58,7 @@
 
 <section class="text-center">
 	<p class="font-mono text-xs tracking-widest text-muted uppercase">
-		Hackerspace Hasselt — Spalbeek
+		Hackerspace Hasselt · Spalbeek
 	</p>
 	<h1 class="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
 		Brixel<span
