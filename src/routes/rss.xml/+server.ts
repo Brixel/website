@@ -50,7 +50,10 @@ ${items}
 	</channel>
 </rss>`;
 
+	// application/xml, not application/rss+xml: browsers download the latter
+	// instead of showing it, and Cloudflare serves the prerendered file as
+	// application/xml anyway. Feed readers accept either.
 	return new Response(xml, {
-		headers: { 'content-type': 'application/rss+xml; charset=utf-8' }
+		headers: { 'content-type': 'application/xml; charset=utf-8' }
 	});
 }
