@@ -145,36 +145,6 @@
 	</div>
 </section>
 
-{#if data.projects.length}
-	<section class="mt-14">
-		<div class="flex items-baseline justify-between">
-			<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Laatste projecten</h2>
-			<a href="/projecten/" class="text-sm text-muted underline decoration-border hover:text-text">
-				alle projecten &raquo;
-			</a>
-		</div>
-		<div class="mt-3 grid gap-4 sm:grid-cols-3">
-			{#each data.projects as post (post.slug)}
-				<PostCard {post} image={post.image} />
-			{/each}
-		</div>
-	</section>
-{/if}
-
-<section class="mt-14">
-	<div class="flex items-baseline justify-between">
-		<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Nieuws</h2>
-		<a href="/posts/" class="text-sm text-muted underline decoration-border hover:text-text">
-			alle {data.total} berichten &raquo;
-		</a>
-	</div>
-	<div class="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-		{#each data.recent as post (post.slug)}
-			<PostCard {post} image={post.image} />
-		{/each}
-	</div>
-</section>
-
 <section class="mt-14">
 	<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Veelgestelde vragen</h2>
 	<div class="mt-3 divide-y divide-border rounded-lg border border-border bg-surface">
@@ -266,4 +236,34 @@
 			</div>
 		</details>
 			</div>
+</section>
+
+{#if data.projects.length}
+	<section class="mt-14">
+		<div class="flex items-baseline justify-between">
+			<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Laatste projecten</h2>
+			<a href="/projecten/" class="text-sm text-muted underline decoration-border hover:text-text">
+				alle projecten &raquo;
+			</a>
+		</div>
+		<div class="mt-3 grid gap-4 sm:grid-cols-3">
+			{#each data.projects as post (post.slug)}
+				<PostCard {post} image={post.image} />
+			{/each}
+		</div>
+	</section>
+{/if}
+
+<section class="mt-14">
+	<div class="flex items-baseline justify-between">
+		<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Nieuws</h2>
+		<a href="/posts/" class="text-sm text-muted underline decoration-border hover:text-text">
+			alle {data.total} berichten &raquo;
+		</a>
+	</div>
+	<div class="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+		{#each data.recent as post (post.slug)}
+			<PostCard {post} image={post.image} />
+		{/each}
+	</div>
 </section>
