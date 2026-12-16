@@ -34,14 +34,6 @@ jobs:
       - run: pnpm check
       - run: pnpm build
       - run: node scripts/verify-migration.mjs
-      - name: Sync worker secrets (if set as repo secrets)
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          TURNSTILE_SECRET_KEY: ${{ secrets.TURNSTILE_SECRET_KEY }}
-          SLACK_INVITE_URL: ${{ secrets.SLACK_INVITE_URL }}
-        run: |
-          if [ -n "$TURNSTILE_SECRET_KEY" ]; then echo "$TURNSTILE_SECRET_KEY" | pnpm exec wrangler secret put TURNSTILE_SECRET_KEY; fi
-          if [ -n "$SLACK_INVITE_URL" ]; then echo "$SLACK_INVITE_URL" | pnpm exec wrangler secret put SLACK_INVITE_URL; fi
       - name: Deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
