@@ -5,10 +5,7 @@
 	"compatibility_date": "2026-12-06",
 	"compatibility_flags": ["nodejs_als"],
 	"vars": {
-		// Public Turnstile sitekey for the /slack/ invite gate.
-		// Secrets (GitHub repo secrets, synced by .github/workflows/deploy.yml,
-		// or `wrangler secret put` once): TURNSTILE_SECRET_KEY, SLACK_INVITE_URL.
-		"PUBLIC_TURNSTILE_SITE_KEY": "REPLACE_WITH_TURNSTILE_SITEKEY"
+		"PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAGzAIrGYwx6GHqEL"
 	},
 	"assets": {
 		"binding": "ASSETS",
