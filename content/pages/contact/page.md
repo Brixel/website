@@ -20,6 +20,8 @@ Spalbeekstraat 34
 3510 Spalbeek (Hasselt)  
 [Statuten van Brixel VZW](/statuten/)
 
+Ondernemingsnummer (KBO): BE 0568.955.775
+
 Map en routebeschrijving: [google](https://www.google.be/maps/place/Spalbeekstraat+34,+3510+Hasselt/@50.9509395,5.2304809,17z/data=!3m1!4b1!4m2!3m1!1s0x47c13ccc0b9d69c3:0x95108d154eb182bc) - [openstreetmap](http://www.openstreetmap.org/#map=18/50.95112/5.23115)
 
 Bereik ons via E-mail: [info@brixel.be](mailto:info@brixel.be)
