@@ -14,7 +14,12 @@
 	interface TurnstileApi {
 		render: (
 			el: HTMLElement,
-			opts: { sitekey: string; callback: (t: string) => void; 'error-callback': () => void }
+			opts: {
+				sitekey: string;
+				theme: 'light' | 'dark' | 'auto';
+				callback: (t: string) => void;
+				'error-callback': () => void;
+			}
 		) => string;
 		remove: (id: string) => void;
 	}
@@ -32,6 +37,8 @@
 			if (api) {
 				widgetId = api.render(host, {
 					sitekey,
+					// The site has no dark mode; a dark widget would clash with the page.
+					theme: 'light',
 					callback: (t) => (token = t),
 					'error-callback': () => (errorMsg = 'Verificatie mislukt, probeer opnieuw.')
 				});
@@ -82,19 +89,19 @@
 	<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </svelte:head>
 
-<header class="mb-8">
+<header class="mb-8 max-w-2xl">
 	<p class="font-mono text-xs tracking-widest text-muted uppercase">~/{data.page.slug}</p>
 	<h1 class="mt-2 font-display text-3xl font-bold tracking-tight">{data.page.title}</h1>
 	<div
-		class="mt-2 max-w-2xl text-muted [&_a]:underline [&_a]:decoration-border [&_a]:hover:text-text"
+		class="mt-4 space-y-4 leading-relaxed text-muted [&_a]:underline [&_a]:decoration-border [&_a]:hover:text-text"
 	>
 		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
 		{@html data.page.html}
 	</div>
 </header>
 
-<section class="mx-auto max-w-2xl">
-	<div class="rounded-lg border border-border bg-surface p-5">
+<section class="max-w-2xl" aria-label="Slack-uitnodiging">
+	<div class="rounded-lg border border-border bg-surface p-6">
 		{#if inviteUrl}
 			<p class="text-sm text-muted">Je Slack-uitnodigingslink:</p>
 			<p class="mt-2 break-all">
@@ -106,7 +113,11 @@
 				</a>
 			</p>
 		{:else}
-			<div bind:this={host} class="mt-2"></div>
+			<h2 class="font-display text-lg font-semibold">Vraag je uitnodiging aan</h2>
+			<p class="mt-1 text-sm text-muted">
+				Bevestig dat je geen robot bent en klik daarna op de knop.
+			</p>
+			<div bind:this={host} class="mt-5 min-h-[65px]"></div>
 			{#if !sitekey}
 				<p class="mt-2 text-sm text-danger">
 					Turnstile is nog niet geconfigureerd (PUBLIC_TURNSTILE_SITE_KEY ontbreekt). Mail
