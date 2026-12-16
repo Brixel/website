@@ -89,7 +89,7 @@
 	<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </svelte:head>
 
-<header class="mb-8 max-w-2xl">
+<header class="mb-8">
 	<p class="font-mono text-xs tracking-widest text-muted uppercase">~/{data.page.slug}</p>
 	<h1 class="mt-2 font-display text-3xl font-bold tracking-tight">{data.page.title}</h1>
 	<div
@@ -100,7 +100,7 @@
 	</div>
 </header>
 
-<section class="max-w-2xl" aria-label="Slack-uitnodiging">
+<section aria-label="Slack-uitnodiging">
 	<div class="rounded-lg border border-border bg-surface p-6">
 		{#if inviteUrl}
 			<p class="text-sm text-muted">Je Slack-uitnodigingslink:</p>
