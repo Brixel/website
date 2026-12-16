@@ -19,9 +19,43 @@
 		`https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${data.locatie.lat}%2C${data.locatie.lon}`
 	);
 
-	const directions = (dLat: number, dLon: number) =>
-		`https://maps.google.com/maps?daddr=${dLat},${dLon}`;
+	// Let visitors pick their own navigation app instead of forcing Google.
+	const routeProviders = [
+		{
+			label: 'Google Maps',
+			url: (lat: number, lon: number) =>
+				`https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}`
+		},
+		{
+			label: 'Apple Kaarten',
+			url: (lat: number, lon: number) => `https://maps.apple.com/?daddr=${lat},${lon}`
+		},
+		{
+			label: 'Waze',
+			url: (lat: number, lon: number) => `https://waze.com/ul?ll=${lat},${lon}&navigate=yes`
+		},
+		{
+			label: 'OpenStreetMap',
+			url: (lat: number, lon: number) =>
+				`https://www.openstreetmap.org/directions?route=%3B${lat}%2C${lon}`
+		}
+	];
 </script>
+
+{#snippet routeLinks(lat: number, lon: number, label: string)}
+	<ul class="flex flex-wrap gap-2" aria-label={label}>
+		{#each routeProviders as provider (provider.label)}
+			<li>
+				<a
+					href={provider.url(lat, lon)}
+					class="inline-block rounded-md border border-border px-2.5 py-1 text-xs font-medium text-muted transition-colors hover:border-accent hover:text-text"
+				>
+					{provider.label}
+				</a>
+			</li>
+		{/each}
+	</ul>
+{/snippet}
 
 <svelte:head>
 	<title>{data.page.title} | Brixel</title>
@@ -69,12 +103,10 @@
 			{/each}
 		</address>
 		<p class="mt-3 text-sm text-muted">{data.locatie.firstVisit}</p>
-		<a
-			href={directions(data.locatie.lat, data.locatie.lon)}
-			class="mt-4 inline-block rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-accent-contrast transition-opacity hover:opacity-90"
-		>
-			Route plannen
-		</a>
+		<h3 class="mt-4 text-sm font-medium">Route plannen</h3>
+		<div class="mt-2">
+			{@render routeLinks(data.locatie.lat, data.locatie.lon, 'Route plannen naar Brixel')}
+		</div>
 	</div>
 
 	<div class="rounded-lg border border-border bg-surface p-5">
@@ -114,13 +146,11 @@
 		<ul class="mt-2 space-y-3 text-sm">
 			{#each data.locatie.parking as spot (spot.name)}
 				<li>
-					<a
-						href={directions(spot.lat, spot.lon)}
-						class="font-medium underline decoration-border hover:text-text"
-					>
-						{spot.name}
-					</a>
+					<p class="font-medium">{spot.name}</p>
 					<p class="mt-1 text-muted">{spot.note}</p>
+					<div class="mt-2">
+						{@render routeLinks(spot.lat, spot.lon, `Route plannen naar ${spot.name}`)}
+					</div>
 				</li>
 			{/each}
 		</ul>
