@@ -46,15 +46,33 @@
 </svelte:head>
 
 <article class="mx-auto max-w-5xl">
-	<header class="mb-8">
-		<div class="flex flex-wrap items-center gap-x-2 font-mono text-xs text-muted">
+	<header class="relative mb-8">
+		{#if data.post.ogImage}
+			<img
+				src={data.post.ogImage}
+				alt=""
+				aria-hidden="true"
+				loading="lazy"
+				decoding="async"
+				class="absolute top-0 right-0 size-24 rounded-lg border border-border object-cover sm:size-32"
+			/>
+		{/if}
+		<div
+			class="flex flex-wrap items-center gap-x-2 font-mono text-xs text-muted {data.post.ogImage
+				? 'pr-28 sm:pr-36'
+				: ''}"
+		>
 			<time datetime={data.post.date}>{dateFmt.format(new Date(data.post.date))}</time>
 			{#if data.post.author}
 				<span aria-hidden="true">·</span>
 				<span>door {data.post.author}</span>
 			{/if}
 		</div>
-		<h1 class="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
+		<h1
+			class="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl {data.post.ogImage
+				? 'pr-28 sm:pr-36'
+				: ''}"
+		>
 			{data.post.title}
 		</h1>
 		{#if data.post.categories.length}
