@@ -40,7 +40,7 @@ Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en ons 
 Door lid te worden geniet je van volgende voordelen:
 
 - Verzekering:  
-  Is je experiment misgelopen waardoor je schade aangericht hebt? Geen probleem. Alle brixel leden zijn verzekerd met een wettelijke-aansprakelijkheidsverzekering. Dit geld ook tijdens evenementen georganiseerd door brixel.
+  Is je experiment misgelopen waardoor je schade aangericht hebt? Geen probleem. Alle brixel leden zijn verzekerd met een wettelijke-aansprakelijkheidsverzekering. Dit geldt ook tijdens evenementen georganiseerd door brixel.
 - Vrije toegang tot onze toestellen:  
   Je mag vrij gebruik maken van al ons gereedschap en toestellen. Voor sommige toestellen dien je wel eerst een cursus te volgen of heb je speciale goedkeuring van de eigenaar nodig.
 - Toegang tot verbruiksmateriaal:  
