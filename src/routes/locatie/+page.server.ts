@@ -1,4 +1,5 @@
 import { getPage, summary } from '#lib/server/content';
+import { busStopsNear } from '#lib/server/delijn';
 
 import { error } from '@sveltejs/kit';
 
@@ -18,7 +19,6 @@ export interface LocatieData {
 	firstVisit: string;
 	train: { name: string; url: string; note: string };
 	parking: { name: string; lat: number; lon: number; note: string }[];
-	busStops: { name: string; id: number; url: string; lines: string }[];
 	funTransport: { title: string; body: string }[];
 	materiaal: string[];
 	photo: { src: string; alt: string };
@@ -43,8 +43,11 @@ export interface LocatieData {
 export const load: PageServerLoad = async () => {
 	const page = await getPage('locatie');
 	if (!page || page.template !== 'locatie') error(404, 'Pagina niet gevonden');
+	const locatie = page.data.locatie as LocatieData;
 	return {
 		page: { ...summary(page), html: page.html },
-		locatie: page.data.locatie as LocatieData
+		locatie,
+		// Live from De Lijn open data at build time (see src/lib/server/delijn.ts).
+		busStops: await busStopsNear(locatie.lat, locatie.lon)
 	};
 };

@@ -37,19 +37,6 @@ locatie:
       lat: 50.952081
       lon: 5.231906
       note: "Parking aan de school. Met de auto richting het noorden, en dan een smal straatje in. Voetpad 't Geheugenlaantje loopt tot aan de space."
-  busStops:
-    - name: 'Spalbeek Centrum'
-      id: 403317
-      url: 'https://www.delijn.be/nl/haltes/halte/403317/Spalbeek_Centrum'
-      lines: '35c, 91, 414, H21'
-    - name: 'Spalbeek Kerk'
-      id: 407593
-      url: 'https://www.delijn.be/nl/haltes/halte/407593/Spalbeek_Kerk'
-      lines: 'H12, H21'
-    - name: 'Spalbeek Spalbeekstraat'
-      id: 403322
-      url: 'https://www.delijn.be/nl/haltes/halte/403322/Spalbeek_Spalbeekstraat'
-      lines: '35c, 299'
   funTransport:
     - title: 'Boot'
       body: 'Aanmeren in de sportjachthaven van Hasselt, daarna met de bus via het station van Hasselt.'

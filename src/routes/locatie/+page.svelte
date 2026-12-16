@@ -171,16 +171,29 @@
 		</div>
 		<div class="rounded-lg border border-border bg-surface p-5">
 			<h3 class="font-display font-bold">Bus</h3>
-			<ul class="mt-1 space-y-2 text-sm">
-				{#each data.locatie.busStops as stop (stop.id)}
+			<ul class="mt-2 space-y-3 text-sm">
+				{#each data.busStops as stop (stop.name)}
 					<li>
 						<a href={stop.url} class="font-medium underline decoration-border hover:text-text">
 							{stop.name}
 						</a>
-						<span class="text-muted">: lijnen {stop.lines}</span>
+						<span class="text-muted"> · {stop.distance} m</span>
+						<ul class="mt-1.5 flex flex-wrap gap-1.5" aria-label="Lijnen aan {stop.name}">
+							{#each stop.lines as line (`${line.number} ${line.description}`)}
+								<li class="rounded border border-border px-1.5 py-0.5 text-xs text-muted">
+									<span class="font-mono font-semibold text-text">{line.number}</span>
+									{line.description}
+								</li>
+							{/each}
+						</ul>
 					</li>
 				{/each}
 			</ul>
+			<p class="mt-4 text-xs text-muted">
+				Bron: <a href="https://data.delijn.be" class="underline decoration-border hover:text-text">
+					De Lijn open data
+				</a>, bijgewerkt bij elke build.
+			</p>
 		</div>
 	</div>
 

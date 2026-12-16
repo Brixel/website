@@ -1,0 +1,830 @@
+{
+	"/haltes/indebuurt/50.951,5.2306?radius=600&maxAantalHaltes=20": {
+		"haltes": [
+			{
+				"type": "DELIJN",
+				"id": "403316",
+				"naam": "Spalbeek Centrum",
+				"afstand": 33,
+				"geoCoordinaat": {
+					"latitude": 50.95076,
+					"longitude": 5.23088
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403316/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403316/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403316/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "403317",
+				"naam": "Spalbeek Centrum",
+				"afstand": 77,
+				"geoCoordinaat": {
+					"latitude": 50.9508,
+					"longitude": 5.23166
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403317/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403317/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403317/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "403323",
+				"naam": "Spalbeek Spalbeekstraat",
+				"afstand": 374,
+				"geoCoordinaat": {
+					"latitude": 50.94765,
+					"longitude": 5.23119
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403323/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403323/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403323/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "403322",
+				"naam": "Spalbeek Spalbeekstraat",
+				"afstand": 390,
+				"geoCoordinaat": {
+					"latitude": 50.94779,
+					"longitude": 5.22834
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403322/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403322/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403322/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "403148",
+				"naam": "Kermt Hommelbergstraat",
+				"afstand": 450,
+				"geoCoordinaat": {
+					"latitude": 50.95063,
+					"longitude": 5.23699
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403148/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403148/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403148/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "403327",
+				"naam": "Spalbeek Molenstraat kapel",
+				"afstand": 459,
+				"geoCoordinaat": {
+					"latitude": 50.95064,
+					"longitude": 5.22409
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403327/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403327/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403327/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "403149",
+				"naam": "Kermt Hommelbergstraat",
+				"afstand": 516,
+				"geoCoordinaat": {
+					"latitude": 50.950543,
+					"longitude": 5.237914
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403149/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403149/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403149/dienstregelingen"
+					}
+				]
+			},
+			{
+				"type": "DELIJN",
+				"id": "402976",
+				"naam": "Spalbeek De Gaer",
+				"afstand": 571,
+				"geoCoordinaat": {
+					"latitude": 50.95614,
+					"longitude": 5.23078
+				},
+				"links": [
+					{
+						"rel": "lijnrichtingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/402976/lijnrichtingen"
+					},
+					{
+						"rel": "real-time",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/402976/real-time"
+					},
+					{
+						"rel": "dienstregelingen",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/402976/dienstregelingen"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/indebuurt/50.951,5.2306?radius=600&maxAantalHaltes=20"
+			}
+		]
+	},
+	"/haltes/4/403316/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "347",
+				"richting": "HEEN",
+				"omschrijving": "Hulst - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "349",
+				"richting": "TERUG",
+				"omschrijving": "Hulst - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403316/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/403317/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "347",
+				"richting": "TERUG",
+				"omschrijving": "Hasselt - Hulst",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "349",
+				"richting": "HEEN",
+				"omschrijving": "Hasselt - Hulst",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403317/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/403323/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "560",
+				"richting": "TERUG",
+				"omschrijving": "Diest - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/560/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "569",
+				"richting": "TERUG",
+				"omschrijving": "Herk-de-Stad - Viversel",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/569/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403323/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/403322/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "560",
+				"richting": "HEEN",
+				"omschrijving": "Hasselt - Diest",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/560/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "569",
+				"richting": "HEEN",
+				"omschrijving": "Viversel - Herk-de-Stad",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/569/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403322/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/403148/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "347",
+				"richting": "TERUG",
+				"omschrijving": "Hasselt - Hulst",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "349",
+				"richting": "HEEN",
+				"omschrijving": "Hasselt - Hulst",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403148/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/403327/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403327/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/403149/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "347",
+				"richting": "HEEN",
+				"omschrijving": "Hulst - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "349",
+				"richting": "TERUG",
+				"omschrijving": "Hulst - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/403149/lijnrichtingen"
+			}
+		]
+	},
+	"/haltes/4/402976/lijnrichtingen": {
+		"lijnrichtingen": [
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "347",
+				"richting": "HEEN",
+				"omschrijving": "Hulst - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "349",
+				"richting": "TERUG",
+				"omschrijving": "Hulst - Hasselt",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnrichtingen/TERUG"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "951",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-West",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen/HEEN"
+					}
+				]
+			},
+			{
+				"entiteitnummer": "4",
+				"lijnnummer": "953",
+				"richting": "HEEN",
+				"omschrijving": "Limburg-Zuid",
+				"links": [
+					{
+						"rel": "detail",
+						"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen/HEEN"
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/haltes/4/402976/lijnrichtingen"
+			}
+		]
+	},
+	"/lijnen/4/347": {
+		"entiteitnummer": "4",
+		"lijnnummer": "347",
+		"lijnnummerPubliek": "347",
+		"omschrijving": "Hulst - Hasselt",
+		"vervoerRegioCode": "LI",
+		"publiek": true,
+		"vervoertype": "BUS",
+		"bedieningtype": "NORMAAL",
+		"vervoerslaag": "Aanvullend net functioneel",
+		"lijnGeldigVan": "2026-11-09",
+		"lijnGeldigTot": "2027-01-03",
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347"
+			},
+			{
+				"rel": "lijnkleuren",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnkleuren"
+			},
+			{
+				"rel": "lijnrichtingen",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/lijnrichtingen"
+			},
+			{
+				"rel": "gemeenten",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/347/gemeenten"
+			}
+		]
+	},
+	"/lijnen/4/349": {
+		"entiteitnummer": "4",
+		"lijnnummer": "349",
+		"lijnnummerPubliek": "349",
+		"omschrijving": "Hasselt - Hulst",
+		"vervoerRegioCode": "LI",
+		"publiek": true,
+		"vervoertype": "BUS",
+		"bedieningtype": "NORMAAL",
+		"vervoerslaag": "Aanvullend net functioneel",
+		"lijnGeldigVan": "2026-11-09",
+		"lijnGeldigTot": "2027-01-03",
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349"
+			},
+			{
+				"rel": "lijnkleuren",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnkleuren"
+			},
+			{
+				"rel": "lijnrichtingen",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/lijnrichtingen"
+			},
+			{
+				"rel": "gemeenten",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/349/gemeenten"
+			}
+		]
+	},
+	"/lijnen/4/951": {
+		"entiteitnummer": "4",
+		"lijnnummer": "951",
+		"lijnnummerPubliek": "Flex",
+		"omschrijving": "Limburg-West",
+		"vervoerRegioCode": "LI",
+		"publiek": true,
+		"vervoertype": "BUS",
+		"bedieningtype": "FLEX",
+		"vervoerslaag": "Vervoer op Maat",
+		"lijnGeldigVan": "2026-11-09",
+		"lijnGeldigTot": "2027-01-03",
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951"
+			},
+			{
+				"rel": "lijnkleuren",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnkleuren"
+			},
+			{
+				"rel": "lijnrichtingen",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/lijnrichtingen"
+			},
+			{
+				"rel": "gemeenten",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/951/gemeenten"
+			}
+		]
+	},
+	"/lijnen/4/953": {
+		"entiteitnummer": "4",
+		"lijnnummer": "953",
+		"lijnnummerPubliek": "Flex",
+		"omschrijving": "Limburg-Zuid",
+		"vervoerRegioCode": "LI",
+		"publiek": true,
+		"vervoertype": "BUS",
+		"bedieningtype": "FLEX",
+		"vervoerslaag": "Vervoer op Maat",
+		"lijnGeldigVan": "2026-11-09",
+		"lijnGeldigTot": "2027-01-03",
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953"
+			},
+			{
+				"rel": "lijnkleuren",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnkleuren"
+			},
+			{
+				"rel": "lijnrichtingen",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/lijnrichtingen"
+			},
+			{
+				"rel": "gemeenten",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/953/gemeenten"
+			}
+		]
+	},
+	"/lijnen/4/560": {
+		"entiteitnummer": "4",
+		"lijnnummer": "560",
+		"lijnnummerPubliek": "56",
+		"omschrijving": "Hasselt - Diest",
+		"vervoerRegioCode": "LI",
+		"publiek": true,
+		"vervoertype": "BUS",
+		"bedieningtype": "NORMAAL",
+		"vervoerslaag": "Aanvullend net cadans",
+		"lijnGeldigVan": "2026-11-09",
+		"lijnGeldigTot": "2027-01-03",
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/560"
+			},
+			{
+				"rel": "lijnkleuren",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/560/lijnkleuren"
+			},
+			{
+				"rel": "lijnrichtingen",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/560/lijnrichtingen"
+			},
+			{
+				"rel": "gemeenten",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/560/gemeenten"
+			}
+		]
+	},
+	"/lijnen/4/569": {
+		"entiteitnummer": "4",
+		"lijnnummer": "569",
+		"lijnnummerPubliek": "569",
+		"omschrijving": "Viversel - Herk-de-Stad",
+		"vervoerRegioCode": "LI",
+		"publiek": true,
+		"vervoertype": "BUS",
+		"bedieningtype": "NORMAAL",
+		"vervoerslaag": "Aanvullend net functioneel",
+		"lijnGeldigVan": "2026-11-09",
+		"lijnGeldigTot": "2027-01-03",
+		"links": [
+			{
+				"rel": "self",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/569"
+			},
+			{
+				"rel": "lijnkleuren",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/569/lijnkleuren"
+			},
+			{
+				"rel": "lijnrichtingen",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/569/lijnrichtingen"
+			},
+			{
+				"rel": "gemeenten",
+				"url": "https://api.delijn.be/DLKernOpenData/api/v1/lijnen/4/569/gemeenten"
+			}
+		]
+	}
+}
