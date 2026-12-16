@@ -24,7 +24,19 @@ export interface LocatieData {
 	photo: { src: string; alt: string };
 	food: {
 		intro: string[];
-		takeout: { name: string; address: string; url: string }[];
+		takeout: {
+			title: string;
+			places: {
+				name: string;
+				type?: string;
+				address: string;
+				url: string;
+				distance?: string;
+				phone?: string;
+				website?: string;
+				note?: string;
+			}[];
+		}[];
 	};
 }
 

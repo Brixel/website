@@ -3757,36 +3757,86 @@ locatie:
       - Zelf iets koken of opwarmen? Er is een basis aan kookmateriaal aanwezig
         in de keuken.
     takeout:
-      - name: Frituur 'Fritstop' Spalbeek
-        address: Diestersteenweg 357, 3510 Kermt
-        url: https://www.google.be/maps/place/Fritstop/@50.9478247,5.2289979,18.4z
-      - name: Frituur 'Chanry' Kermt
-        address: Diestersteenweg 181, 3510 Kermt
-        url: https://www.google.be/maps/place/Chanry+bvba/@50.9476629,5.2516041,18.4z
-      - name: Frituur 't specialleke' Berbroek
-        address: Steenweg 93, 3540 Herk-de-Stad
-        url: https://www.google.be/maps/@50.947012,5.2032307,18.4z
-      - name: Frituur 't berbroekeneerke' Berbroek
-        address: Kapelstraat 42, 3540 Berbroek (Herk-de-Stad)
-        url: https://www.google.be/maps/@50.9502166,5.2080621,18.4z
-      - name: Frituur 'Chanry' Herk-de-Stad
-        address: Diestsesteenweg 16, 3540 Herk-de-Stad
-        url: https://www.google.be/maps/place/Chanry+Herk+De+Stad/@50.9410041,5.1618263,17z
-      - name: Stoemp Deluxe 24/7 automaten (vegan food)
-        address: Diestersteenweg 4, Kuringen
-        url: https://maps.app.goo.gl/xH6dPYiK8x2cFDzw7
-      - name: Ali Baba Döner Kebab
-        address: Diestersteenweg 147, 3510 Hasselt
-        url: https://www.google.be/maps/place/Ali+Baba+Doner+Kebab/@50.9456423,5.2570557,17z
-      - name: Eethuis Spalbeek
-        address: Diestersteenweg 315, 3510 Spalbeek
-        url: https://www.google.be/maps/@50.9477773,5.2351645,18.4z
-      - name: Tasty Wok (Chinees)
-        address: Steenweg 54, Berbroek (Herk-de-Stad)
-        url: https://www.google.be/maps/@50.9474241,5.2080071,19.9z
-      - name: Little India
-        address: Steenweg 27, 3540 Berbroek
-        url: https://www.google.be/maps/@50.9480428,5.2125496,18.27z
+      - title: Frituur / snackbar
+        places:
+          - name: Frituur 'Fritstop' Spalbeek
+            address: Diestersteenweg 357, 3510 Kermt
+            url: https://www.google.com/maps/search/?api=1&query=Fritstop,+Diestersteenweg+357,+3510+Kermt
+            distance: 400 m
+            phone: 011 35 13 11
+            website: https://www.fritstop.be/
+          - name: Frituur 'Chanry' Kermt
+            address: Diestersteenweg 181, 3510 Kermt
+            url: https://www.google.com/maps/search/?api=1&query=Chanry,+Diestersteenweg+181,+3510+Kermt
+            distance: 2,2 km
+            phone: 011 87 20 50
+          - name: Frituur 't Specialleke' Berbroek
+            address: Steenweg 93, 3540 Herk-de-Stad
+            url: https://www.google.com/maps/search/?api=1&query=Frituur+%27t+Specialleke,+Steenweg+93,+3540+Herk-de-Stad
+            distance: 2,0 km
+            phone: 013 30 55 29
+          - name: Frituur 't Berbroekeneerke' Berbroek
+            address: Kapelstraat 42, 3540 Berbroek (Herk-de-Stad)
+            url: https://www.google.com/maps/search/?api=1&query=Frituur+%27t+Berbroekeneerke,+Kapelstraat+42,+3540+Herk-de-Stad
+            distance: 1,7 km
+            phone: 013 55 54 37
+          - name: Frituur 'Chanry' Herk-de-Stad
+            address: Diestsesteenweg 16, 3540 Herk-de-Stad
+            url: https://www.google.com/maps/search/?api=1&query=Chanry,+Diestsesteenweg+16,+3540+Herk-de-Stad
+            distance: 5,3 km
+            phone: 013 55 28 97
+      - title: Afhaalautomaat (vegan)
+        places:
+          - name: Stoemp Deluxe (Tools & Fixings)
+            address: Diestersteenweg 4, 3510 Kuringen
+            url: https://www.google.com/maps/search/?api=1&query=Stoemp+Deluxe,+Diestersteenweg+4,+3510+Hasselt
+            distance: 4 km
+            website: https://www.stoempdeluxe.be/take-away
+            note: 24/7 automaat met verse kant-en-klaarmaaltijden; opwarmen kan in de
+              microgolfoven van de space.
+          - name: Stoemp Deluxe (Kindcentrum Straal)
+            address: Stevoortse Kiezel 119, 3510 Kuringen
+            url: https://www.google.com/maps/search/?api=1&query=Stoemp+Deluxe,+Stevoortse+Kiezel+119,+3510+Hasselt
+            distance: 5,1 km
+            website: https://www.stoempdeluxe.be/take-away
+            note: 24/7 automaat met verse kant-en-klaarmaaltijden; opwarmen kan in de
+              microgolfoven van de space.
+      - title: Wereldkeuken
+        places:
+          - name: Ali Baba Kermt
+            type: Kebab / grill / pizza
+            address: Diestersteenweg 147, 3510 Hasselt
+            url: https://www.google.com/maps/search/?api=1&query=Ali+Baba+D%C3%B6ner+Kebab,+Diestersteenweg+147,+3510+Hasselt
+            distance: 2,4 km
+            phone: 011 87 34 68
+            website: https://www.facebook.com/Alibabakermt1997/
+            note: Geen Bancontact of maaltijdcheques.
+          - name: Antalya Kermt
+            type: Kebab / grill / pizza
+            address: Diestersteenweg 217, 3510 Hasselt
+            url: https://www.google.com/maps/search/?api=1&query=Kebab+Antalya,+Diestersteenweg+217,+3510+Hasselt
+            distance: 1,8 km
+            phone: 011 75 48 07
+          - name: Eethuis Spalbeek
+            type: Traditioneel / Balkan / klassieke keuken
+            address: Diestersteenweg 315, 3510 Spalbeek
+            url: https://www.google.com/maps/search/?api=1&query=Eethuis+Spalbeek,+Diestersteenweg+315,+3510+Hasselt
+            distance: 550 m
+            phone: 011 76 70 02
+          - name: Tasty Wok Berbroek
+            type: Chinees wokrestaurant
+            address: Steenweg 54, 3540 Berbroek (Herk-de-Stad)
+            url: https://www.google.com/maps/search/?api=1&query=Tasty+Wok,+Steenweg+54,+3540+Herk-de-Stad
+            distance: 1,9 km
+            phone: 013 66 63 11
+            website: https://tastywok.be/
+          - name: Little India Berbroek
+            type: Indische take-out
+            address: Steenweg 27, 3540 Berbroek
+            url: https://www.google.com/maps/search/?api=1&query=Little+India,+Steenweg+27,+3540+Herk-de-Stad
+            distance: 1,3 km
+            phone: 013 29 70 59
+            note: Parkeren op de pechstrook.
 ```
 
 ## Projecten

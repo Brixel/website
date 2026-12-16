@@ -196,16 +196,54 @@
 		</ul>
 		<details class="mt-4">
 			<summary class="cursor-pointer font-display font-semibold"> Take-out in de buurt </summary>
-			<ul class="mt-3 space-y-2 text-sm">
-				{#each data.locatie.food.takeout as place (place.name)}
-					<li>
-						<a href={place.url} class="font-medium underline decoration-border hover:text-text">
-							{place.name}
-						</a>
-						<span class="text-muted">, {place.address}</span>
-					</li>
+			<div class="mt-4 space-y-6">
+				{#each data.locatie.food.takeout as group (group.title)}
+					<div>
+						<h3 class="font-mono text-xs tracking-widest text-muted uppercase">{group.title}</h3>
+						<ul class="mt-2 grid gap-3 sm:grid-cols-2">
+							{#each group.places as place (place.name)}
+								<li class="rounded-md border border-border p-4 text-sm">
+									<p class="font-medium">{place.name}</p>
+									{#if place.type}
+										<p class="text-muted">{place.type}</p>
+									{/if}
+									<p class="mt-2">
+										<a href={place.url} class="underline decoration-border hover:text-text">
+											{place.address}
+										</a>
+										{#if place.distance}
+											<span class="text-muted"> · {place.distance}</span>
+										{/if}
+									</p>
+									{#if place.phone || place.website}
+										<p class="mt-1 text-muted">
+											{#if place.phone}
+												<a
+													href="tel:+32{place.phone.replace(/\D/g, '').slice(1)}"
+													class="underline decoration-border hover:text-text"
+												>
+													{place.phone}
+												</a>
+											{/if}
+											{#if place.phone && place.website}
+												<span aria-hidden="true"> · </span>
+											{/if}
+											{#if place.website}
+												<a href={place.website} class="underline decoration-border hover:text-text">
+													website
+												</a>
+											{/if}
+										</p>
+									{/if}
+									{#if place.note}
+										<p class="mt-1 text-muted">{place.note}</p>
+									{/if}
+								</li>
+							{/each}
+						</ul>
+					</div>
 				{/each}
-			</ul>
+			</div>
 		</details>
 	</div>
 </section>
