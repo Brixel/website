@@ -75,10 +75,10 @@
 	<div class="mt-6 flex flex-wrap items-center justify-center gap-3">
 		<StatusBadge />
 		<a
-			href="/lid-worden/"
+			href="#kom-kennis-maken"
 			class="rounded-md bg-accent px-4 py-2 font-medium text-accent-contrast transition-opacity hover:opacity-90"
 		>
-			Kom langs op een open avond
+			Kom kennis maken!
 		</a>
 		<a
 			href="/posts/"
@@ -117,6 +117,31 @@
 				€15/maand, €10 voor studenten. Maar proberen mag gratis.
 			</p>
 		</a>
+	</div>
+</section>
+
+<section class="mt-14" id="kom-kennis-maken">
+	<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Kom kennis maken!</h2>
+	<div
+		class="prose prose-sm mt-3 max-w-none rounded-lg border border-border bg-surface p-5 text-muted"
+	>
+		<p>
+			Zin om kennis te maken met Brixel? Super! Elke dinsdag en vrijdag kan je 's avonds zomaar
+			binnenwandelen en kennis maken met de hackerspace. De ingang is aan de achterkant van het
+			gebouw, waar er ook parkeerplaats is voorzien. Kom gerust binnen!
+		</p>
+		<p>
+			Als je een laptop wil gebruiken kan je gebruik maken van onze WiFi netwerk. De naam en
+			wachtwoord voor de wifi vind je op het prikbord naast de ingang. Iets drinken is ook altijd
+			een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te verkrijgen.
+			Indien er een <a href="/locatie/#food">meme-kitchen event</a> gepland is, kan je ook inschrijven
+			om mee te eten. In de keuken is het huiselijk en gezellig.
+		</p>
+		<p>
+			<em>
+				check eerst even op de <a href="/events/">evenementen pagina</a> of we effectief open zijn
+			</em>
+		</p>
 	</div>
 </section>
 
@@ -240,33 +265,5 @@
 				</p>
 			</div>
 		</details>
-		<details class="group px-5 py-4">
-			<summary
-				class="cursor-pointer list-none font-display font-semibold group-open:text-accent
-					marker:content-none"
-			>
-				<span class="mr-2 font-mono text-accent" aria-hidden="true">&gt;</span>Kom kennis maken!
-			</summary>
-			<div class="prose prose-sm mt-3 max-w-none text-muted">
-				<p>
-					Zin om kennis te maken met Brixel? Super! Elke dinsdag en vrijdag kan je 's avonds zomaar
-					binnenwandelen en kennis maken met de hackerspace. De ingang is aan de achterkant van het
-					gebouw, waar er ook parkeerplaats is voorzien. Kom gerust binnen!
-				</p>
-				<p>
-					Als je een laptop wil gebruiken kan je gebruik maken van onze WiFi netwerk. De naam en
-					wachtwoord voor de wifi vind je op het prikbord naast de ingang. Iets drinken is ook
-					altijd een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te
-					verkrijgen. Indien er een
-					<a href="/meme-kitchen/">meme-kitchen event</a>
-					gepland is, kan je ook inschrijven om mee te eten. In de keuken is het huiselijk en gezellig.
-				</p>
-				<p>
-					<em>
-						check eerst even op de <a href="/events/">evenementen pagina</a> of we effectief open zijn
-					</em>
-				</p>
 			</div>
-		</details>
-	</div>
 </section>
