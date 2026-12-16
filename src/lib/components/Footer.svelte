@@ -6,7 +6,6 @@
 		{ href: 'https://x.com/hs_hasselt', label: 'X' },
 		{ href: 'https://www.youtube.com/@brixel3510', label: 'YouTube' },
 		{ href: 'https://github.com/Brixel', label: 'GitHub' },
-		{ href: 'https://www.meetup.com/brixel-hasselt/', label: 'Meetup' },
 		{ href: '/slack/', label: 'Slack' }
 	];
 </script>
