@@ -46,8 +46,7 @@
 				'https://mastodon.social/@brixel',
 				'https://x.com/hs_hasselt',
 				'https://www.youtube.com/@brixel3510',
-				'https://github.com/Brixel',
-				'https://www.meetup.com/brixel-hasselt/'
+				'https://github.com/Brixel'
 			]
 		},
 		null,
