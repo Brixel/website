@@ -61,6 +61,30 @@ function withLazyImages(html: string): string {
 	return html.replaceAll('<img ', '<img loading="lazy" decoding="async" ');
 }
 
+const IMG_ITEM = /(?:<a[^>]*>)?<img[^>]*>(?:<\/a>)?/g;
+
+/**
+ * Runs of image-only paragraphs (how marked renders consecutive `![..](..)`,
+ * including several images in one paragraph) become a masonry grid via CSS
+ * columns (see .prose .masonry in layout.css). A single image stays a normal
+ * full-width paragraph.
+ */
+function groupImages(html: string): string {
+	return html.replace(
+		/(?:<p>(?:(?:<a[^>]*>)?<img[^>]*>(?:<\/a>)?\s*)+<\/p>\s*)+/g,
+		(run) => {
+			const items = [...run.matchAll(IMG_ITEM)].map((m) => m[0]);
+			if (items.length < 2) return run;
+			return `<div class="masonry">
+${items
+				.map((it) => `<div class="masonry-item">${it}</div>`)
+				.join('
+')}
+</div>`;
+		}
+	);
+}
+
 function parseFrontmatter(raw: string): { fm: Record<string, unknown>; body: string } {
 	// \r?\n: the repo may be checked out with CRLF line endings (Windows).
 	const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n\r?\n?/);
@@ -93,7 +117,7 @@ async function readPiece(file: string, dirSlug: string, kind: 'post' | 'page'): 
 		description: fm.description ? String(fm.description) : null,
 		ogImage: fm.ogImage ? String(fm.ogImage) : null,
 		oldUrl: String(fm.oldUrl ?? ''),
-		html: withLazyImages(marked.parse(body, { async: false }) as string),
+		html: groupImages(withLazyImages(marked.parse(body, { async: false }) as string)),
 		data: fm
 	};
 }
