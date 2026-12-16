@@ -1,9 +1,10 @@
+import { SITE_ORIGIN } from '$app/env/public';
 import { allCategories, allPages, allPosts } from '#lib/server/content';
 
 export const prerender = true;
 export const trailingSlash = 'never';
 
-const SITE = 'https://www.brixel.be';
+const SITE = SITE_ORIGIN;
 
 function esc(value: string): string {
 	return value

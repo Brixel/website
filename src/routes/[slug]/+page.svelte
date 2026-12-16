@@ -14,10 +14,6 @@
 		<meta property="og:description" content={data.page.description} />
 	{/if}
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://www.brixel.be/{data.page.slug}" />
-	{#if data.page.ogImage}
-		<meta property="og:image" content="https://www.brixel.be{data.page.ogImage}" />
-	{/if}
 </svelte:head>
 
 <!-- Standard page width: every page spans the same max-w-5xl container as

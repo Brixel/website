@@ -1,10 +1,11 @@
+import { SITE_ORIGIN } from '$app/env/public';
 import { allPosts } from '#lib/server/content';
 
 export const prerender = true;
 // This is a file endpoint, not a page: no trailing slash.
 export const trailingSlash = 'never';
 
-const SITE = 'https://www.brixel.be';
+const SITE = SITE_ORIGIN;
 
 function esc(value: string): string {
 	return value

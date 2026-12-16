@@ -1,6 +1,7 @@
 <script lang="ts">
 	import PostCard from '#lib/components/PostCard.svelte';
 	import StatusBadge from '#lib/components/StatusBadge.svelte';
+	import { SITE_ORIGIN } from '$app/env/public';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -20,9 +21,6 @@
 		content="Brixel is de hackerspace van Hasselt: elke dinsdag en vrijdag open vanaf 19:00 in Spalbeek."
 	/>
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://www.brixel.be/" />
-	<meta property="og:image" content="https://www.brixel.be/logo.png" />
-	<meta name="twitter:card" content="summary" />
 	<script type="application/ld+json">
 {JSON.stringify(
 		{
@@ -30,8 +28,8 @@
 			'@type': 'Organization',
 			name: 'Brixel',
 			alternateName: 'Hackerspace Hasselt',
-			url: 'https://www.brixel.be/',
-			logo: 'https://www.brixel.be/logo.png',
+			url: `${SITE_ORIGIN}/`,
+			logo: `${SITE_ORIGIN}/logo.png`,
 			email: 'info@brixel.be',
 			address: {
 				'@type': 'PostalAddress',

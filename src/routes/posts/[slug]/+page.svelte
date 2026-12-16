@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { SITE_ORIGIN } from '$app/env/public';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -15,11 +16,6 @@
 		<meta property="og:description" content={data.post.description} />
 	{/if}
 	<meta property="og:type" content="article" />
-	<meta property="og:url" content="https://www.brixel.be/posts/{data.post.slug}" />
-	{#if data.post.ogImage}
-		<meta property="og:image" content="https://www.brixel.be{data.post.ogImage}" />
-	{/if}
-	<meta name="twitter:card" content={data.post.ogImage ? 'summary_large_image' : 'summary'} />
 	<meta name="article:published_time" content={new Date(data.post.date).toISOString()} />
 	<script type="application/ld+json">
 {JSON.stringify(
@@ -27,17 +23,17 @@
 			'@context': 'https://schema.org',
 			'@type': 'BlogPosting',
 			headline: data.post.title,
-			url: `https://www.brixel.be/posts/${data.post.slug}`,
+			url: `${SITE_ORIGIN}/posts/${data.post.slug}`,
 			datePublished: new Date(data.post.date).toISOString(),
 			...(data.post.updated
 				? { dateModified: new Date(data.post.updated).toISOString() }
 				: {}),
 			...(data.post.author ? { author: { '@type': 'Person', name: data.post.author } } : {}),
 			...(data.post.description ? { description: data.post.description } : {}),
-			...(data.post.ogImage ? { image: `https://www.brixel.be${data.post.ogImage}` } : {}),
-			publisher: { '@type': 'Organization', name: 'Brixel', url: 'https://www.brixel.be/' },
+			...(data.post.ogImage ? { image: `${SITE_ORIGIN}${data.post.ogImage}` } : {}),
+			publisher: { '@type': 'Organization', name: 'Brixel', url: `${SITE_ORIGIN}/` },
 			inLanguage: 'nl-BE',
-			mainEntityOfPage: `https://www.brixel.be/posts/${data.post.slug}`
+			mainEntityOfPage: `${SITE_ORIGIN}/posts/${data.post.slug}`
 		},
 		null,
 		2

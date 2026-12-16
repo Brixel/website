@@ -7,10 +7,11 @@
  * metadata and full Markdown body, so agents can read the whole site from a
  * single document.
  */
+import { SITE_ORIGIN } from '$app/env/public';
 import { stringify as stringifyYaml } from 'yaml';
 import { allPages, allPosts, newsPosts, type Piece } from './content';
 
-const SITE = 'https://www.brixel.be';
+const SITE = SITE_ORIGIN;
 
 /** Frontmatter keys every piece has; anything else is template-specific data. */
 const STANDARD_KEYS = new Set([

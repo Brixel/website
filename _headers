@@ -1,7 +1,7 @@
 # Agent-useful discovery headers + basic security headers.
 # Cloudflare Pages/Workers static assets _headers format.
 /*
-  Link: <https://www.brixel.be/llms.txt>; rel="describedby"
+  Link: </llms.txt>; rel="describedby"
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN

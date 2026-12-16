@@ -6,18 +6,32 @@
 	import Header from '#lib/components/Header.svelte';
 	import Footer from '#lib/components/Footer.svelte';
 	import { page } from '$app/state';
+	import { SITE_ORIGIN } from '$app/env/public';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
 
 	// Canonical URLs have no trailing slash (except the homepage itself).
-	const canonical = $derived(`https://www.brixel.be${page.url.pathname.replace(/(.)\/+$/, '$1')}`);
+	const canonical = $derived(`${SITE_ORIGIN}${page.url.pathname.replace(/(.)\/+$/, '$1')}`);
+
+	// Pages pass their image as data.page.ogImage / data.post.ogImage; everything
+	// else (home, listings, search, ...) gets the logo.
+	const ogImage = $derived.by(() => {
+		const data = page.data as {
+			page?: { ogImage?: string | null };
+			post?: { ogImage?: string | null };
+		};
+		return data.post?.ogImage ?? data.page?.ogImage ?? null;
+	});
 </script>
 
 <svelte:head>
 	<link rel="icon" href="/favicon.png" sizes="300x300" />
 	<link rel="apple-touch-icon" href="/favicon.png" />
 	<link rel="canonical" href={canonical} />
+	<meta property="og:url" content={canonical} />
+	<meta property="og:image" content="{SITE_ORIGIN}{ogImage ?? '/logo.png'}" />
+	<meta name="twitter:card" content={ogImage ? 'summary_large_image' : 'summary'} />
 	<link rel="alternate" type="application/rss+xml" title="Brixel RSS" href="/rss.xml" />
 	<meta property="og:site_name" content="Brixel | Hackerspace Hasselt" />
 	<meta property="og:locale" content="nl_BE" />
