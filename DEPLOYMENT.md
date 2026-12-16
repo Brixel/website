@@ -11,9 +11,8 @@ time. Server routes exist for future features (forms), not for rendering.
 
 ```bash
 pnpm install        # once
-pnpm build          # typecheck -> prerender -> worker
+pnpm build          # typecheck -> prerender (fails on broken or trailing-slash links) -> worker
 pnpm check          # wrangler types + svelte-check (0 errors expected)
-node scripts/verify-migration.mjs   # end-to-end link/redirect/media check (run after build)
 pnpm dev            # local dev server
 ```
 
@@ -22,8 +21,7 @@ pnpm dev            # local dev server
 Deployment runs from **GitHub Actions** (`.github/workflows/deploy.yml`), not from
 the Cloudflare dashboard:
 
-- **push to `main`** → `pnpm check` → `pnpm build` → `node scripts/verify-migration.mjs`
-  → `wrangler deploy` (Worker `website`, assets from `.svelte-kit/cloudflare/client`).
+- **push to `main`** → `pnpm check` → `pnpm build` → `wrangler deploy` (Worker `website`, assets from `.svelte-kit/cloudflare/client`).
 - **pull request** → same checks/build → `wrangler deploy --env preview`
   (Worker `website-preview`, at `https://website-preview.<account>.workers.dev`).
 
