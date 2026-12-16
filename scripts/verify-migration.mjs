@@ -9,8 +9,9 @@
 import { readFile, readdir, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const OUT = path.join(ROOT, '.svelte-kit', 'cloudflare', 'client');
 const results = { errors: [], warnings: [], ok: 0 };
 
@@ -73,6 +74,7 @@ const knownRedirects = new Set(
 		.filter((l) => l.startsWith('/'))
 		.map((l) => l.split(' ')[0])
 );
+
 const htmlFiles = await walk(OUT, '.html');
 for (const file of htmlFiles) {
 	const html = await readFile(file, 'utf8');

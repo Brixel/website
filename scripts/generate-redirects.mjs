@@ -5,8 +5,9 @@
  */
 import { writeFile, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const data = JSON.parse(await readFile(path.join(ROOT, 'content', 'redirects.json'), 'utf8'));
 
 const extra = [

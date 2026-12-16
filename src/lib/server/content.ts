@@ -1,7 +1,21 @@
 /**
- * Build-time content loader. Reads content/ (the migration source of truth)
- * and returns typed objects with rendered HTML. Only importable from server
- * code: every route is prerendered, so this never runs on the Worker.
+ * Build-time content loader. Reads content/ (the source of truth for all
+ * site content) and returns typed objects with rendered HTML. Only
+ * importable from server code: every route is prerendered, so this never
+ * runs on the Worker.
+ *
+ * Content model (see content/README.md):
+ *
+ *   content/posts/<slug>/post.md    -> /posts/<slug>/   (route posts/[slug])
+ *   content/pages/<slug>/page.md    -> /<slug>/
+ *
+ * A page's frontmatter `template` field decides which route renders it:
+ * the default ('default') is the generic markdown route src/routes/[slug]/,
+ * any other value names a custom route directory, e.g. `template: 'locatie'`
+ * is rendered by src/routes/locatie/. Custom templates may carry their own
+ * structured data in frontmatter (exposed as `data`), which is what their
+ * route consumes — the markdown stays the single place where you can see
+ * everything that ends up on the page.
  */
 import { readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -15,6 +29,13 @@ export interface ContentMeta {
 	title: string;
 	slug: string;
 	kind: 'post' | 'page';
+	/**
+	 * Which route renders this piece. 'default' = the generic markdown route
+	 * src/routes/[slug]/ (posts always use posts/[slug]). Any other value names
+	 * a custom route directory under src/routes/ (e.g. 'locatie' ->
+	 * src/routes/locatie/), and that route is responsible for the URL.
+	 */
+	template: string;
 	date: string;
 	updated: string | null;
 	author: string | null;
@@ -24,11 +45,14 @@ export interface ContentMeta {
 	oldUrl: string;
 }
 
-export interface Post extends ContentMeta {
+export interface Piece extends ContentMeta {
 	html: string;
+	/** The full parsed frontmatter, for template-specific structured data. */
+	data: Record<string, unknown>;
 }
 
-export type Page = Post;
+export type Post = Piece;
+export type Page = Piece;
 
 marked.setOptions({ gfm: true });
 
@@ -38,10 +62,13 @@ function withLazyImages(html: string): string {
 }
 
 function parseFrontmatter(raw: string): { fm: Record<string, unknown>; body: string } {
-	const match = raw.match(/^---\n([\s\S]*?)\n---\n\n?/);
+	// \r?\n: the repo may be checked out with CRLF line endings (Windows).
+	const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n\r?\n?/);
 	if (!match) throw new Error('missing frontmatter');
 	const fm = parseYaml(match[1]) as Record<string, unknown>;
-	return { fm, body: raw.slice(match[0].length) };
+	// HTML comments are authoring notes (e.g. "rendered by route X"), never content.
+	const body = raw.slice(match[0].length).replace(/<!--[\s\S]*?-->/g, '');
+	return { fm, body };
 }
 
 function toDate(value: unknown): string {
@@ -49,13 +76,14 @@ function toDate(value: unknown): string {
 	return String(value ?? '');
 }
 
-async function readPiece(file: string): Promise<Post> {
+async function readPiece(file: string): Promise<Piece> {
 	const raw = await readFile(file, 'utf8');
 	const { fm, body } = parseFrontmatter(raw);
 	return {
 		title: String(fm.title ?? ''),
 		slug: String(fm.slug ?? ''),
 		kind: fm.kind === 'page' ? 'page' : 'post',
+		template: String(fm.template ?? 'default'),
 		date: toDate(fm.date),
 		updated: fm.updated ? toDate(fm.updated) : null,
 		author: fm.author ? String(fm.author) : null,
@@ -63,14 +91,15 @@ async function readPiece(file: string): Promise<Post> {
 		description: fm.description ? String(fm.description) : null,
 		ogImage: fm.ogImage ? String(fm.ogImage) : null,
 		oldUrl: String(fm.oldUrl ?? ''),
-		html: withLazyImages(marked.parse(body, { async: false }) as string)
+		html: withLazyImages(marked.parse(body, { async: false }) as string),
+		data: fm
 	};
 }
 
-async function readAll(kind: 'post' | 'page'): Promise<Post[]> {
+async function readAll(kind: 'post' | 'page'): Promise<Piece[]> {
 	const dir = path.join(CONTENT_DIR, kind === 'post' ? 'posts' : 'pages');
 	if (!existsSync(dir)) return [];
-	const out: Post[] = [];
+	const out: Piece[] = [];
 	for (const entry of await readdir(dir, { withFileTypes: true })) {
 		if (!entry.isDirectory()) continue;
 		const file = path.join(dir, entry.name, kind === 'post' ? 'post.md' : 'page.md');
@@ -79,8 +108,8 @@ async function readAll(kind: 'post' | 'page'): Promise<Post[]> {
 	return out.sort((a, b) => b.date.localeCompare(a.date));
 }
 
-let postsCache: Post[] | null = null;
-let pagesCache: Post[] | null = null;
+let postsCache: Piece[] | null = null;
+let pagesCache: Piece[] | null = null;
 
 /** During `vite dev` the cache would hide frontmatter edits until restart. */
 const cacheable = !(import.meta.env as { DEV?: boolean }).DEV;
@@ -103,6 +132,16 @@ export async function getPost(slug: string): Promise<Post | null> {
 
 export async function getPage(slug: string): Promise<Page | null> {
 	return (await allPages()).find((p) => p.slug === slug) ?? null;
+}
+
+/**
+ * Pages rendered by the generic markdown route src/routes/[slug]/ — every
+ * page whose frontmatter does not declare a custom `template`. This is the
+ * single source of truth for "which pages are standard"; routes, sitemap
+ * and search all derive from it instead of hardcoding slugs.
+ */
+export async function standardPages(): Promise<Page[]> {
+	return (await allPages()).filter((p) => p.template === 'default');
 }
 
 export interface Category {
@@ -145,9 +184,9 @@ export async function postsPage(
 	};
 }
 
-/** Post summaries: everything except the rendered body. */
-export function summary(post: Post): ContentMeta {
-	const { html: _html, ...meta } = post;
+/** Post/page summaries: the metadata, without the rendered body or raw frontmatter. */
+export function summary(post: Piece): ContentMeta {
+	const { html: _html, data: _data, ...meta } = post;
 	return meta;
 }
 
@@ -162,7 +201,7 @@ export interface GalleryImage {
 
 const PHOTO_EXT = /\.(jpe?g|png|webp|gif)$/i;
 const NOT_A_PHOTO = /(logo|icon|avatar|banner|sidebar|button|favicon|cropped)/i;
-/** WordPress thumbnail variants like name-300x194.jpg — the original is kept. */
+/** WordPress thumbnail variants like name-300x194.jpg â€” the original is kept. */
 const WP_THUMBNAIL = /-\d{2,4}x\d{2,4}\.(jpe?g|png|webp)$/i;
 
 const isPhotoFile = (file: string) =>

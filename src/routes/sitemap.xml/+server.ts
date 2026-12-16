@@ -26,10 +26,10 @@ export async function GET(): Promise<Response> {
 		url('/', posts[0]?.updated),
 		url('/posts/'),
 		...posts.map((p) => url(`/posts/${p.slug}/`, p.updated)),
-		...pages
-			.filter((p) => p.slug !== 'home' && p.slug !== 'fotos')
-			.map((p) => url(`/${p.slug}/`, p.updated)),
-		url('/fotos/'),
+		// Every page lives at /<slug>/, including custom-template pages
+		// (locatie, fotos, projecten) — those URLs are served by their own
+		// route directories, so no special-casing is needed here.
+		...pages.filter((p) => p.slug !== 'home').map((p) => url(`/${p.slug}/`, p.updated)),
 		...categories.map((c) => url(`/category/${c.slug}/`))
 	];
 

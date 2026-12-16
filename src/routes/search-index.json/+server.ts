@@ -20,12 +20,18 @@ function toText(html: string): string {
 export async function GET(): Promise<Response> {
 	const [posts, pages] = await Promise.all([allPosts(), allPages()]);
 
+	// Body HTML plus the raw frontmatter, so structured data of custom-template
+	// pages (e.g. the `locatie:` block: coordinates, bus stop IDs, parking)
+	// stays searchable even though the page renders it as cards.
+	const textOf = (p: (typeof posts)[number]) =>
+		`${toText(p.html)} ${toText(JSON.stringify(p.data))}`.slice(0, 4000);
+
 	const index = [
 		...posts.map((p) => ({
 			title: p.title,
 			url: `/posts/${p.slug}/`,
 			description: p.description ?? '',
-			text: toText(p.html).slice(0, 4000),
+			text: textOf(p),
 			categories: p.categories,
 			date: p.date
 		})),
@@ -35,7 +41,7 @@ export async function GET(): Promise<Response> {
 				title: p.title,
 				url: `/${p.slug}/`,
 				description: p.description ?? '',
-				text: toText(p.html).slice(0, 4000),
+				text: textOf(p),
 				categories: [] as string[],
 				date: p.date
 			}))

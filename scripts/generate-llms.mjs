@@ -9,20 +9,47 @@
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = new URL('..', import.meta.url).pathname;
+import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
+
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const CONTENT = path.join(ROOT, 'content');
 const STATIC = path.join(ROOT, 'static');
 const SITE = 'https://www.brixel.be';
 
+/** Frontmatter keys every piece has; anything else is template-specific data. */
+const STANDARD_KEYS = new Set([
+	'title',
+	'slug',
+	'kind',
+	'template',
+	'date',
+	'updated',
+	'author',
+	'categories',
+	'description',
+	'ogImage',
+	'oldUrl'
+]);
+
 function parsePiece(raw) {
-	const match = raw.match(/^---\n([\s\S]*?)\n---\n\n?/);
-	const fm = {};
-	for (const line of match[1].split('\n')) {
-		const idx = line.indexOf(': ');
-		if (idx > 0) fm[line.slice(0, idx)] = line.slice(idx + 2).replace(/^"|"$/g, '');
-	}
-	return { fm, body: raw.slice(match[0].length).trim() };
+	// \r?\n: the repo may be checked out with CRLF line endings (Windows).
+	const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n\r?\n?/);
+	if (!match) throw new Error('missing frontmatter');
+	// Real YAML parsing: custom templates (e.g. locatie) have nested blocks.
+	const fm = parseYaml(match[1]);
+	// HTML comments are authoring notes, not content.
+	const body = raw
+		.slice(match[0].length)
+		.replace(/<!--[\s\S]*?-->/g, '')
+		.trim();
+	return { fm, body };
+}
+
+/** Template-specific frontmatter (everything beyond the standard keys). */
+function customData(fm) {
+	return Object.fromEntries(Object.entries(fm).filter(([k]) => !STANDARD_KEYS.has(k)));
 }
 
 async function readKind(kind, file) {
@@ -62,8 +89,8 @@ Belangrijke pagina's:
 - [Nieuws](${SITE}/posts/): nieuwsberichten (${news.length} berichten)
 - [Projecten](${SITE}/projecten/): overzicht van alle projectverslagen (${posts.length - news.length} posts)
 - [Events](${SITE}/events/): openingsuren en evenementen
-- [Foto's](${SITE}/fotos/): fotogalerij
 - [Locatie](${SITE}/locatie/): adres en routebeschrijving
+- [Foto's](${SITE}/fotos/): fotogalerij
 - [Lid worden](${SITE}/lid-worden/): lidmaatschap (€15/maand, €10 studenten)
 - [Huisregels](${SITE}/huisregels/): regels van de space
 - [Statuten](${SITE}/statuten/): statuten van Brixel VZW
@@ -82,12 +109,19 @@ Externe bronnen:
 	const fullParts = [overview, '\n---\n'];
 	for (const post of posts) {
 		fullParts.push(
-			`## ${post.fm.title}\n\n- URL: ${post.url}\n- Gepubliceerd: ${post.fm.date ?? 'onbekend'}\n- Auteur: ${post.fm.author ?? 'onbekend'}\n- Categorieën: ${post.fm.categories ?? '[]'}\n${post.fm.description ? `- Samenvatting: ${post.fm.description}\n` : ''}\n${post.body}\n`
+			`## ${post.fm.title}\n\n- URL: ${post.url}\n- Gepubliceerd: ${post.fm.date ?? 'onbekend'}\n- Auteur: ${post.fm.author ?? 'onbekend'}\n- Categorieën: ${JSON.stringify(post.fm.categories ?? [])}\n${post.fm.description ? `- Samenvatting: ${post.fm.description}\n` : ''}\n${post.body}\n`
 		);
 	}
 	fullParts.push('\n---\n');
 	for (const page of pages) {
-		fullParts.push(`## ${page.fm.title}\n\n- URL: ${page.url}\n\n${page.body}\n`);
+		let part = `## ${page.fm.title}\n\n- URL: ${page.url}\n\n${page.body}\n`;
+		// Custom-template pages (locatie, ...) keep their structured content in
+		// frontmatter; include it so agents get the same data the page renders.
+		const extra = customData(page.fm);
+		if (Object.keys(extra).length) {
+			part += `\nData (frontmatter):\n\n\`\`\`yaml\n${stringifyYaml(extra)}\`\`\`\n`;
+		}
+		fullParts.push(part);
 	}
 	await writeFile(path.join(STATIC, 'llms-full.txt'), fullParts.join('\n'), 'utf8');
 

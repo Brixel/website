@@ -6,27 +6,31 @@
 </script>
 
 <svelte:head>
-	<title>Projecten — Brixel</title>
-	<meta
-		name="description"
-		content="Projecten waar onze leden zoal mee bezig zijn (geweest): 3D-printen, lasercutting, elektronica, haken en meer."
-	/>
-	<meta property="og:title" content="Projecten — Brixel" />
-	<meta
-		property="og:description"
-		content="Projecten waar onze leden zoal mee bezig zijn (geweest): 3D-printen, lasercutting, elektronica, haken en meer."
-	/>
+	<title>{data.page.title} — Brixel</title>
+	{#if data.page.description}
+		<meta name="description" content={data.page.description} />
+	{/if}
+	<meta property="og:title" content="{data.page.title} — Brixel" />
+	{#if data.page.description}
+		<meta property="og:description" content={data.page.description} />
+	{/if}
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://www.brixel.be/projecten/" />
+	<meta property="og:url" content="https://www.brixel.be/{data.page.slug}/" />
+	{#if data.page.ogImage}
+		<meta property="og:image" content="https://www.brixel.be{data.page.ogImage}" />
+	{/if}
 </svelte:head>
 
 <header class="mb-8">
-	<p class="font-mono text-xs tracking-widest text-muted uppercase">~/projecten</p>
-	<h1 class="mt-2 font-display text-3xl font-bold tracking-tight">Projecten</h1>
-	<p class="mt-2 max-w-2xl text-muted">
-		Projecten waar onze leden zoal mee bezig zijn (geweest) — van oud naar nieuw onderaan, nieuwste
-		bovenaan.
-	</p>
+	<p class="font-mono text-xs tracking-widest text-muted uppercase">~/{data.page.slug}</p>
+	<h1 class="mt-2 font-display text-3xl font-bold tracking-tight">{data.page.title}</h1>
+	<!-- Intro paragraph lives in content/pages/projecten/page.md (the body). -->
+	<div
+		class="mt-2 max-w-2xl text-muted [&_a]:underline [&_a]:decoration-border [&_a]:hover:text-text"
+	>
+		<!-- eslint-disable-next-line svelte/no-at-html-tags -->
+		{@html data.page.html}
+	</div>
 </header>
 
 {#each data.years as year (year)}

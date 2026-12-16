@@ -13,16 +13,19 @@
  *
  * Usage: node scripts/export-wordpress.mjs [--base https://www.brixel.be]
  */
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import TurndownService from 'turndown';
+
+import { parse as parseYaml } from 'yaml';
 
 const BASE = process.argv.includes('--base')
 	? process.argv[process.argv.indexOf('--base') + 1]
 	: 'https://www.brixel.be';
 const API = `${BASE}/wp-json/wp/v2`;
-const ROOT = new URL('..', import.meta.url).pathname;
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const CONTENT = path.join(ROOT, 'content');
 
 const SPAM_PATTERNS = [
@@ -252,7 +255,10 @@ async function main() {
 		const oldUrl = new URL(wp.link, BASE).pathname;
 
 		let html = cleanHtml(wp.content.rendered);
-		if (kind === 'page' && slug in PAGE_OVERRIDES) html = PAGE_OVERRIDES[slug];
+		// Overridden pages are final Markdown: do not run them through
+		// turndown (it would escape the Markdown syntax, e.g. ## -> \\##).
+		const overridden = kind === 'page' && slug in PAGE_OVERRIDES;
+		if (overridden) html = PAGE_OVERRIDES[slug];
 
 		// ---- images: download + rewrite ----
 		const featured = wp._embedded?.['wp:featuredmedia']?.[0]?.source_url;
@@ -363,13 +369,26 @@ async function main() {
 			ogImage,
 			oldUrl
 		};
+		// Pages with a custom `template` (locatie, fotos, projectenen) are
+		// hand-maintained after the migration: a re-run of this export must
+		// not clobber their template marker, their structured frontmatter
+		// (e.g. the `locatie:` block) or their hand-written body.
+		const outFile = path.join(dir, kind === 'post' ? 'post.md' : 'page.md');
+		if (kind === 'page' && existsSync(outFile)) {
+			const prevRaw = await readFile(outFile, 'utf8');
+			const prevMatch = prevRaw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+			const prevFm = prevMatch ? parseYaml(prevMatch[1]) : null;
+			if (prevFm?.template && prevFm.template !== 'default') {
+				for (const [k, v] of Object.entries(prevFm)) {
+					if (k === 'template' || !(k in fields)) fields[k] = v;
+				}
+				md = prevRaw.slice(prevMatch[0].length).trim();
+			}
+		}
+
 		const fm = yamlFrontmatter(fields);
 		await mkdir(dir, { recursive: true });
-		await writeFile(
-			path.join(dir, kind === 'post' ? 'post.md' : 'page.md'),
-			`---\n${fm}\n---\n\n${md.trim()}\n`,
-			'utf8'
-		);
+		await writeFile(outFile, `---\n${fm}\n---\n\n${md.trim()}\n`, 'utf8');
 		manifest.push({ slug, kind, oldUrl, newUrl, title: wp.title.rendered, date: wp.date_gmt });
 		console.log(`  ${kind} ${slug} (${hits.length ? 'REVIEW' : 'ok'})`);
 	}

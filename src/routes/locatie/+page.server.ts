@@ -1,0 +1,34 @@
+import { getPage, summary } from '#lib/server/content';
+
+import { error } from '@sveltejs/kit';
+
+import type { PageServerLoad } from './$types';
+
+/**
+ * Structured content of content/pages/locatie/page.md — the `locatie:` block
+ * in its frontmatter. The markdown file is the single place to edit address,
+ * coordinates, parking, public transport and available material.
+ */
+export interface LocatieData {
+	lat: number;
+	lon: number;
+	w3w: { label: string; url: string };
+	pluscode: { label: string; url: string };
+	address: string[];
+	firstVisit: string;
+	train: { name: string; url: string; note: string };
+	parking: { name: string; lat: number; lon: number; note: string }[];
+	busStops: { name: string; id: number; url: string; lines: string }[];
+	funTransport: { title: string; body: string }[];
+	materiaal: string[];
+	photo: { src: string; alt: string };
+}
+
+export const load: PageServerLoad = async () => {
+	const page = await getPage('locatie');
+	if (!page || page.template !== 'locatie') error(404, 'Pagina niet gevonden');
+	return {
+		page: { ...summary(page), html: page.html },
+		locatie: page.data.locatie as LocatieData
+	};
+};
