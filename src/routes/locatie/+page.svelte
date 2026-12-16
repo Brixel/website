@@ -186,3 +186,26 @@
 	</div>
 </section>
 
+<section class="mt-10" id="food" aria-label="Food in da hood">
+	<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Food in da hood</h2>
+	<div class="mt-3 rounded-lg border border-border bg-surface p-5">
+		<ul class="list-disc space-y-1.5 pl-5 text-sm">
+			{#each data.locatie.food.intro as line (line)}
+				<li>{line}</li>
+			{/each}
+		</ul>
+		<details class="mt-4">
+			<summary class="cursor-pointer font-display font-semibold"> Take-out in de buurt </summary>
+			<ul class="mt-3 space-y-2 text-sm">
+				{#each data.locatie.food.takeout as place (place.name)}
+					<li>
+						<a href={place.url} class="font-medium underline decoration-border hover:text-text">
+							{place.name}
+						</a>
+						<span class="text-muted"> — {place.address}</span>
+					</li>
+				{/each}
+			</ul>
+		</details>
+	</div>
+</section>

@@ -8,8 +8,7 @@ were absent from the WXR export's attachment records.
 The `2015/09` restaurant images survived under WordPress's rename-on-reupload suffixes
 (`antalya.png` → `antalya-2.png`, `eethuisspalbeek.png` → `eethuisspalbeek-1.png`, ...).
 These are re-uploads of the same images (assumption: same or near-identical content;
-the originals no longer exist anywhere). They now live in
-`content/pages/meme-kitchen/images/` and the Markdown points at `/media/pages/meme-kitchen/...`.
+the originals no longer exist anywhere). They used to live in `content/pages/meme-kitchen/images/` (that page was removed in 2026-12; its food info moved to the Locatie page).
 
 - antalya-2.png / antalya-2-300x291.png
 - eethuisspalbeek-1.png / eethuisspalbeek-1-300x300.png
@@ -25,8 +24,7 @@ The Markdown keeps the original `/wp-content/uploads/...` references, which 404 
 
 Affected content:
 
-- `pages/meme-kitchen/page.md` — 20 menu-card photos from the 2020 meme kitchen event
-  (Ali, Antalya 2020, Chanry-Herk, little-india 2020, one Facebook photo)
+- `pages/meme-kitchen/page.md` (removed 2026-12, content moved to /locatie/#food) — 20 menu-card photos from the 2020 meme kitchen event (Ali, Antalya 2020, Chanry-Herk, little-india 2020, one Facebook photo)
 - `posts/bestaande-controller-aanpassen-update-2/post.md` — `IMG_20190304_161453.jpg`
 - `posts/soft-circuits-workshop/post.md` — `Workshop-soft-circuits-v2.pdf` (linked handout)
 - `pages/t-shirts-hoodies-2019/page.md` — `BrixelLogo-Middel.jpg` (merch mockup)

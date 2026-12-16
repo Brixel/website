@@ -74,6 +74,42 @@ locatie:
   photo:
     src: '/media/pages/locatie/DSC_0116-scaled.jpg'
     alt: 'Binnenkant van de ruimte van hackerspace Brixel'
+  food:
+    intro:
+      - 'In de space staat ons eigen fornuis: er kan dus gekookt worden, meer dan frieten uit de plaatselijke frituur.'
+      - 'Onder de noemer Meme Kitchen proberen we wekelijks iets lekkers op tafel te toveren. Schrijf je in via de events pagina.'
+      - 'Zelf iets koken of opwarmen? Er is een basis aan kookmateriaal aanwezig in de keuken.'
+    takeout:
+      - name: "Frituur 'Fritstop' Spalbeek"
+        address: 'Diestersteenweg 357, 3510 Kermt'
+        url: 'https://www.google.be/maps/place/Fritstop/@50.9478247,5.2289979,18.4z'
+      - name: "Frituur 'Chanry' Kermt"
+        address: 'Diestersteenweg 181, 3510 Kermt'
+        url: 'https://www.google.be/maps/place/Chanry+bvba/@50.9476629,5.2516041,18.4z'
+      - name: "Frituur 't specialleke' Berbroek"
+        address: 'Steenweg 93, 3540 Herk-de-Stad'
+        url: 'https://www.google.be/maps/@50.947012,5.2032307,18.4z'
+      - name: "Frituur 't berbroekeneerke' Berbroek"
+        address: 'Kapelstraat 42, 3540 Berbroek (Herk-de-Stad)'
+        url: 'https://www.google.be/maps/@50.9502166,5.2080621,18.4z'
+      - name: "Frituur 'Chanry' Herk-de-Stad"
+        address: 'Diestsesteenweg 16, 3540 Herk-de-Stad'
+        url: 'https://www.google.be/maps/place/Chanry+Herk+De+Stad/@50.9410041,5.1618263,17z'
+      - name: 'Stoemp Deluxe 24/7 automaten (vegan food)'
+        address: 'Diestersteenweg 4, Kuringen'
+        url: 'https://maps.app.goo.gl/xH6dPYiK8x2cFDzw7'
+      - name: 'Ali Baba Döner Kebab'
+        address: 'Diestersteenweg 147, 3510 Hasselt'
+        url: 'https://www.google.be/maps/place/Ali+Baba+Doner+Kebab/@50.9456423,5.2570557,17z'
+      - name: 'Eethuis Spalbeek'
+        address: 'Diestersteenweg 315, 3510 Spalbeek'
+        url: 'https://www.google.be/maps/@50.9477773,5.2351645,18.4z'
+      - name: 'Tasty Wok (Chinees)'
+        address: 'Steenweg 54, Berbroek (Herk-de-Stad)'
+        url: 'https://www.google.be/maps/@50.9474241,5.2080071,19.9z'
+      - name: 'Little India'
+        address: 'Steenweg 27, 3540 Berbroek'
+        url: 'https://www.google.be/maps/@50.9480428,5.2125496,18.27z'
 ---
 
 Hackerspace Brixel is gelegen op de Spalbeekstraat 34 in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek) ([Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(Belgi%C3%AB)>)). De ingang bevindt zich aan de achterzijde van het gebouw.

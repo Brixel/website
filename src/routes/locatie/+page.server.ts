@@ -22,6 +22,10 @@ export interface LocatieData {
 	funTransport: { title: string; body: string }[];
 	materiaal: string[];
 	photo: { src: string; alt: string };
+	food: {
+		intro: string[];
+		takeout: { name: string; address: string; url: string }[];
+	};
 }
 
 export const load: PageServerLoad = async () => {
