@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { afterNavigate } from '$app/navigation';
 	import StatusBadge from './StatusBadge.svelte';
 
 	const nav = [
@@ -15,12 +16,40 @@
 
 	let menuOpen = $state(false);
 	let variaOpen = $state(false);
+	let variaDesktop: HTMLDetailsElement | undefined = $state();
+
+	// Close the native <details> directly: bind:open only syncs via the async toggle event.
+	const closeVariaDesktop = () => variaDesktop?.removeAttribute('open');
+
+	// Client-side navigation keeps the header mounted, so menus must be closed explicitly.
+	afterNavigate(() => {
+		menuOpen = false;
+		variaOpen = false;
+		closeVariaDesktop();
+	});
+
+	function closeVariaOnOutsideClick(event: MouseEvent) {
+		if (!variaDesktop?.contains(event.target as Node)) closeVariaDesktop();
+	}
 </script>
+
+<svelte:window
+	onclick={closeVariaOnOutsideClick}
+	onkeydown={(e) => {
+		if (e.key === 'Escape') closeVariaDesktop();
+	}}
+/>
 
 <header class="sticky top-0 z-20 border-b border-border bg-bg/90 backdrop-blur">
 	<div class="mx-auto flex h-16 max-w-5xl items-center gap-4 px-4">
 		<a href="/" class="flex items-center" aria-label="Brixel — home">
-			<img src="/media/shared/logo-full.svg" alt="Brixel" class="h-8 w-auto" width="600" height="195" />
+			<img
+				src="/media/shared/logo-full.svg"
+				alt="Brixel"
+				class="h-8 w-auto"
+				width="600"
+				height="195"
+			/>
 		</a>
 
 		<nav class="ml-auto hidden items-center gap-1 md:flex" aria-label="Hoofdmenu">
@@ -33,7 +62,7 @@
 					{item.label}
 				</a>
 			{/each}
-			<details class="group relative">
+			<details class="group relative" bind:this={variaDesktop}>
 				<summary
 					class="flex cursor-pointer list-none items-center gap-1 rounded-md px-3 py-2
 						text-sm font-medium text-muted transition-colors marker:content-none
@@ -52,7 +81,7 @@
 					</svg>
 				</summary>
 				<div
-					class="absolute right-0 top-full z-30 mt-1 w-52 rounded-md border border-border
+					class="absolute top-full right-0 z-30 mt-1 w-52 rounded-md border border-border
 						bg-surface p-1 shadow-lg"
 				>
 					{#each varia as item (item.href)}
@@ -60,6 +89,7 @@
 							href={item.href}
 							class="block rounded-md px-3 py-2 text-sm font-medium text-muted
 								transition-colors hover:bg-surface-alt hover:text-text"
+							onclick={closeVariaDesktop}
 						>
 							{item.label}
 						</a>
@@ -162,7 +192,7 @@
 				{#each varia as item (item.href)}
 					<a
 						href={item.href}
-						class="block rounded-md py-2 pl-8 pr-3 text-sm font-medium text-muted
+						class="block rounded-md py-2 pr-3 pl-8 text-sm font-medium text-muted
 							hover:bg-surface-alt hover:text-text"
 						onclick={() => (menuOpen = false)}
 					>
