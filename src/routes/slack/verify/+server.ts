@@ -1,4 +1,5 @@
 import { json } from '@sveltejs/kit';
+import { env } from 'cloudflare:workers';
 
 import type { RequestHandler } from './$types';
 
@@ -7,8 +8,12 @@ import type { RequestHandler } from './$types';
 // invite URL come from Worker env (see DEPLOYMENT.md):
 //   wrangler secret put TURNSTILE_SECRET_KEY
 //   wrangler secret put SLACK_INVITE_URL
-// PUBLIC_TURNSTILE_SITE_KEY goes in wrangler.jsonc `vars`.
+// adapter-cloudflare v9 no longer passes `platform` to routes; bindings and
+// secrets are read from `cloudflare:workers` (stubbed by the adapter in dev).
 export const prerender = false;
+
+// Secrets aren't part of the generated `Env` type (wrangler types only sees vars).
+const secrets = env as Partial<Record<'TURNSTILE_SECRET_KEY' | 'SLACK_INVITE_URL', string>>;
 
 const SITEVERIFY = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 
@@ -17,9 +22,9 @@ const SITEVERIFY = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
 const FALLBACK_INVITE_URL =
 	'https://join.slack.com/t/brixel/shared_invite/zt-2xdgxf1k2-lFrJmpvv0x2HqSXyxmS1Qw';
 
-export const POST: RequestHandler = async ({ request, platform }) => {
-	const secret = platform?.env.TURNSTILE_SECRET_KEY ?? '';
-	const inviteUrl = platform?.env.SLACK_INVITE_URL ?? FALLBACK_INVITE_URL;
+export const POST: RequestHandler = async ({ request }) => {
+	const secret = secrets.TURNSTILE_SECRET_KEY ?? '';
+	const inviteUrl = secrets.SLACK_INVITE_URL ?? FALLBACK_INVITE_URL;
 
 	const body = (await request.json().catch(() => null)) as { token?: string } | null;
 	const token = body?.token ?? '';
