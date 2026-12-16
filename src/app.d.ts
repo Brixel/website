@@ -6,7 +6,15 @@ declare global {
 		// interface Locals {}
 		// interface PageData {}
 		// interface PageState {}
-		// interface Platform {}
+		interface Platform {
+			// Cloudflare Worker bindings (wrangler.jsonc vars + secrets) plus the
+			// custom keys used by the /slack/ Turnstile gate (see DEPLOYMENT.md).
+			env: Env & {
+				PUBLIC_TURNSTILE_SITE_KEY?: string;
+				TURNSTILE_SECRET_KEY?: string;
+				SLACK_INVITE_URL?: string;
+			};
+		}
 	}
 }
 

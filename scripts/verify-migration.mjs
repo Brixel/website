@@ -68,6 +68,10 @@ for (const ref of mediaRefs) {
 }
 
 // ---- 3. internal links in built HTML ----
+// Routes served by the Worker at runtime (prerender = false), so they have
+// no static file in the build output.
+const workerRoutes = new Set(['/slack', '/slack/verify']);
+
 const knownRedirects = new Set(
 	(await readFile(path.join(ROOT, '_redirects'), 'utf8'))
 		.split('\n')
@@ -94,6 +98,10 @@ for (const file of htmlFiles) {
 			path.join(OUT, clean, 'index.html')
 		];
 		if (candidates.some((c) => existsSync(c))) {
+			results.ok++;
+			continue;
+		}
+		if (workerRoutes.has(clean)) {
 			results.ok++;
 			continue;
 		}
