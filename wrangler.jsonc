@@ -13,16 +13,12 @@
 	},
 	"workers_dev": true,
 	"preview_urls": true,
-	"env": {
-		// PR preview deployments: build with CLOUDFLARE_ENV=preview, then `wrangler deploy`
-		// -> https://website-preview.<account>.workers.dev
-		"preview": {
-			"name": "website-preview",
-			"workers_dev": true,
-			// `vars` are not inherited by environments: repeat them here.
-			"vars": {
-				"PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAGzAIrGYwx6GHqEL"
-			}
+	// Worker Previews (`wrangler preview`), one per PR branch under this same
+	// Worker: https://<branch>-website.<account>.workers.dev. Previews don't
+	// inherit top-level settings, so repeat the vars here.
+	"previews": {
+		"vars": {
+			"PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAGzAIrGYwx6GHqEL"
 		}
 	}
 }

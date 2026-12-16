@@ -22,8 +22,15 @@ Deployment runs from **GitHub Actions** (`.github/workflows/deploy.yml`), not fr
 the Cloudflare dashboard:
 
 - **push to `main`** → `pnpm check` → `pnpm build` → `wrangler deploy` (Worker `website`, assets from `.svelte-kit/cloudflare/client`).
-- **pull request** → same checks, `pnpm build` with `CLOUDFLARE_ENV=preview` → `wrangler deploy`
-  (Worker `website-preview`, at `https://website-preview.<account>.workers.dev`).
+- **pull request** → same checks/build → `wrangler preview`: a Worker Preview of
+  `website` named after the branch, at `https://<branch>-website.<account>.workers.dev`
+  (e.g. `feat/add-test-page` → `feat-add-test-page-website.brixel.workers.dev`).
+  Production is not touched. The URL is posted as a PR comment, and the Preview
+  is deleted when the PR is closed. Preview settings come from the `previews`
+  block in `wrangler.jsonc`; Worker secrets are **not** inherited, set them once
+  in the Preview base config so `/slack/verify` works on previews:
+  `npx wrangler preview base-config secret put TURNSTILE_SECRET_KEY` and
+  `npx wrangler preview base-config secret put SLACK_INVITE_URL`.
 
 ### One-time setup
 
@@ -50,10 +57,9 @@ the Cloudflare dashboard:
    It is the origin of every absolute URL: canonical, `og:url`/`og:image`,
    sitemap, RSS, `robots.txt` and `llms.txt` (declared in `src/env.ts`).
 
-Local equivalent: `pnpm build && pnpm exec wrangler deploy` (for a preview, build
-with `CLOUDFLARE_ENV=preview`: `--env preview` on `wrangler deploy` is ignored
-because the Vite plugin fixes the environment at build time), `pnpm preview`
-for a local `wrangler dev`.
+Local equivalent: `pnpm build && pnpm exec wrangler deploy` (production) or
+`pnpm build && pnpm exec wrangler preview --name <name>` (a Preview),
+`pnpm preview` for a local `wrangler dev`.
 
 ## Post-deploy (Cloudflare dashboard)
 
