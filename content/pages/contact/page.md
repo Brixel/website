@@ -25,7 +25,7 @@ Ondernemingsnummer (KBO): BE 0568.955.775
 
 Bereik ons via E-mail: [info@brixel.be](mailto:info@brixel.be)
 
-Of volg ons op sociale media: [Bluesky](https://bsky.app/profile/brixel.be) - [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) \- [Meetup](http://www.meetup.com/Brixel-Hackerspace-Meetup-Spalbeek-Hasselt) - [Instagram](https://www.instagram.com/hackerspacebrixel/)
+Of volg ons op sociale media: [Bluesky](https://bsky.app/profile/brixel.be) - [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) - [Instagram](https://www.instagram.com/hackerspacebrixel/)
 
 
 Wil je bijdragen aan onze werking? Giften zijn altijd welkom op het rekeningnummer  
