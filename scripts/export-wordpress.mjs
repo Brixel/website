@@ -257,6 +257,8 @@ async function main() {
 		let html = cleanHtml(wp.content.rendered);
 		// Overridden pages are final Markdown: do not run them through
 		// turndown (it would escape the Markdown syntax, e.g. ## -> \\##).
+		// Overridden pages are final Markdown: do not run them through
+		// turndown (it would escape the Markdown syntax, e.g. ## -> \##).
 		const overridden = kind === 'page' && slug in PAGE_OVERRIDES;
 		if (overridden) html = PAGE_OVERRIDES[slug];
 
@@ -279,7 +281,7 @@ async function main() {
 			};
 		};
 
-		let md = turndown.turndown(html);
+		let md = overridden ? html : turndown.turndown(html);
 
 		// WordPress editor artifact: links whose href is a placeholder, with
 		// the real URL as the link text. Emit the bare URL (GFM autolinks it).
