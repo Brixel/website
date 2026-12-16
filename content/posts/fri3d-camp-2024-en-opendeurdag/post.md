@@ -1,6 +1,5 @@
 ---
 title: 'Fri3d Camp 2024 en opendeurdag'
-slug: 'fri3d-camp-2024-en-opendeurdag'
 kind: 'post'
 date: '2024-08-13T21:16:54'
 updated: '2024-08-20T19:00:00'

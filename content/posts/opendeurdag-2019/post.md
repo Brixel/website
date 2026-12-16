@@ -1,6 +1,5 @@
 ---
 title: 'Opendeurdag 2019'
-slug: 'opendeurdag-2019'
 kind: 'post'
 date: '2019-09-17T08:15:47'
 updated: '2019-09-17T08:15:47'

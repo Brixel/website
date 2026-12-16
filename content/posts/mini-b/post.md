@@ -1,6 +1,5 @@
 ---
 title: 'Mini-B'
-slug: 'mini-b'
 kind: 'post'
 date: '2018-11-07T19:21:43'
 updated: '2025-08-28T08:41:41'

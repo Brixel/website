@@ -1,6 +1,5 @@
 ---
 title: 'Aangepaste computermuis van Tom'
-slug: 'muis-tom'
 kind: 'post'
 date: '2018-12-16T20:04:11'
 updated: '2025-08-28T08:22:02'

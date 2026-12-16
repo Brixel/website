@@ -1,6 +1,5 @@
 ---
 title: '3D Geprinte grondbevochtiger'
-slug: '3d-geprinte-grondbevochtiger'
 kind: 'post'
 date: '2018-11-07T10:06:38'
 updated: '2025-08-28T09:22:47'

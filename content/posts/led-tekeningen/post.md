@@ -1,6 +1,5 @@
 ---
 title: 'LED tekeningen'
-slug: 'led-tekeningen'
 kind: 'post'
 date: '2018-11-07T19:31:05'
 updated: '2025-08-28T08:35:17'

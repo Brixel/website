@@ -359,7 +359,9 @@ async function main() {
 		const description = stripTags(wp.excerpt?.rendered ?? '').slice(0, 200) || null;
 		const fields = {
 			title: wp.title.rendered,
-			slug,
+			// Posts derive their slug from the content/posts/<slug>/ folder
+			// name (see src/lib/server/content.ts), so the field is omitted.
+			...(kind === 'page' ? { slug } : {}),
 			kind,
 			date: wp.date_gmt,
 			updated: wp.modified_gmt,

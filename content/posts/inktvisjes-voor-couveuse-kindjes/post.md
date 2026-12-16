@@ -1,6 +1,5 @@
 ---
 title: 'Inktvisjes voor couveuse kindjes'
-slug: 'inktvisjes-voor-couveuse-kindjes'
 kind: 'post'
 date: '2019-01-31T08:44:42'
 updated: '2025-08-28T08:10:53'

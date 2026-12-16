@@ -1,6 +1,5 @@
 ---
 title: 'Makerfaire Gent'
-slug: 'makerfaire-gent'
 kind: 'post'
 date: '2019-04-10T17:09:22'
 updated: '2019-04-10T17:09:22'

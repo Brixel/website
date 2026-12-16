@@ -1,6 +1,5 @@
 ---
 title: 'Hack week-end December 2018'
-slug: 'hack-week-end-december-2018'
 kind: 'post'
 date: '2018-11-27T13:09:19'
 updated: '2018-11-27T13:09:19'

@@ -1,6 +1,5 @@
 ---
 title: 'Onze secret santa inzending wint publieksprijs'
-slug: 'onze-secret-santa-inzending-wint-publieksprijs'
 kind: 'post'
 date: '2020-01-08T10:48:39'
 updated: '2020-01-08T10:48:39'

@@ -1,6 +1,5 @@
 ---
 title: 'Geocache online'
-slug: 'geocache-online'
 kind: 'post'
 date: '2019-03-13T10:05:41'
 updated: '2019-03-13T10:05:41'

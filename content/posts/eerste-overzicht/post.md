@@ -1,6 +1,5 @@
 ---
 title: 'Eerste overzicht'
-slug: 'eerste-overzicht'
 kind: 'post'
 date: '2019-01-16T09:02:46'
 updated: '2019-01-16T09:02:46'

@@ -1,6 +1,5 @@
 ---
 title: 'c64 recap and ram replacement'
-slug: 'c64-recap-and-ram-replacement'
 kind: 'post'
 date: '2019-11-02T18:06:45'
 updated: '2025-08-28T07:51:25'

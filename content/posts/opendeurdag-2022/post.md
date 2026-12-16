@@ -1,6 +1,5 @@
 ---
 title: 'Opendeurdag 2022'
-slug: 'opendeurdag-2022'
 kind: 'post'
 date: '2022-08-16T17:58:38'
 updated: '2024-08-13T21:18:50'

@@ -1,6 +1,5 @@
 ---
 title: 'We zijn weer open!'
-slug: 'we-zijn-weer-open'
 kind: 'post'
 date: '2021-08-27T09:31:29'
 updated: '2024-08-13T21:17:54'

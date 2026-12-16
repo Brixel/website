@@ -1,6 +1,5 @@
 ---
 title: 'Link&#8217;s master sword'
-slug: 'links-master-sword'
 kind: 'post'
 date: '2019-11-02T18:20:21'
 updated: '2025-08-28T07:50:00'

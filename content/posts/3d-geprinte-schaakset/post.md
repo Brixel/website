@@ -1,6 +1,5 @@
 ---
 title: '3D geprinte schaakset'
-slug: '3d-geprinte-schaakset'
 kind: 'post'
 date: '2018-11-07T14:15:15'
 updated: '2025-08-28T09:21:42'

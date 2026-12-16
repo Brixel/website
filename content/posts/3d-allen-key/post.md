@@ -1,6 +1,5 @@
 ---
 title: '3D Allen Key'
-slug: '3d-allen-key'
 kind: 'post'
 date: '2018-11-06T11:09:10'
 updated: '2025-08-28T11:29:38'

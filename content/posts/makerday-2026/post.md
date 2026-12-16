@@ -1,6 +1,5 @@
 ---
 title: 'Makerday 2026'
-slug: 'makerday-2026'
 kind: 'post'
 date: '2026-10-10T14:39:17'
 updated: '2026-10-10T14:39:17'

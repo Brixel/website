@@ -1,6 +1,5 @@
 ---
 title: 'Brixel nam deel aan het BK Powertool Dragracing 2018'
-slug: 'brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018'
 kind: 'post'
 date: '2018-11-26T13:35:12'
 updated: '2018-11-26T13:35:12'

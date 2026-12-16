@@ -76,12 +76,14 @@ function toDate(value: unknown): string {
 	return String(value ?? '');
 }
 
-async function readPiece(file: string): Promise<Piece> {
+async function readPiece(file: string, dirSlug: string, kind: 'post' | 'page'): Promise<Piece> {
 	const raw = await readFile(file, 'utf8');
 	const { fm, body } = parseFrontmatter(raw);
 	return {
 		title: String(fm.title ?? ''),
-		slug: String(fm.slug ?? ''),
+		// Posts: the folder name is the slug (the `slug:` frontmatter line is
+		// ignored and stripped on re-export). Pages keep their frontmatter slug.
+		slug: kind === 'post' ? dirSlug : String(fm.slug ?? dirSlug),
 		kind: fm.kind === 'page' ? 'page' : 'post',
 		template: String(fm.template ?? 'default'),
 		date: toDate(fm.date),
@@ -103,7 +105,7 @@ async function readAll(kind: 'post' | 'page'): Promise<Piece[]> {
 	for (const entry of await readdir(dir, { withFileTypes: true })) {
 		if (!entry.isDirectory()) continue;
 		const file = path.join(dir, entry.name, kind === 'post' ? 'post.md' : 'page.md');
-		if (existsSync(file)) out.push(await readPiece(file));
+		if (existsSync(file)) out.push(await readPiece(file, entry.name, kind));
 	}
 	return out.sort((a, b) => b.date.localeCompare(a.date));
 }

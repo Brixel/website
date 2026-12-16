@@ -1,6 +1,5 @@
 ---
 title: 'Soft Circuits'
-slug: 'soft-circuits'
 kind: 'post'
 date: '2019-05-13T06:59:58'
 updated: '2025-08-28T08:09:39'

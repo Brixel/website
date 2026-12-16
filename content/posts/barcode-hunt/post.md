@@ -1,6 +1,5 @@
 ---
 title: 'Barcode hunt'
-slug: 'barcode-hunt'
 kind: 'post'
 date: '2018-11-07T19:46:21'
 updated: '2025-08-28T08:28:01'

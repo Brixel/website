@@ -1,6 +1,5 @@
 ---
 title: 'Arcaduino'
-slug: 'arcaduino'
 kind: 'post'
 date: '2018-11-07T15:08:43'
 updated: '2025-08-28T09:14:24'

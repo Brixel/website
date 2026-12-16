@@ -1,6 +1,5 @@
 ---
 title: 'Brixel helpt Team Scheire tijdens de warmste makerspace'
-slug: 'brixel-helpt-team-scheire-tijdens-de-warmste-makerspace'
 kind: 'post'
 date: '2019-12-11T23:30:43'
 updated: '2019-12-11T23:30:43'

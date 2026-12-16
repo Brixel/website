@@ -1,6 +1,5 @@
 ---
 title: 'Aurora'
-slug: 'aurora'
 kind: 'post'
 date: '2018-11-07T15:29:27'
 updated: '2025-08-28T09:11:55'

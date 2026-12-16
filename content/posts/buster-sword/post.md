@@ -1,6 +1,5 @@
 ---
 title: 'Buster Sword'
-slug: 'buster-sword'
 kind: 'post'
 date: '2019-11-02T17:47:36'
 updated: '2025-08-28T07:54:21'

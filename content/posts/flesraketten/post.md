@@ -1,6 +1,5 @@
 ---
 title: 'Flesraketten'
-slug: 'flesraketten'
 kind: 'post'
 date: '2018-11-07T18:29:20'
 updated: '2025-08-28T09:06:31'

@@ -1,6 +1,5 @@
 ---
 title: 'De tweetende koffiepot'
-slug: 'de-tweetende-koffiepot'
 kind: 'post'
 date: '2018-11-07T19:01:46'
 updated: '2025-08-28T08:55:23'

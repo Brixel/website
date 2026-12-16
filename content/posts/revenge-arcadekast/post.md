@@ -1,6 +1,5 @@
 ---
 title: 'Revenge arcadekast'
-slug: 'revenge-arcadekast'
 kind: 'post'
 date: '2019-07-25T08:47:14'
 updated: '2025-08-28T08:04:58'

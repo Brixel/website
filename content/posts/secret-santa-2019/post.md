@@ -1,6 +1,5 @@
 ---
 title: 'Secret santa 2019'
-slug: 'secret-santa-2019'
 kind: 'post'
 date: '2019-12-15T12:00:00'
 updated: '2025-08-28T11:22:31'

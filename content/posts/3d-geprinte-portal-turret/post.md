@@ -1,6 +1,5 @@
 ---
 title: '3D geprinte portal turret'
-slug: '3d-geprinte-portal-turret'
 kind: 'post'
 date: '2018-11-07T14:57:05'
 updated: '2025-08-28T09:16:49'

@@ -1,6 +1,5 @@
 ---
 title: 'Quiz knoppen'
-slug: 'quiz-knoppen'
 kind: 'post'
 date: '2019-11-02T17:56:43'
 updated: '2025-08-28T07:52:52'

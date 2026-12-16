@@ -1,6 +1,5 @@
 ---
 title: 'DIY ambient led-kader'
-slug: 'diy-ambient-led-kader'
 kind: 'post'
 date: '2025-08-08T19:26:06'
 updated: '2025-08-08T19:29:19'

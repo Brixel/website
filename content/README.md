@@ -24,7 +24,7 @@ Standard keys (written by `scripts/export-wordpress.mjs`):
 | key           | meaning                                                      |
 | ------------- | ------------------------------------------------------------ |
 | `title`       | page/post title                                              |
-| `slug`        | URL slug                                         |
+| `slug`        | URL slug (pages only — posts derive it from the folder name) |
 | `kind`        | `post` or `page`                                             |
 | `template`    | which route renders the page — see below                     |
 | `date`        | published date                                               |

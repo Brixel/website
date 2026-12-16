@@ -1,6 +1,5 @@
 ---
 title: 'kamelenrace spel'
-slug: 'kamelenrace2'
 kind: 'post'
 date: '2021-08-27T06:56:35'
 updated: '2025-08-28T07:47:32'

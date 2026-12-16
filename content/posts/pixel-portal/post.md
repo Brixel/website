@@ -1,6 +1,5 @@
 ---
 title: 'Pixel Portal'
-slug: 'pixel-portal'
 kind: 'post'
 date: '2019-10-31T15:30:03'
 updated: '2025-08-28T08:02:16'

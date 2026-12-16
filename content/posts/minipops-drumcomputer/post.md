@@ -1,6 +1,5 @@
 ---
 title: 'MiniPops drumcomputer'
-slug: 'minipops-drumcomputer'
 kind: 'post'
 date: '2023-09-09T17:08:14'
 updated: '2025-01-15T08:53:13'

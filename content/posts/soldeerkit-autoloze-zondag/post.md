@@ -1,6 +1,5 @@
 ---
 title: 'Soldeerkit autoloze zondag'
-slug: 'soldeerkit-autoloze-zondag'
 kind: 'post'
 date: '2025-08-28T11:57:16'
 updated: '2025-08-28T11:57:16'

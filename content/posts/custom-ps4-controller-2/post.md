@@ -1,6 +1,5 @@
 ---
 title: 'Custom PS4 controller'
-slug: 'custom-ps4-controller-2'
 kind: 'post'
 date: '2019-07-23T12:52:05'
 updated: '2025-08-28T09:25:35'

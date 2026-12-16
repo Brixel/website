@@ -1,6 +1,5 @@
 ---
 title: 'purrChestrion'
-slug: 'purrchestrion'
 kind: 'post'
 date: '2025-08-26T15:28:28'
 updated: '2025-08-26T15:28:31'

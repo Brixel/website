@@ -1,6 +1,5 @@
 ---
 title: 'Optie 2 voortgang'
-slug: 'optie-2-voortgang'
 kind: 'post'
 date: '2019-01-22T13:55:49'
 updated: '2019-01-22T13:55:49'

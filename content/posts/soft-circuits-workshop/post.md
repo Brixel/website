@@ -1,6 +1,5 @@
 ---
 title: 'Soft Circuits workshop'
-slug: 'soft-circuits-workshop'
 kind: 'post'
 date: '2019-05-13T07:06:04'
 updated: '2019-05-13T07:06:04'

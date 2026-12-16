@@ -1,6 +1,5 @@
 ---
 title: 'Harry plotter'
-slug: 'harry-plotter'
 kind: 'post'
 date: '2018-11-07T19:09:38'
 updated: '2025-08-28T08:51:25'

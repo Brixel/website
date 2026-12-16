@@ -1,6 +1,5 @@
 ---
 title: 'gimx update #3'
-slug: 'gimx-update-3'
 kind: 'post'
 date: '2019-01-25T21:58:44'
 updated: '2019-01-25T21:58:44'

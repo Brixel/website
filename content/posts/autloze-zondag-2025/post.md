@@ -1,6 +1,5 @@
 ---
 title: 'Autloze zondag 2025'
-slug: 'autloze-zondag-2025'
 kind: 'post'
 date: '2025-08-28T09:45:23'
 updated: '2025-08-28T09:45:23'

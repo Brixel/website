@@ -1,6 +1,5 @@
 ---
 title: 'uDMX Blinkenleds'
-slug: 'udmx-blinkenleds'
 kind: 'post'
 date: '2019-11-02T17:04:13'
 updated: '2025-08-28T07:55:41'

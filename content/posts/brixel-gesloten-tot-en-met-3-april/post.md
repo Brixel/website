@@ -1,6 +1,5 @@
 ---
 title: 'Brixel gesloten tot en met 3 april.'
-slug: 'brixel-gesloten-tot-en-met-3-april'
 kind: 'post'
 date: '2020-03-13T09:15:41'
 updated: '2020-03-13T09:15:41'

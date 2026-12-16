@@ -1,6 +1,5 @@
 ---
 title: 'Ludolph the LED-nosed reindeer'
-slug: 'ludolph-the-led-nosed-reindeer'
 kind: 'post'
 date: '2018-11-07T19:17:08'
 updated: '2025-08-28T08:47:22'

@@ -1,6 +1,5 @@
 ---
 title: 'Buster de robot'
-slug: 'buster-de-robot'
 kind: 'post'
 date: '2018-11-07T19:25:47'
 updated: '2025-08-28T08:40:12'

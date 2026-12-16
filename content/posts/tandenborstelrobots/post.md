@@ -1,6 +1,5 @@
 ---
 title: 'Tandenborstelrobots'
-slug: 'tandenborstelrobots'
 kind: 'post'
 date: '2018-11-07T18:44:02'
 updated: '2025-08-28T09:01:00'

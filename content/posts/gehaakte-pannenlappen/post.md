@@ -1,6 +1,5 @@
 ---
 title: 'Gehaakte pannenlappen'
-slug: 'gehaakte-pannenlappen'
 kind: 'post'
 date: '2019-11-02T16:06:16'
 updated: '2025-08-28T07:59:44'

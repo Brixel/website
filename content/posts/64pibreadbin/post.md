@@ -1,6 +1,5 @@
 ---
 title: '64pi Breadbin'
-slug: '64pibreadbin'
 kind: 'post'
 date: '2019-11-02T16:38:49'
 updated: '2025-08-28T07:58:46'

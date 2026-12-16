@@ -1,6 +1,5 @@
 ---
 title: 'Spionnenspel'
-slug: 'spionnenspel'
 kind: 'post'
 date: '2018-11-07T18:16:55'
 updated: '2025-08-28T09:09:42'

@@ -1,6 +1,5 @@
 ---
 title: 'Yuri Gagarin space suit'
-slug: 'yuri-gagarin-space-suit'
 kind: 'post'
 date: '2018-11-14T10:50:43'
 updated: '2025-08-28T08:27:07'

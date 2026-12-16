@@ -1,6 +1,5 @@
 ---
 title: 'ESP32 Apparatenteller'
-slug: 'esp32-apparatenteller'
 kind: 'post'
 date: '2019-07-25T09:21:18'
 updated: '2025-08-28T08:03:18'

@@ -1,6 +1,5 @@
 ---
 title: 'Android Game Cheater'
-slug: 'android-game-cheater'
 kind: 'post'
 date: '2019-11-02T16:53:55'
 updated: '2025-08-28T07:57:26'

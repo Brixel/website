@@ -1,6 +1,5 @@
 ---
 title: '3D geprinte pokébal'
-slug: '3d-geprinte-pokebal'
 kind: 'post'
 date: '2018-11-07T14:39:39'
 updated: '2025-08-28T09:19:22'

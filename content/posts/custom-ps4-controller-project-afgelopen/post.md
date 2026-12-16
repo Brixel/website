@@ -1,6 +1,5 @@
 ---
 title: 'Custom PS4 controller project afgelopen.'
-slug: 'custom-ps4-controller-project-afgelopen'
 kind: 'post'
 date: '2019-07-23T12:39:35'
 updated: '2019-07-23T12:39:35'

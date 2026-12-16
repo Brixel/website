@@ -1,6 +1,5 @@
 ---
 title: 'bestaande controller aanpassen update 07/04/2019'
-slug: 'bestaande-controller-aanpassen-update-08-04-2019'
 kind: 'post'
 date: '2019-04-08T12:13:40'
 updated: '2019-04-08T12:13:40'

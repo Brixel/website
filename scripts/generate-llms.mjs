@@ -62,11 +62,13 @@ async function readKind(kind, file) {
 		if (!existsSync(file)) continue;
 		const raw = await readFile(file, 'utf8');
 		const { fm, body } = parsePiece(raw);
-		if (fm.slug === 'home') continue;
+		// Posts derive their slug from the folder name (no `slug:` frontmatter).
+		const slug = kind === 'post' ? entry.name : (fm.slug ?? entry.name);
+		if (slug === 'home') continue;
 		out.push({
 			fm,
 			body,
-			url: kind === 'post' ? `${SITE}/posts/${fm.slug}/` : `${SITE}/${fm.slug}/`
+			url: kind === 'post' ? `${SITE}/posts/${slug}/` : `${SITE}/${slug}/`
 		});
 	}
 	return out.sort((a, b) => (b.fm.date ?? '').localeCompare(a.fm.date ?? ''));
