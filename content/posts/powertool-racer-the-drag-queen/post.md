@@ -5,18 +5,18 @@ date: '2018-11-27T13:47:30'
 updated: '2025-08-28T08:24:33'
 author: 'admin'
 categories: ['projects']
-description: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De '
+description: 'Wat is het? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. Hoe werkt het? De '
 ogImage: '/media/shared/powertool.jpg'
 oldUrl: '/powertool-racer-the-drag-queen/'
 ---
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een bandschuurmachine omgebouwd tot roze race machine!
 
 Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De schakelaar van de bandschuurmachine is met een kabelbinder vastgemaakt zodat deze altijd ‘aan’ staat. Bij de start van de race krijgt de machine stroom en begint dan aan zijn tocht over de dragstrip.
 
@@ -28,7 +28,7 @@ De roze kleur komt van de naam (die we gekozen hadden nog voor we een machine ha
 
 We hebben een barbie (met baard!) in de bestuurder stoel geplaatst en hebben de wagen roze geverfd zodat het zeker een eye-catcher zou zijn.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 Houtbewerking
 

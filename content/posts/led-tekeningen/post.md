@@ -5,16 +5,16 @@ date: '2018-11-07T19:31:05'
 updated: '2025-08-28T08:35:17'
 author: 'admin'
 categories: ['projects']
-description: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een reeks foto&#8217;s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e'
+description: 'Wat is het? Een reeks foto&#8217;s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e'
 ogImage: '/media/shared/ledtekeningen.jpg'
 oldUrl: '/led-tekeningen/'
 ---
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een reeks foto’s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je een streep trekt waar de LED overal aan geweest is.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 Door een foto te nemen met een heel lange sluitertijd en er rustig met een lichtbron voor te bewegen (wij deden het met een blauwe LED, je kan bijvoorbeeld ook een zaklamp gebruiken).
 

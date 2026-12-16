@@ -5,16 +5,16 @@ date: '2018-11-07T19:21:43'
 updated: '2025-08-28T08:41:41'
 author: 'admin'
 categories: ['projects']
-description: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry '
+description: 'Wat is het? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry '
 ogImage: '/media/shared/40647538_1515307211904724_2441468021902934016_n.jpg'
 oldUrl: '/mini-b/'
 ---
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een [Raspberry Pi](https://web.archive.org/web/20231130015420/https://www.facebook.com/raspberrypi/?__tn__=K-R&eid=ARApVQQHM2XX-XPvbMEPXckZl3JV9OI5wB_ZGmW156gjK3lfdTqo6oPGc6jX6qD4elZrVEF0Feci5t-i&fref=mentions&__xts__%5B0%5D=68.ARA1DYFUeG2jw2oYH7nj_apAbC_q7aY5FlIsKeTygj1CIMuUi4Sf4b4aqX1D6VDil9mNh6t6KWT4CvSkKnNfhPgM1nF8FhC2HS6sKh82NSNzhY1Llhb0yQhTDfH-nbFp8OgrQkB-mvPans9nG9ZlIjY0flDDSCzkggpTqHVZQS0sRk90_TFOPS6PHBLGk6SqAEEC8Q) en een bluetooth speaker.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 In [Unity](https://web.archive.org/web/20231130015420/https://www.facebook.com/unity3d/?__tn__=K-R&eid=ARCHOAbtY05zBENe0Kt3GhjnONAVwyiQBdIFuTOMAADVLO6jUv2SO2T0O3hn-4e8rjElXGNIsHKmSNyM&fref=mentions&__xts__%5B0%5D=68.ARA1DYFUeG2jw2oYH7nj_apAbC_q7aY5FlIsKeTygj1CIMuUi4Sf4b4aqX1D6VDil9mNh6t6KWT4CvSkKnNfhPgM1nF8FhC2HS6sKh82NSNzhY1Llhb0yQhTDfH-nbFp8OgrQkB-mvPans9nG9ZlIjY0flDDSCzkggpTqHVZQS0sRk90_TFOPS6PHBLGk6SqAEEC8Q) (programma waar onder andere games mee gemaakt worden) hebben we een gezichtje gemaakt dat geanimeerd is en regelmatig veranderd (lachen, boos, slaperig…). De bluetooth speaker kan gebruikt worden om muziek te spelen en de ledstrip zorgt voor sfeerverlichting.
 

@@ -5,12 +5,12 @@ date: '2019-01-07T09:00:22'
 updated: '2025-08-28T08:12:42'
 author: 'admin'
 categories: ['projects']
-description: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Voor het secret santa event van facebook groep &#8216;make in belgium&#8217; maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D'
+description: 'Wat is het? Voor het secret santa event van facebook groep &#8216;make in belgium&#8217; maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D'
 ogImage: '/media/shared/secretsanta2018.jpg'
 oldUrl: '/secret-santa-2018/'
 ---
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Voor het secret santa event van facebook groep ‘make in belgium’ maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep.
 
@@ -18,7 +18,7 @@ Onze gelukkige was Dieter, die zichzelf beschreef als ‘Mechanieker met passie 
 
 Het lasercutten gebeurde door de [makerspace van de PXL](https://web.archive.org/web/20231130012447/http://makerspace.pxluhasselt.be/).
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De motorfiets is een lasercut stuk MDF van 3mm waarin de uren van de klok, de naam Dieter en het nummer 46 uitgesneden is.
 
@@ -32,7 +32,7 @@ Achteraan hebben we een stuk RGB ledstrip geplakt.
 
 Om mee te doen aan het secret santa event, en omdat dieter fan is van motorfietsen.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 designen voor lasercutting
 

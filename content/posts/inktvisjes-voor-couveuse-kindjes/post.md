@@ -5,14 +5,14 @@ date: '2019-01-31T08:44:42'
 updated: '2025-08-28T08:10:53'
 author: 'admin'
 categories: ['haken', 'projects']
-description: 'Gemaakt door: Dorien 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble'
+description: 'Gemaakt door: Dorien Wat is het? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble'
 ogImage: '/media/shared/inktvisjes.jpg'
 oldUrl: '/inktvisjes-voor-couveuse-kindjes/'
 ---
 
 Gemaakt door: Dorien
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het bleek dat het kindje daar een stuk rustiger van werd en ook niet meer zo vaak aan de slangen en sonde trok. In Denemarken was zo een mooi project ontstaan: inktvisjes haken voor kindjes die daar in de couveuse lagen.
 
@@ -32,7 +32,7 @@ Ik vond het mooie knuffels en wou graag iets doen voor anderen. Anderzijds is he
 
 De sleutelhangers zijn een snel projectie dat altijd leuk is om cadeau te geven aan iemand die een sleutelhanger nodig heeft.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 Ik heb hier veel uit geleerd. Dit waren de eerste knuffels die ik maakte. Ik heb geleerd te werken met de magische ring en het spiraal haken. Ik heb ook mijn techniek van meerderen en minderen kunnen verbeteren.
 
