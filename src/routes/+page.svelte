@@ -69,7 +69,7 @@
 		</span>
 	</h1>
 	<p class="mx-auto mt-4 max-w-2xl text-lg text-muted">
-		Een plek waar makers samenkomen: elektronica, 3D-printen, lasercutting, haken, coderen — en
+		Een plek waar makers samenkomen: elektronica, 3D-printen, lasercutting, haken, coderen en
 		alles daartussen. Iedereen is welkom.
 	</p>
 	<div class="mt-6 flex flex-wrap items-center justify-center gap-3">
