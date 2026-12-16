@@ -59,7 +59,7 @@ Door lid te worden geniet je van volgende voordelen:
 Heb je dit allemaal gelezen en ben je overtuigd om lid te worden? **super!**
 
 - Zit je al op onze [slack](/slack/)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
-- Heb je de [huisreglementen](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
+- Heb je de [huisregels](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
 
 ### Betalingsinformatie
 
