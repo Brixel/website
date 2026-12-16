@@ -61,7 +61,7 @@
 		Hackerspace Hasselt — Spalbeek
 	</p>
 	<h1 class="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-		<span class="text-accent">~/</span>Brixel<span
+		Brixel<span
 			class="animate-blink text-accent"
 			aria-hidden="true"
 		>
