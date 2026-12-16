@@ -5,7 +5,7 @@ date: '2019-01-25T21:58:44'
 updated: '2019-01-25T21:58:44'
 author: 'admin'
 categories: ['ps4controller']
-description: 'Update van 25/01/2019 Gimx update #3 Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂 &nbsp;'
+description: 'Update van 25/01/2019 Gimx update #3 Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂 '
 ogImage: null
 oldUrl: '/gimx-update-3/'
 ---

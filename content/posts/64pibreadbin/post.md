@@ -5,7 +5,7 @@ date: '2019-11-02T16:38:49'
 updated: '2025-08-28T07:58:46'
 author: 'admin'
 categories: ['projects']
-description: '64piBreadbin Vandaag in de spotlight: 64piBreadbin 📺🕹️ Wat is het: Functionerende Raspberry pi In een oude C64 &#8220;Breadbin&#8221; computer, met alle aansluitingen'
+description: '64piBreadbin Vandaag in de spotlight: 64piBreadbin 📺🕹️ Wat is het: Functionerende Raspberry pi In een oude C64 “Breadbin” computer, met alle aansluitingen'
 ogImage: '/media/shared/64pibreadbin.jpg'
 oldUrl: '/64pibreadbin/'
 ---

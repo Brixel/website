@@ -6,7 +6,7 @@ date: '2018-12-12T07:29:47'
 updated: '2026-05-05T20:02:31'
 author: 'admin'
 categories: []
-description: 'Bekijk onze statuten op de website van het staatsblad: https://www.ejustice.just.fgov.be/tsv_pdf/2021/07/30/21092165.pdf Statuten zoals opgemaakt in Februari 2023: TITEL I. &#8211; Benaming, Zetel Duu'
+description: 'Bekijk onze statuten op de website van het staatsblad: https://www.ejustice.just.fgov.be/tsv_pdf/2021/07/30/21092165.pdf Statuten zoals opgemaakt in Februari 2023: TITEL I. – Benaming, Zetel Duu'
 ogImage: null
 oldUrl: '/statuten/'
 ---

@@ -5,7 +5,7 @@ date: '2025-08-08T19:26:06'
 updated: '2025-08-08T19:29:19'
 author: 'berend'
 categories: ['3d-printing', 'projects']
-description: 'DIY ambient led-kader Het frame en de ledstrip Het is een ledstrip op een rechthoekig houten frame. Het frame heeft de afmetingen van een 34&#8243; ultrawide scherm, zodat het net achter een Iiyama G-'
+description: 'DIY ambient led-kader Het frame en de ledstrip Het is een ledstrip op een rechthoekig houten frame. Het frame heeft de afmetingen van een 34″ ultrawide scherm, zodat het net achter een Iiyama G-'
 ogImage: '/media/posts/diy-ambient-led-kader/PXL_20250726_113306568.jpg_compressed.jpeg'
 oldUrl: '/diy-ambient-led-kader/'
 ---

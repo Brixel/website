@@ -5,7 +5,7 @@ date: '2019-04-03T12:46:45'
 updated: '2019-04-03T12:46:45'
 author: 'admin'
 categories: ['ps4controller']
-description: 'Update van 03/04/2019 Zo dichtbij, en toch nog zo ver&#8230; de planning om gisteren een werkend prototype te hebben is mislukt 🙁 Het lijkt erop dat de flex kabel intern ergens een slecht contact maa'
+description: 'Update van 03/04/2019 Zo dichtbij, en toch nog zo ver… de planning om gisteren een werkend prototype te hebben is mislukt 🙁 Het lijkt erop dat de flex kabel intern ergens een slecht contact maa'
 ogImage: null
 oldUrl: '/bestaande-controller-aanpassen-update-03-04-2019/'
 ---

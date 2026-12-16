@@ -1,5 +1,5 @@
 ---
-title: 'Powertool racer: &#8216;the drag queen&#8217;'
+title: 'Powertool racer: ‘the drag queen’'
 kind: 'post'
 date: '2018-11-27T13:47:30'
 updated: '2025-08-28T08:24:33'

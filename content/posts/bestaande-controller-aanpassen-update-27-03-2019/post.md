@@ -5,7 +5,7 @@ date: '2019-03-27T07:51:43'
 updated: '2019-03-27T07:51:43'
 author: 'admin'
 categories: ['ps4controller']
-description: 'Update van 27/03/2019 Er is geen werkend prototype uitgekomen, maar we zijn op de goede weg! Gisteren zijn we er in geslaagd om: &#8212; Het bord aan te sluiten zonder dat het in de controllerbehuizin'
+description: 'Update van 27/03/2019 Er is geen werkend prototype uitgekomen, maar we zijn op de goede weg! Gisteren zijn we er in geslaagd om: Het bord aan te sluiten zonder dat het in de controllerbehuizin'
 ogImage: null
 oldUrl: '/bestaande-controller-aanpassen-update-27-03-2019/'
 ---

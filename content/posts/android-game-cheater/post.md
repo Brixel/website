@@ -5,7 +5,7 @@ date: '2019-11-02T16:53:55'
 updated: '2025-08-28T07:57:26'
 author: 'admin'
 categories: ['projects']
-description: 'Android Game Cheater 👾🥇 Wat is het: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij &#8220;cl'
+description: 'Android Game Cheater 👾🥇 Wat is het: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij “cl'
 ogImage: '/media/shared/gamecheater.jpg'
 oldUrl: '/android-game-cheater/'
 ---

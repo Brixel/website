@@ -44,19 +44,19 @@ Meer info op www.makerdays.be
 - Gepubliceerd: 2025-08-28T11:57:16
 - Auteur: kefcom
 - Categorieën: ["pcb-design","projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨�
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag Gemaakt doo�
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Soldeerkit autoloze zondag
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevin
+**Gemaakt door:** Kevin
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een printplaat in de vorm van een fiets waarbij kinderen zelf leren om er ledjes en een batterijhouder op te solderen. In het witte vak kunnen ze met stift hun naam schrijven.
+**Wat is het:** Een printplaat in de vorm van een fiets waarbij kinderen zelf leren om er ledjes en een batterijhouder op te solderen. In het witte vak kunnen ze met stift hun naam schrijven.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Voor de autoloze zondag 2025 in Hasselt
+**Waarom:** Voor de autoloze zondag 2025 in Hasselt
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 – PCB design
 
 **Foto’s:**
@@ -69,7 +69,7 @@ Vandaag in de spotlight: Soldeerkit autoloze zondag
 - Gepubliceerd: 2025-08-28T09:48:18
 - Auteur: kefcom
 - Categorieën: ["berichten"]
-- Samenvatting: Zaterdag 20 september houden we onze jaarlijkse opendeurdag. Kom gezellig langs voor een rondleiding, demonstratie van wat we doen en een hapje of een drankje. Wil je mee BBQ&#8217;en? schrijf je dan 
+- Samenvatting: Zaterdag 20 september houden we onze jaarlijkse opendeurdag. Kom gezellig langs voor een rondleiding, demonstratie van wat we doen en een hapje of een drankje. Wil je mee BBQ’en? schrijf je dan 
 
 Zaterdag 20 september houden we onze jaarlijkse opendeurdag.
 
@@ -140,7 +140,7 @@ Meer info kan je vinden op de [blog van Steve](https://gilissen.me/blog/2025/6/m
 - Gepubliceerd: 2025-08-08T19:26:06
 - Auteur: berend
 - Categorieën: ["3d-printing","projects"]
-- Samenvatting: DIY ambient led-kader Het frame en de ledstrip Het is een ledstrip op een rechthoekig houten frame. Het frame heeft de afmetingen van een 34&#8243; ultrawide scherm, zodat het net achter een Iiyama G-
+- Samenvatting: DIY ambient led-kader Het frame en de ledstrip Het is een ledstrip op een rechthoekig houten frame. Het frame heeft de afmetingen van een 34″ ultrawide scherm, zodat het net achter een Iiyama G-
 
 # DIY ambient led-kader
 
@@ -202,21 +202,21 @@ We zijn wel open op zaterdag 7 september, want dan organiseren we onze  – je 
 - Gepubliceerd: 2023-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["lasercutting","projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2023 (AT-AT) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2023 (AT-AT) Gemaakt door
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Secret santa 2023 (AT-AT)
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevin & Gunter
+**Gemaakt door:** Kevin & Gunter
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een schaduw doos uit lasercut platen.
+**Wat is het:** Een schaduw doos uit lasercut platen.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Door een aantal lagen MDF platen waaruit figuren uitgesneden zijn achter elkaar te plaatsen kunnen we diepte creëren. Achteraan zit een LED strip die door een ESP32 aangestuurd is en via de gsm kan bediend worden. Onze ontvanger liet weten dat ze hield van draken, piano, en star wars, daarom zit yoda op een draak terwijl iemand op de grond piano speelt ;).
+**Hoe werkt het:** Door een aantal lagen MDF platen waaruit figuren uitgesneden zijn achter elkaar te plaatsen kunnen we diepte creëren. Achteraan zit een LED strip die door een ESP32 aangestuurd is en via de gsm kan bediend worden. Onze ontvanger liet weten dat ze hield van draken, piano, en star wars, daarom zit yoda op een draak terwijl iemand op de grond piano speelt ;).
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Voor de make in belgium secret santa 2023
+**Waarom:** Voor de make in belgium secret santa 2023
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 💻 Lasercutting  
 ⚡️ Solderen
 
@@ -294,21 +294,21 @@ Dit jaar valt onze opendeurdag op 10 september 2022, [kijk hier](/opendeurdag) v
 - Gepubliceerd: 2021-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["3d-printing","lasercutting","projects","vinylcutting"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2021 (Calvin &amp; Hobbes canvas &am
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2021 (Calvin & Hobbes canvas &am
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Secret santa 2021 (Calvin & Hobbes canvas & rompertjes)
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevin, Gunter, Dorien
+**Gemaakt door:** Kevin, Gunter, Dorien
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een canvas waarop een afbeelding met vinyl geperst is, met RGB ledstrips erachter. En 2 rompertjes met grappige nerdy teksten.
+**Wat is het:** Een canvas waarop een afbeelding met vinyl geperst is, met RGB ledstrips erachter. En 2 rompertjes met grappige nerdy teksten.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Door met de vinylsnijder een afbeelding uit te snijden en dan met warmte te persen op een schilder canvas, en op textiel voor de rompertjes. Achter het kader van de canvas zit een RGB ledstrip die gestuurd word vanuit een 3D printed bakje dat eronder hangt waarin een ESP32 zit met WLED software. Er is een aan/uit knop, een knop om te wisselen tussen profielen en een draaiknop om de intensiteit van de LEDs aan te passen.
+**Hoe werkt het:** Door met de vinylsnijder een afbeelding uit te snijden en dan met warmte te persen op een schilder canvas, en op textiel voor de rompertjes. Achter het kader van de canvas zit een RGB ledstrip die gestuurd word vanuit een 3D printed bakje dat eronder hangt waarin een ESP32 zit met WLED software. Er is een aan/uit knop, een knop om te wisselen tussen profielen en een draaiknop om de intensiteit van de LEDs aan te passen.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Voor de make in belgium secret santa 2021
+**Waarom:** Voor de make in belgium secret santa 2021
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 – Vinylsnijden  
 – 3D printing  
 – Solderen (electronica)
@@ -333,13 +333,13 @@ Nu de maatregelen rond de covid pandemie versoepelen mogen we weer publiek ontva
 - Gepubliceerd: 2021-08-27T06:56:35
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Houten bakken waar men moet proberen knikkers in gekleurde gaten te rollen. Een succesvolle worp doet een kameel op het scherm vooruit lopen. De eerste kameel die de finish bereikt
+- Samenvatting: Wat is het? Houten bakken waar men moet proberen knikkers in gekleurde gaten te rollen. Een succesvolle worp doet een kameel op het scherm vooruit lopen. De eerste kameel die de finish bereikt
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Houten bakken waar men moet proberen knikkers in gekleurde gaten te rollen. Een succesvolle worp doet een kameel op het scherm vooruit lopen. De eerste kameel die de finish bereikt heeft gewonnen.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 Onder elk gat zit een knop die op een [Arduino](https://www.facebook.com/official.arduino/?__tn__=K-R&eid=ARD80msgrzcKPdzMucINzCIh5yBy4zVdfnKfRMg7M4w9L6JiIEgqNDLEB8A-0fp9qRO8kpAJ9eqgB2Ga&fref=mentions&__xts__%5B0%5D=68.ARAVGtQdRe63KW0qMAmyO420MyYY4Y9YKhOUSXVMDYQ19_mKbj4coPtWSAFB5guYpjZHIWZpQa3Gz1B0i1k1MunxdpbliLP-xCxiKrjUgZe4403XfZbpWCo7iDDFAe6S40rOpH1JH-AMRm1Y_sG2z5YBFrgAi0bBiWJ8vV2aOrAMtzDZqZdY1jsqP9XJou7VXDe_Lu5c8kxb6cMIwM4esW_w4woMlEj_VGjr2Q) leonardo is aangesloten. Deze geeft toetsenbord aanslagen door naar de computer. Het spel herkend de toetsenbord aanslagen en laat de kameel vooruit gaan in 1,2 of 3 stappen afhankelijk van de kleur van het gat waar de knikker in viel.
 
@@ -347,7 +347,7 @@ Onder elk gat zit een knop die op een [Arduino](https://www.facebook.com/officia
 
 Ik heb de kamelenrace altijd een leuk spel gevonden op de kermis, en ik wou graag een kleine versie hebben die je makkelijk kan opbouwen en opbergen.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 💻 Programmeren (arduino, unity3d)  
 ⚡Basis elektronica (knoppen en ledstrips solderen)  
@@ -363,17 +363,17 @@ Ik heb de kamelenrace altijd een leuk spel gevonden op de kermis, en ik wou graa
 - Gepubliceerd: 2020-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["haken","lasercutting","projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2020 (Relaks bord) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2020 (Relaks bord) Gemaakt d
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Secret santa 2020 (Relaks bord)
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevin, Gunter, Dorien, Job, Jerry
+**Gemaakt door:** Kevin, Gunter, Dorien, Job, Jerry
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een ‘upcycled’ bord als decoratie voor een buurthuis.
+**Wat is het:** Een ‘upcycled’ bord als decoratie voor een buurthuis.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: We hebben een aantal oude moederborden uit kapotte computers genomen, zwart gespoten en gaatjes in geboord om er lampjes in te steken, dan hebben we voor elke letter van RELAKS een techniek gebruikt:
+**Hoe werkt het:** We hebben een aantal oude moederborden uit kapotte computers genomen, zwart gespoten en gaatjes in geboord om er lampjes in te steken, dan hebben we voor elke letter van RELAKS een techniek gebruikt:
 
 – De ‘R’ is gehaakt  
 – De ‘E’ is een printplaat  
@@ -382,9 +382,9 @@ Vandaag in de spotlight: Secret santa 2020 (Relaks bord)
 – De ‘K’is gemaakt uit gebroken stukjes spiegel  
 – De ‘S’ is gefreesd uit een stuk afvalhout.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Voor de make in belgium secret santa 2020
+**Waarom:** Voor de make in belgium secret santa 2020
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 💻 Lasercutting  
 ⚡️ Solderen  
 🧶 Haken  
@@ -439,21 +439,21 @@ Onze inzending was een lasercut model van een [AT-AT](<https://en.wikipedia.org/
 - Gepubliceerd: 2019-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["lasercutting","projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2019 (AT-AT) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2019 (AT-AT) Gemaakt door
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Secret santa 2019 (AT-AT)
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevin & Gunter
+**Gemaakt door:** Kevin & Gunter
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: een lasercut model van de AT-AT uit star wars met ledverlichting en bluetooth speaker
+**Wat is het:** een lasercut model van de AT-AT uit star wars met ledverlichting en bluetooth speaker
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De AT-AT is een model van de gebruiker Matharvest op thingiverse: [https://www.thingiverse.com/thing:3277935](https://www.thingiverse.com/thing:3277935) . We hebben alle onderdelen (honderden) met de lasercutter uit mdf uitgesneden, en zorgvuldig aan elkaar gelijmd. In de poten zitten ‘boekschroeven’ waardoor deze kunnen scharnieren en je het model in verschillende posities kan plaatsen. We hebben er zelf een LEDstrip met afstandsbediening en een bluetooth speaker aan toegevoegd zodat de AT-AT niet enkel mooi, maar ook functioneel is.
+**Hoe werkt het:** De AT-AT is een model van de gebruiker Matharvest op thingiverse: [https://www.thingiverse.com/thing:3277935](https://www.thingiverse.com/thing:3277935) . We hebben alle onderdelen (honderden) met de lasercutter uit mdf uitgesneden, en zorgvuldig aan elkaar gelijmd. In de poten zitten ‘boekschroeven’ waardoor deze kunnen scharnieren en je het model in verschillende posities kan plaatsen. We hebben er zelf een LEDstrip met afstandsbediening en een bluetooth speaker aan toegevoegd zodat de AT-AT niet enkel mooi, maar ook functioneel is.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Voor de make in belgium secret santa 2019
+**Waarom:** Voor de make in belgium secret santa 2019
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 💻 Lasercutting  
 ⚡️ Solderen
 
@@ -467,7 +467,7 @@ Vandaag in de spotlight: Secret santa 2019 (AT-AT)
 - Gepubliceerd: 2019-12-11T23:30:43
 - Auteur: admin
 - Categorieën: ["berichten"]
-- Samenvatting: Voor de warmste week organiseren de mensen achter het tv-programma Team Scheire &#8216;de warmste makerspace&#8217;, een hackathon waarbij kleine problemen van mensen opgelost zullen worden. Brixel za
+- Samenvatting: Voor de warmste week organiseren de mensen achter het tv-programma Team Scheire ‘de warmste makerspace’, een hackathon waarbij kleine problemen van mensen opgelost zullen worden. Brixel za
 
 Voor de warmste week organiseren de mensen achter het tv-programma Team Scheire 'de warmste makerspace', een hackathon waarbij kleine problemen van mensen opgelost zullen worden.
 
@@ -477,22 +477,22 @@ Kom zeker eens langs tijdens dit event op 20, 21 of 22 december 2019.
 
 Meer info op [de website van BUDA::LAB](https://www.budalab.be/index.php/nl/2019/11/19/team-scheire-in-het-budalab-tijdens-de-warmste-week/)
 
-## Link&#8217;s master sword
+## Link’s master sword
 
 - URL: https://www.brixel.be/posts/links-master-sword
 - Gepubliceerd: 2019-11-02T18:20:21
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met
+- Samenvatting: Wat is het: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda Hoe werkt het: De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda
+**Wat is het:** Replica van Link’s master Sword uit de spellenreeks Legend of Zelda
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met een ijzeren stang in de kern, en vervolgens met een kombinatie van filler primer, autoplamuur en veel schuurwerk voorbereid voor het schilderwerk.  
+**Hoe werkt het:** De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met een ijzeren stang in de kern, en vervolgens met een kombinatie van filler primer, autoplamuur en veel schuurwerk voorbereid voor het schilderwerk.  
 Vervolgens zijn de basiskleuren aangebracht. de details zijn geaccentueerd door een combinatie van washingen en drybrushing.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Voor de fun
+**Waarom?** Voor de fun
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🗜 3d printing  
 🛠 Materiaalkennis, eigenschappen van lijnen en plamuur.  
 🎨 Schildertechnieken washing en drybrushing
@@ -503,18 +503,18 @@ Vervolgens zijn de basiskleuren aangebracht. de details zijn geaccentueerd door 
 - Gepubliceerd: 2019-11-02T18:06:45
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Herstellen van een defecte homecomputer uit 1984 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te 
+- Samenvatting: Wat is het: Herstellen van een defecte homecomputer uit 1984 Hoe werkt het: Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te 
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Herstellen van een defecte homecomputer uit 1984
+**Wat is het:** Herstellen van een defecte homecomputer uit 1984
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te verliezen, resulterend in een onstabiele of totaal dode computer.  
+**Hoe werkt het:** Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te verliezen, resulterend in een onstabiele of totaal dode computer.  
 Een oplossing is om de condensatoren te vervangen door nieuwe.  
 Door het gebruikte geheugen en de architectuur is “bad memory” een veel voorkomend falen van homecomputers van deze generatie, ook zijn de geheugen IC’s meestal om kosten te besparen rechtsreeks op het moederbord gesoldeerd.  
 Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets waar hetgeheugen makkelijk in geplaatst kan worden maakt het latere probleem oplossen ineens eenvoudiger.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Door deze ingrepen kan een niet functionerende C64 weer nieuw leven ingeblazen worden.
+**Waarom?** Door deze ingrepen kan een niet functionerende C64 weer nieuw leven ingeblazen worden.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🔧 Troubleshooten van electronica  
 💡 Inzicht krijgen in oude computer architectuur  
 ⚡️ Desolderen en solderen.
@@ -525,15 +525,15 @@ Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets
 - Gepubliceerd: 2019-11-02T17:56:43
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een reeks knoppen die gebruikt kunnen worden bij een quiz. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing.
+- Samenvatting: Wat is het: Een reeks knoppen die gebruikt kunnen worden bij een quiz. Hoe werkt het: Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing.
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een reeks knoppen die gebruikt kunnen worden bij een quiz.
+**Wat is het:** Een reeks knoppen die gebruikt kunnen worden bij een quiz.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing. De knoppen worden via een kabel (XLR) verbonden met een controle unit die beslist wie er mag antwoorden. De logica wordt in dit geval door 2 Arduino Uno’s afgehandeld. De behuizing voor de controle unit is ook 3D geprint.
+**Hoe werkt het:** Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing. De knoppen worden via een kabel (XLR) verbonden met een controle unit die beslist wie er mag antwoorden. De logica wordt in dit geval door 2 Arduino Uno’s afgehandeld. De behuizing voor de controle unit is ook 3D geprint.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Één van de leden had dit nodig bij een jeugdvereniging.
+**Waarom?** Één van de leden had dit nodig bij een jeugdvereniging.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🎨 3D design  
 🗜 3D print  
 ⚡️ Solderen  
@@ -545,19 +545,19 @@ Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets
 - Gepubliceerd: 2019-11-02T17:47:36
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe
+- Samenvatting: Wat is het: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay. Hoe werkt het: Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay.
+**Wat is het:** Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe het zelfzaak zoals PU Isolatie materiaal, pcv afvoerbuis.  
+**Hoe werkt het:** Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe het zelfzaak zoals PU Isolatie materiaal, pcv afvoerbuis.  
 Het geheel is versterkt door het te coaten met een mix van witte houtlijm en latexverf waardoor er een taaie schokabsorberende buitenlaag op komt.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? De bedoeling was om een replica te maken dat als cosplay prop gebruikt kon worden op Facts.  
+**Waarom?** De bedoeling was om een replica te maken dat als cosplay prop gebruikt kon worden op Facts.  
 Het mocht ondanks de grootte niet te zwaar was.  
 Het moest ook veilig in de omgang zijn gezien de screening van replica wapen op Facts redelijk streng is.  
 Het zwaard moest ook tegen een stootje kunnen en niet te snel beschadigd geraken.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🎨 Productontwikkeling, ontwerpen in functie van beperkende eisen.  
 🛠 Materiaalkennis  
 🎨 Esthetische effecten door met kleuren, natte en droge verflagen te werken etc.
@@ -568,25 +568,25 @@ Het zwaard moest ook tegen een stootje kunnen en niet te snel beschadigd geraken
 - Gepubliceerd: 2019-11-02T17:04:13
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: Vandaag in de spotlight: 𝐮𝐃𝐌𝐗 𝐁𝐥𝐢𝐧𝐤𝐞𝐧𝐋𝐞𝐝𝐬 💡 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: 10 Lampionnetjes met RGB Leds voor sfeerverlichting. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De lampionnetjes zijn met een central con
+- Samenvatting: Vandaag in de spotlight: uDMX BlinkenLeds 💡 Wat is het: 10 Lampionnetjes met RGB Leds voor sfeerverlichting. Hoe werkt het: De lampionnetjes zijn met een central con
 
-Vandaag in de spotlight: 𝐮𝐃𝐌𝐗 𝐁𝐥𝐢𝐧𝐤𝐞𝐧𝐋𝐞𝐝𝐬 💡
+Vandaag in de spotlight: **uDMX BlinkenLeds** 💡
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: 10 Lampionnetjes met RGB Leds voor sfeerverlichting.
+**Wat is het:** 10 Lampionnetjes met RGB Leds voor sfeerverlichting.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De lampionnetjes zijn met een central controller verbonden die deze door middel vam DMX aanstuurd.  
+**Hoe werkt het:** De lampionnetjes zijn met een central controller verbonden die deze door middel vam DMX aanstuurd.  
 DMX is een protocol vergelijkbaar met Midi, maar dan voor het aansturen van lichteffecten.  
 De lichtpatronen kunnen door middel van Python code via de uDMX naar de controller verstuurd worden.  
 De computer die de python code draaid is een rasbery pi met OpenLightArchitectiure
 
 De behuizing van controller en lampionnetjes is zelf ontworpen en gelasercut.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Open Light Architectiure, Python en uDMX zijn open standaarden en zijn daardoor inzetbaar en een open source omgeving,  
+**Waarom?** Open Light Architectiure, Python en uDMX zijn open standaarden en zijn daardoor inzetbaar en een open source omgeving,  
 waardoor de ontwikkelaar zeer veel controle heeft over het eindproduct.
 
 Door deze oplossing is er geen dure proprietaire software nodig om lichteffecten te voorzien tijdens feestjes LAN parties en andere events.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🎨 ProductOntwikkeling, ontwerpen in functie van lasercutting  
 🛠 materiaalkennis voor Lasercutting zelf  
 🖥 Python code (uDMX)  
@@ -598,22 +598,22 @@ Door deze oplossing is er geen dure proprietaire software nodig om lichteffecten
 - Gepubliceerd: 2019-11-02T16:53:55
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐀𝐧𝐝𝐫𝐨𝐢𝐝 𝐆𝐚𝐦𝐞 𝐂𝐡𝐞𝐚𝐭𝐞𝐫 👾🥇 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij &#8220;cl
+- Samenvatting: Android Game Cheater 👾🥇 Wat is het: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij “cl
 
-𝐀𝐧𝐝𝐫𝐨𝐢𝐝 𝐆𝐚𝐦𝐞 𝐂𝐡𝐞𝐚𝐭𝐞𝐫 👾🥇
+**Android Game Cheater** 👾🥇
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij “clicker games”
+**Wat is het:** Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij “clicker games”
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Een compacte Arduino heeft code om een klik en een swipe alsook het verplaatsen van de pointer te emuleren.  
+**Hoe werkt het:** Een compacte Arduino heeft code om een klik en een swipe alsook het verplaatsen van de pointer te emuleren.  
 Een drukknop activeert een van de twee modi zolang deze is ingedrukt.  
 Een tuimelschakelaar kan een van de twee modi voor een langere tijd “vasthouden”  
 Twee bijkomende tuimelschakelaars kunnen gebruikt worden om de positie waar geklikt of geswiped wordt aan te passen.  
 De behuizing is ontworpen in functie van de gebruikte materialen (arduino en schakelaar) om een zo compact mogelijk eindresultaat te hebben.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? De bedoeling van dit project was om de vraag van mijn zoon om vals te kunne spelen om te buigen naar een leermoment.  
+**Waarom?** De bedoeling van dit project was om de vraag van mijn zoon om vals te kunne spelen om te buigen naar een leermoment.  
 We hebben zeer veel plezier gehad in het uitzoeken van mogelijke functionaliteit en het overbruggen van technische obstakels.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🎨 Productontwikkeling, ontwerpen van 3D modellen.  
 🗜 3D Printing  
 🖥 Code voor arduino  
@@ -625,23 +625,23 @@ We hebben zeer veel plezier gehad in het uitzoeken van mogelijke functionaliteit
 - Gepubliceerd: 2019-11-02T16:38:49
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 Vandaag in de spotlight: 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 📺🕹️ 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Functionerende Raspberry pi In een oude C64 &#8220;Breadbin&#8221; computer, met alle aansluitingen
+- Samenvatting: 64piBreadbin Vandaag in de spotlight: 64piBreadbin 📺🕹️ Wat is het: Functionerende Raspberry pi In een oude C64 “Breadbin” computer, met alle aansluitingen
 
-### 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧
+### 64piBreadbin
 
-Vandaag in de spotlight: 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 📺🕹️
+Vandaag in de spotlight: **64piBreadbin** 📺🕹️
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Functionerende Raspberry pi In een oude C64 “Breadbin” computer, met alle aansluitingen in de behuizing verwerkt en het behouden van het originele toetsenbord.
+**Wat is het:** Functionerende Raspberry pi In een oude C64 “Breadbin” computer, met alle aansluitingen in de behuizing verwerkt en het behouden van het originele toetsenbord.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Behuizing van een defecte C64 heeft een nieuw leven gekregen voor dit project.  
+**Hoe werkt het:** Behuizing van een defecte C64 heeft een nieuw leven gekregen voor dit project.  
 Er is een module gebruikt die het originele toetsenbordsignaal en joystickpoorten omzet in een USB-signaal dat gebruikt kan worden door de Rasberry Pi.  
 Voor alle bestaande openingen in de behuizing zijn afdekplaatjes ontworpen op maat met openingen voor de nieuwe poorten (USB, Ethernet, power etc)
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Nostalgie!!!  
+**Waarom?** Nostalgie!!!  
 De C64 Breadbin is voor velen van mijn generatie de eerste computer geweest waar we me in aanraking gekomen zijn.  
 Vele van deze nu 35 jaar oude computers hebben falende hardware, maar kunne door middel van een Rasberry Pi een nieuw leven krijgen.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 🎨 Productontwikkeling, ontwerpen van 3D modellen.  
 🗜 3D Printing  
 🖥 Linux als besturingssysteem voor de Rasberry Pi
@@ -652,24 +652,24 @@ Vele van deze nu 35 jaar oude computers hebben falende hardware, maar kunne door
 - Gepubliceerd: 2019-11-02T16:06:16
 - Auteur: admin
 - Categorieën: ["haken","projects"]
-- Samenvatting: Vandaag in de spotlight: 𝐆𝐞𝐡𝐚𝐚𝐤𝐭𝐞 𝐩𝐚𝐧𝐧𝐞𝐧𝐥𝐚𝐩𝐩𝐞𝐧 🧶 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt
+- Samenvatting: Vandaag in de spotlight: Gehaakte pannenlappen 🧶 Wat is het: Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt
 
-Vandaag in de spotlight: 𝐆𝐞𝐡𝐚𝐚𝐤𝐭𝐞 𝐩𝐚𝐧𝐧𝐞𝐧𝐥𝐚𝐩𝐩𝐞𝐧 🧶
+Vandaag in de spotlight: **Gehaakte pannenlappen** 🧶
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt er altijd wel juist 1 of 2 te kort. Dus begonnen met het zoeken naar een geschikt patroon of de juiste steek. Deze werd gevonden op website van Mama’s Stitchery Projects. Door de keuze van het garen kan je een dikke, stevige pannenlap bekomen die ook bestand is tegen hogere temperaturen. Door het gebruik van 100% katoen in tegenstelling tot synthetische garens deze zijn minder goed in aanraking met warme oppervlaktes. Het gebruikte garen is ook wasbaar op 40°C, dit is ook wel belangrijk voor een pannenlap die in aanraking komt met voeding.
+**Wat is het:** Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt er altijd wel juist 1 of 2 te kort. Dus begonnen met het zoeken naar een geschikt patroon of de juiste steek. Deze werd gevonden op website van Mama’s Stitchery Projects. Door de keuze van het garen kan je een dikke, stevige pannenlap bekomen die ook bestand is tegen hogere temperaturen. Door het gebruik van 100% katoen in tegenstelling tot synthetische garens deze zijn minder goed in aanraking met warme oppervlaktes. Het gebruikte garen is ook wasbaar op 40°C, dit is ook wel belangrijk voor een pannenlap die in aanraking komt met voeding.
 
-𝐇𝐨𝐞 𝐢𝐬 𝐡𝐞𝐭 𝐠𝐞𝐦𝐚𝐚𝐤𝐭: Het gekozen garen, Catania & Catania Color, is een dunnere draad. Hierdoor is ervoor gekozen om met 2 draden te haken. Door het gebruik van 1 draad verloopgaren bekom je ook een mooi verloop in de pannenlap. Met 2 draden verloopgaren kan dit zeer druk worden. Met het gebruik van 2 effen draden van verschillende kleur bekom je een soort gespikkelde pannenlap.  
+**Hoe is het gemaakt:** Het gekozen garen, Catania & Catania Color, is een dunnere draad. Hierdoor is ervoor gekozen om met 2 draden te haken. Door het gebruik van 1 draad verloopgaren bekom je ook een mooi verloop in de pannenlap. Met 2 draden verloopgaren kan dit zeer druk worden. Met het gebruik van 2 effen draden van verschillende kleur bekom je een soort gespikkelde pannenlap.  
 De gebruikte steek zijn vasten die op een andere manier zijn ingestoken in de 2 vorige rijen. Door telkens op 2 verschillende rijen te werken bekom je een werk dat dikker is dan een gewoon gehaakte lap.
 
 De afmetingen bepaal je volledig zelf. Mijn pannenlappen waren ongeveer 18cm breed en lang. Om het aantal steken te weten begin je met maken van een proeflapje. Je maakt een lapje met dezelfde draad en steek. Voor mijn proeflapje ben ik 20 steken breed gegaan. Na enkele rijen heb ik dit gemeten en zo berekend hoeveel steken ik nodig had voor de gewenste breedte. Om een extra lusje te hebben aan de pannenlap heb ik hier nog 8 extra lossen voor gerekend.  
 Voor de lengte heb ik tijdens het haken gewoon gekeken naar het moment dat de lengte dezelfde was als de breedte.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Cadeautjes zijn ook leuk om te maken. Zelfgemaakte cadeautjes hebben ook altijd iets extra. Het is ook een project dat eenmaal je de steek doorhebt gemakkelijk weghaakt tijdens het kijken naar tv ofzo.
+**Waarom?** Cadeautjes zijn ook leuk om te maken. Zelfgemaakte cadeautjes hebben ook altijd iets extra. Het is ook een project dat eenmaal je de steek doorhebt gemakkelijk weghaakt tijdens het kijken naar tv ofzo.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?  
+**Wat leer je door dit te maken?**  
 Je leert een nieuwe haaktechniek, het is in het begin om niet gewoon de vorige rij te nemen om op verder te bouwen. Ook het haken met dubbele draad is een aanpassing, je moet extra opletten dat je steeds de twee draden meehebt en dat je onder beide draden door gaat met de naald
 
-𝐕𝐞𝐫𝐭𝐚𝐚𝐥𝐝 𝐩𝐚𝐭𝐫𝐨𝐨𝐧:  
+**Vertaald patroon:**  
 Haaknaald: 5,5  
 X lossen ![](https://web.archive.org/web/20231130021918im_/https://static.xx.fbcdn.net/images/emoji.php/v9/t7f/1/16/1f60a.png?_nc_eui2=AeGFSSSkgw3s5c1bFvlViHiIOPZAfIg_ae6LPrlE02lkRgdWxBcFXcsOsf40td_LGVXOvu6ELjtuq-Z9Sd_9ERCZhUuWlELp0Ad8_OqD7mAGHQ)(= # steken) + 8 losse (lusje)  
 Haaknaald: 5,0  
@@ -688,22 +688,22 @@ Eind: 1 keerlosse, X \* halve vaste (In achterste lus vorige rij + voorste lus r
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen en waar we mee bezig zijn gaan we regelmatig een van onze projecten in de spotlight zetten. We leggen uit wat het is, hoe het werkt, waarom we het doen en wat we er uit leren om dit te maken.
 
-Vandaag in de spotlight: 𝐃𝐮𝐧𝐠𝐞𝐨𝐧 𝐓𝐢𝐥𝐞𝐬 🧙
+Vandaag in de spotlight: **Dungeon Tiles** 🧙
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Vloertegels met vakjes op schaal voor het spel Dungeons&Dragons voor het visualiseren van de speelomgeving van de deelnemers.  
+**Wat is het:** Vloertegels met vakjes op schaal voor het spel Dungeons&Dragons voor het visualiseren van de speelomgeving van de deelnemers.  
 Tegels met een steenpatroon voor straten en tegel ondergrond.  
 Tegels met een houtpatroon voor houten vloeren.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: PU isolatie materiaal moet op maat worden gesneden met een hot wire  
+**Hoe werkt het:** PU isolatie materiaal moet op maat worden gesneden met een hot wire  
 Vakjes alsook groffe patronen worden aangepracht met een fijn puntig voorwerp, tandestoker of een naald.  
 fijnere details worden aangebracht in de stuctuur van het materiaal.  
 De tegels worden voorzien van een basis kleur met latex verf.  
 ‘Washing’ en ‘trybrusing’ technieken worden gebruikt om meer realistische effecten te creëren.
 
-𝐖𝐚𝐚𝐫𝐨𝐦? Dungeon tiles kunnen duur zijn en niet aan de specifieke behoeften voldoen.  
+**Waarom?** Dungeon tiles kunnen duur zijn en niet aan de specifieke behoeften voldoen.  
 Door ze zelf te maken heb je plezier aan het proces van het maken en veel meer controle op het eindresultaat.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐝𝐨𝐨𝐫 𝐝𝐢𝐭 𝐭𝐞 𝐦𝐚𝐤𝐞𝐧?
+**Wat leer je door dit te maken?**
 
 🔪 PU Isolatie bewerken, snijden, krassen, busten.  
 🎨 verftechnieken zoals washing en dry brushing.
@@ -714,27 +714,27 @@ Door ze zelf te maken heb je plezier aan het proces van het maken en veel meer c
 - Gepubliceerd: 2019-10-31T15:30:03
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Pixel Portal 🎮🔴🔵 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevi
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Pixel Portal 🎮🔴🔵 Gemaakt door: Kevi
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Pixel Portal 🎮🔴🔵
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevin
+**Gemaakt door:** Kevin
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een spel gemaakt binnen Microsoft Excel, geinspireerd door het spel Portal van Valve Software.
+**Wat is het:** Een spel gemaakt binnen Microsoft Excel, geinspireerd door het spel Portal van Valve Software.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Het is mogelijk om binnen Microsoft Excel macro’s te programmeren met Visual Basic for Applications, hiermee kan men bepaalde handelingen uitvoeren op de cellen in het rekenblad. Met deze code ben ik aan de slag gegaan om een basis voor een spel te bouwen, zo kan je je speler bewegen, kan je portalen schieten waar je door 1 kant loopt, en langs de andere kant er weer uit komt, en is er een soort zwaartekracht.
+**Hoe werkt het:** Het is mogelijk om binnen Microsoft Excel macro’s te programmeren met Visual Basic for Applications, hiermee kan men bepaalde handelingen uitvoeren op de cellen in het rekenblad. Met deze code ben ik aan de slag gegaan om een basis voor een spel te bouwen, zo kan je je speler bewegen, kan je portalen schieten waar je door 1 kant loopt, en langs de andere kant er weer uit komt, en is er een soort zwaartekracht.
 
 Bewegen doe je met de pijltjestoetsen of W,S,A en D, springen doe je met de spatiebalk en met 2(omlaag),4(links),8(omhoog) en 6(rechts) op het nummerieke klavier kan je portalen schieten. Het spel zal zelf alterneren tussen een rood of een blauw portaal. Met de E toets kan je blokjes die je hebt opgeraakt weer neerzetten, dit is nodig om deuren te openen.
 
 Je kan ook je eigen levels bouwen door de cellen een bepaalde kleur te geven, of arcering voor ladders.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Puur voor de fun.
+**Waarom:** Puur voor de fun.
 
 Downloaden kan via [https://github.com/kefcom/PixelPortal](https://web.archive.org/web/20231130021603/https://github.com/kefcom/PixelPortal)
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 💻 programmeren (Visual Basic for Applications)  
 💻 Microsoft Excel rekenblad gebruiken
 
@@ -756,21 +756,21 @@ Hier enkele sfeerbeelden:
 - Gepubliceerd: 2019-07-25T09:21:18
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Apparatenteller 📱 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Alex 
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Apparatenteller 📱 Gemaakt door: Alex 
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
 Vandaag in de spotlight: Apparatenteller 📱
 
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Alex
+**Gemaakt door:** Alex
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een display die laat zien hoeveel unieke apparaten hij in de buurt heeft gedetecteerd.
+**Wat is het:** Een display die laat zien hoeveel unieke apparaten hij in de buurt heeft gedetecteerd.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Een ESP32 bordje scant naar bluetooth mac-adressen in de buurt. Deze worden onherkenbaar in een tabel opgeslagen. Een display laat zien hoeveel adressen er in de tabel zitten.
+**Hoe werkt het:** Een ESP32 bordje scant naar bluetooth mac-adressen in de buurt. Deze worden onherkenbaar in een tabel opgeslagen. Een display laat zien hoeveel adressen er in de tabel zitten.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Om tijdens de makerfaire in Mei 2019 te showcasen.
+**Waarom:** Om tijdens de makerfaire in Mei 2019 te showcasen.
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 ⚡️ Elektronica (display aansturen, batterij, voeding,…)  
 💻 programmeren (scannen van devices, aansturen van display,…)
 
@@ -780,20 +780,20 @@ Vandaag in de spotlight: Apparatenteller 📱
 - Gepubliceerd: 2019-07-25T08:47:14
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 🎮 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝�
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Revenge arcade 🎮 Gemaakt d�
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
-Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 🎮  
-𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Steve, Jo, Gunter, Kevin
+Vandaag in de spotlight: **Revenge arcade** 🎮  
+**Gemaakt door:** Steve, Jo, Gunter, Kevin
 
-𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Deze arcade kast werkte niet meer bij aankomst in de hackerspace. Na onderzoek bleek dat de harde schijf van de computer die in de kast zat gecrashed was. We zijn er in geslaagd om toch nog data van de harde schijf te recupereren en zijn aan de slag gegaan om de originele software terug aan de praat te krijgen. Vermits deze software zoekt naar een hardware dongle op de seriële poort was het niet makkelijk om veel te testen gezien je altijd een pc met een seriële poort moet hebben. Steve is er in geslaagd om de software te reverse-engineeren zodat deze dongle niet meer nodig is en heeft de software op een thin-client (een kleine, lichte computer) aan de praat gekregen. Nu werkt alles weer zoals vroeger.
+**Wat is het:** Deze arcade kast werkte niet meer bij aankomst in de hackerspace. Na onderzoek bleek dat de harde schijf van de computer die in de kast zat gecrashed was. We zijn er in geslaagd om toch nog data van de harde schijf te recupereren en zijn aan de slag gegaan om de originele software terug aan de praat te krijgen. Vermits deze software zoekt naar een hardware dongle op de seriële poort was het niet makkelijk om veel te testen gezien je altijd een pc met een seriële poort moet hebben. Steve is er in geslaagd om de software te reverse-engineeren zodat deze dongle niet meer nodig is en heeft de software op een thin-client (een kleine, lichte computer) aan de praat gekregen. Nu werkt alles weer zoals vroeger.
 
-𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Er zitten 8 knoppen of kussentjes op de arcade kast. Tijdens het spel moet je indien gevraagd op de juiste kussentjes slaan. De kussentjes gaan naar een controlebordje in de kast die het signaal van de knoppen omzet naar wat de pc ziet als een gamepad, dit is wat de software ziet.
+**Hoe werkt het:** Er zitten 8 knoppen of kussentjes op de arcade kast. Tijdens het spel moet je indien gevraagd op de juiste kussentjes slaan. De kussentjes gaan naar een controlebordje in de kast die het signaal van de knoppen omzet naar wat de pc ziet als een gamepad, dit is wat de software ziet.
 
-𝐖𝐚𝐚𝐫𝐨𝐦: Voor een deel is het belangrijk dat zo’n kast (en de software) behouden kan blijven, er belanden genoeg van deze machines op de vuilhoop ondanks dat er misschien maar iets kleins aan scheelt en op een gegeven moment is er geen enkele van zijn soort meer over. Anderzijds is het gewoon leuk om dingen uit te zoeken en terug werkend te krijgen 😀
+**Waarom:** Voor een deel is het belangrijk dat zo’n kast (en de software) behouden kan blijven, er belanden genoeg van deze machines op de vuilhoop ondanks dat er misschien maar iets kleins aan scheelt en op een gegeven moment is er geen enkele van zijn soort meer over. Anderzijds is het gewoon leuk om dingen uit te zoeken en terug werkend te krijgen 😀
 
-𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?  
+**Wat leer je hieruit?**  
 💻 Data recovery  
 💻 Software reverse-engineering  
 💻 Computer hardware en interfacing  
@@ -905,7 +905,7 @@ Meer info over soft circuits kan je vinden op [de projectpagina](/posts/soft-cir
 - Gepubliceerd: 2019-05-13T06:59:58
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: Soft circuits en de workshop soft circuits Gemaakt door: Dorien &nbsp; Wat is het: Dit is een projectje dat borduren combineert met ledlampjes. Dit levert een decoratief geheel. Van hieruit kan je led
+- Samenvatting: Soft circuits en de workshop soft circuits Gemaakt door: Dorien Wat is het: Dit is een projectje dat borduren combineert met ledlampjes. Dit levert een decoratief geheel. Van hieruit kan je led
 
 # Soft circuits en de workshop soft circuits
 
@@ -995,7 +995,7 @@ Bekijk hier de flyer voor de makerfaire:
 - Gepubliceerd: 2019-04-08T18:12:37
 - Auteur: admin
 - Categorieën: ["ps4controller"]
-- Samenvatting: Update van 08/04/2019 Nu we klaar zijn om het prototype te testen heb ik er wat foto&#8217;s van gemaakt. Er zal nog veel aan veranderen, maar het is al een goed begin! &nbsp;
+- Samenvatting: Update van 08/04/2019 Nu we klaar zijn om het prototype te testen heb ik er wat foto’s van gemaakt. Er zal nog veel aan veranderen, maar het is al een goed begin! 
 
 ---
 
@@ -1059,7 +1059,7 @@ Hieronder een timelapse van de werken en op het einde misschien wel een verassin
 - Gepubliceerd: 2019-04-03T12:46:45
 - Auteur: admin
 - Categorieën: ["ps4controller"]
-- Samenvatting: Update van 03/04/2019 Zo dichtbij, en toch nog zo ver&#8230; de planning om gisteren een werkend prototype te hebben is mislukt 🙁 Het lijkt erop dat de flex kabel intern ergens een slecht contact maa
+- Samenvatting: Update van 03/04/2019 Zo dichtbij, en toch nog zo ver… de planning om gisteren een werkend prototype te hebben is mislukt 🙁 Het lijkt erop dat de flex kabel intern ergens een slecht contact maa
 
 ---
 
@@ -1083,7 +1083,7 @@ Hier een filmpje van het afwerken en troubleshooten van het prototype gisteravon
 - Gepubliceerd: 2019-03-27T07:51:43
 - Auteur: admin
 - Categorieën: ["ps4controller"]
-- Samenvatting: Update van 27/03/2019 Er is geen werkend prototype uitgekomen, maar we zijn op de goede weg! Gisteren zijn we er in geslaagd om: &#8212; Het bord aan te sluiten zonder dat het in de controllerbehuizin
+- Samenvatting: Update van 27/03/2019 Er is geen werkend prototype uitgekomen, maar we zijn op de goede weg! Gisteren zijn we er in geslaagd om: Het bord aan te sluiten zonder dat het in de controllerbehuizin
 
 ---
 
@@ -1161,7 +1161,7 @@ Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe 
 - Gepubliceerd: 2019-03-13T10:05:41
 - Auteur: admin
 - Categorieën: ["berichten"]
-- Samenvatting: Sinds vandaag hebben we een geocache aan het gebouw. De eerste bezoekers hebben &#8216;m al gevonden. Kom je hem ook zoeken? We leggen er regelmatig kleine goodies in om mee te nemen! https://www.geoc
+- Samenvatting: Sinds vandaag hebben we een geocache aan het gebouw. De eerste bezoekers hebben ‘m al gevonden. Kom je hem ook zoeken? We leggen er regelmatig kleine goodies in om mee te nemen! https://www.geoc
 
 Sinds vandaag hebben we een geocache aan het gebouw.
 
@@ -1249,11 +1249,11 @@ Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten om de statu
 - Gepubliceerd: 2019-01-31T08:44:42
 - Auteur: admin
 - Categorieën: ["haken","projects"]
-- Samenvatting: Gemaakt door: Dorien 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble
+- Samenvatting: Gemaakt door: Dorien Wat is het? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble
 
 Gemaakt door: Dorien
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het bleek dat het kindje daar een stuk rustiger van werd en ook niet meer zo vaak aan de slangen en sonde trok. In Denemarken was zo een mooi project ontstaan: inktvisjes haken voor kindjes die daar in de couveuse lagen.
 
@@ -1273,7 +1273,7 @@ Ik vond het mooie knuffels en wou graag iets doen voor anderen. Anderzijds is he
 
 De sleutelhangers zijn een snel projectie dat altijd leuk is om cadeau te geven aan iemand die een sleutelhanger nodig heeft.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 Ik heb hier veel uit geleerd. Dit waren de eerste knuffels die ik maakte. Ik heb geleerd te werken met de magische ring en het spiraal haken. Ik heb ook mijn techniek van meerderen en minderen kunnen verbeteren.
 
@@ -1291,7 +1291,7 @@ Ook was dit een goed project om eens spiraal te haken met 2 verschillende draden
 - Gepubliceerd: 2019-01-25T21:58:44
 - Auteur: admin
 - Categorieën: ["ps4controller"]
-- Samenvatting: Update van 25/01/2019 Gimx update #3 Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂 &nbsp;
+- Samenvatting: Update van 25/01/2019 Gimx update #3 Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂 
 
 ---
 
@@ -1375,7 +1375,7 @@ Het verloop van dit project kan je volgen op [deze pagina](/ps4-controller-blog)
 - Gepubliceerd: 2019-01-16T09:02:46
 - Auteur: admin
 - Categorieën: ["ps4controller"]
-- Samenvatting: Update van 16/01/2019 Allright, &nbsp; Op dit moment zijn er 2 dingen die we willen proberen om een aangepaste ps4 controller te maken, geen van beide zijn 100% zeker, maar lijken haalbaar te zijn. We
+- Samenvatting: Update van 16/01/2019 Allright, Op dit moment zijn er 2 dingen die we willen proberen om een aangepaste ps4 controller te maken, geen van beide zijn 100% zeker, maar lijken haalbaar te zijn. We
 
 ---
 
@@ -1426,9 +1426,9 @@ Ook hier zijn er nog wat onderdelen onderweg uit china, maar die zijn al een tij
 - Gepubliceerd: 2019-01-07T09:00:22
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Voor het secret santa event van facebook groep &#8216;make in belgium&#8217; maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D
+- Samenvatting: Wat is het? Voor het secret santa event van facebook groep ‘make in belgium’ maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Voor het secret santa event van facebook groep ‘make in belgium’ maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep.
 
@@ -1436,7 +1436,7 @@ Onze gelukkige was Dieter, die zichzelf beschreef als ‘Mechanieker met passie 
 
 Het lasercutten gebeurde door de [makerspace van de PXL](https://web.archive.org/web/20231130012447/http://makerspace.pxluhasselt.be/).
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De motorfiets is een lasercut stuk MDF van 3mm waarin de uren van de klok, de naam Dieter en het nummer 46 uitgesneden is.
 
@@ -1450,7 +1450,7 @@ Achteraan hebben we een stuk RGB ledstrip geplakt.
 
 Om mee te doen aan het secret santa event, en omdat dieter fan is van motorfietsen.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 designen voor lasercutting
 
@@ -1516,7 +1516,7 @@ Ook de muismat was behoorlijk versleten en aan vervanging toe. Hiervoor namen we
 - Gepubliceerd: 2018-12-03T22:17:01
 - Auteur: admin
 - Categorieën: ["berichten"]
-- Samenvatting: Dit jaar doet brixel mee met het secret santa event van de Facebook groep &#8216;make in belgium&#8217;. Het concept is simpel, alle namen van de deelnemers worden samen gevoegd, en er word geloot wie
+- Samenvatting: Dit jaar doet brixel mee met het secret santa event van de Facebook groep ‘make in belgium’. Het concept is simpel, alle namen van de deelnemers worden samen gevoegd, en er word geloot wie
 
 Dit jaar doet brixel mee met het secret santa event van de Facebook groep 'make in belgium'.
 
@@ -1530,21 +1530,21 @@ Op 23 december mogen we bekend maken wat wij hebben gekregen van onze secret san
 
 We zijn benieuwd en wensen onze secret santa alvast veel plezier met het maken, want daar doen we het tenslotte voor. 🙂
 
-## Powertool racer: &#8216;the drag queen&#8217;
+## Powertool racer: ‘the drag queen’
 
 - URL: https://www.brixel.be/posts/powertool-racer-the-drag-queen
 - Gepubliceerd: 2018-11-27T13:47:30
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De 
+- Samenvatting: Wat is het? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. Hoe werkt het? De 
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een bandschuurmachine omgebouwd tot roze race machine!
 
 Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De schakelaar van de bandschuurmachine is met een kabelbinder vastgemaakt zodat deze altijd ‘aan’ staat. Bij de start van de race krijgt de machine stroom en begint dan aan zijn tocht over de dragstrip.
 
@@ -1556,7 +1556,7 @@ De roze kleur komt van de naam (die we gekozen hadden nog voor we een machine ha
 
 We hebben een barbie (met baard!) in de bestuurder stoel geplaatst en hebben de wagen roze geverfd zodat het zeker een eye-catcher zou zijn.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 Houtbewerking
 
@@ -1570,7 +1570,7 @@ Verven
 - Gepubliceerd: 2018-11-27T13:09:19
 - Auteur: admin
 - Categorieën: ["berichten"]
-- Samenvatting: Van 14 tot 16 December hebben we weer een hack week-end gepland. Dat betekend dat Brixel een heel week-end lang open zal zijn (mogelijks s&#8217;nachts gesloten, hangt van de groep af) om aan je proje
+- Samenvatting: Van 14 tot 16 December hebben we weer een hack week-end gepland. Dat betekend dat Brixel een heel week-end lang open zal zijn (mogelijks s’nachts gesloten, hangt van de groep af) om aan je proje
 
 Van 14 tot 16 December hebben we weer een hack week-end gepland.
 
@@ -1608,13 +1608,13 @@ De winnaar van de publieksprijs ging naar de hovercraft van FabLab Klein-Brabant
 - Gepubliceerd: 2018-11-14T10:50:43
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een zelfgemaakt ruimtepak, ongeveer zoals het pak dat Yuri Gagarin (eerste man in de ruimte) droeg tijdens zijn ruimtereis. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De helm is gemaakt van een oud
+- Samenvatting: Wat is het? Een zelfgemaakt ruimtepak, ongeveer zoals het pak dat Yuri Gagarin (eerste man in de ruimte) droeg tijdens zijn ruimtereis. Hoe werkt het? De helm is gemaakt van een oud
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een zelfgemaakt ruimtepak, ongeveer zoals het pak dat Yuri Gagarin (eerste man in de ruimte) droeg tijdens zijn ruimtereis.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De helm is gemaakt van een oude vuilbak met roltop, EVA foam (vloerplaten uit de action), en wat PVC buis fittings. In het pak zit ook een lampje (4 LED’s op knoopcelbatterijen).
 
@@ -1624,7 +1624,7 @@ Het pak zelf is een oranje overall met CCCP patches en opnieuw wat pvc buis fitt
 
 Ik wou altijd al eens bezig gaan met EVA foam en een feest/carnaval pak maken. Toen ik een uitnodiging kreeg om naar een fuif te gaan met het thema ‘space’ en de vraag om verkleed te komen ben ik aan het pak begonnen.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 Herbruiken van oude materialen (vuilbak)
 
@@ -1642,13 +1642,13 @@ EVA foam lijmen, verven en bewerken
 - Gepubliceerd: 2018-11-07T19:46:21
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een herwerkte versie van het klassieke spel Duck Hunt. Bij Duck Hunt hoorde een pistool waarmee je op eenden moet schieten. Dit pistool werkt echter niet goed meer op moderne telev
+- Samenvatting: Wat is het? Een herwerkte versie van het klassieke spel Duck Hunt. Bij Duck Hunt hoorde een pistool waarmee je op eenden moet schieten. Dit pistool werkt echter niet goed meer op moderne telev
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een herwerkte versie van het klassieke spel Duck Hunt. Bij Duck Hunt hoorde een pistool waarmee je op eenden moet schieten. Dit pistool werkt echter niet goed meer op moderne televisietoestellen.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 Het spel bestaat uit eenden die uit het gras opvliegen die je dan moet neerschieten. Het wapen is in dit geval een barcode scanner dus de eenden zijn vergezeld van een barcode.
 
@@ -1656,7 +1656,7 @@ Het spel bestaat uit eenden die uit het gras opvliegen die je dan moet neerschie
 
 Om een klassieker uit de gamegeschiedenis nog eens opnieuw te kunnen spelen met apperatuur die op moderne toestellen werkt.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 🎨 Sprite design (herwerking van afbeeldingen uit de originele game)  
 🎮 Game design in unity  
@@ -1669,13 +1669,13 @@ Om een klassieker uit de gamegeschiedenis nog eens opnieuw te kunnen spelen met 
 - Gepubliceerd: 2018-11-07T19:37:04
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een spel waarin tot 4 spelers moeten strijden tot de finish doormiddel van het indrukken van knoppen. Een houten paneel met 2 knoppen is voorzien voor elke speler, en door alterner
+- Samenvatting: Wat is het? Een spel waarin tot 4 spelers moeten strijden tot de finish doormiddel van het indrukken van knoppen. Een houten paneel met 2 knoppen is voorzien voor elke speler, en door alterner
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een spel waarin tot 4 spelers moeten strijden tot de finish doormiddel van het indrukken van knoppen. Een houten paneel met 2 knoppen is voorzien voor elke speler, en door alternerend op de ene en dan de andere knop te drukken gaat hun speler vooruit. Geïnspireerd door de kamelenrace op de kermis.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De 2 knoppen op het houden paneel zijn verbonden met een [Arduino](https://web.archive.org/web/20231130014324/https://www.facebook.com/official.arduino/?__tn__=K-R&eid=ARD80msgrzcKPdzMucINzCIh5yBy4zVdfnKfRMg7M4w9L6JiIEgqNDLEB8A-0fp9qRO8kpAJ9eqgB2Ga&fref=mentions&__xts__%5B0%5D=68.ARAVGtQdRe63KW0qMAmyO420MyYY4Y9YKhOUSXVMDYQ19_mKbj4coPtWSAFB5guYpjZHIWZpQa3Gz1B0i1k1MunxdpbliLP-xCxiKrjUgZe4403XfZbpWCo7iDDFAe6S40rOpH1JH-AMRm1Y_sG2z5YBFrgAi0bBiWJ8vV2aOrAMtzDZqZdY1jsqP9XJou7VXDe_Lu5c8kxb6cMIwM4esW_w4woMlEj_VGjr2Q) leonardo die de knoppen omzet in toetsenbord aanslagen. Het spel herkend de toetsenbord aanslagen en laat indien de juiste volgorde is ingedrukt de speler vooruit gaan.
 
@@ -1683,7 +1683,7 @@ De 2 knoppen op het houden paneel zijn verbonden met een [Arduino](https://web.a
 
 Dit spel is gebruikt tijdens ons bezoek aan [Speelplein Zowiezo](https://web.archive.org/web/20231130014324/https://www.facebook.com/SpeelpleinZowiezo/?__tn__=K-R&eid=ARCfC_UILDAXOPjmnPFiEjgv-EF36DG1qZKvIH8j8eS5Faeia-JbKto2KDys7nlq4b76OOB-10Q7YunP&fref=mentions&__xts__%5B0%5D=68.ARAVGtQdRe63KW0qMAmyO420MyYY4Y9YKhOUSXVMDYQ19_mKbj4coPtWSAFB5guYpjZHIWZpQa3Gz1B0i1k1MunxdpbliLP-xCxiKrjUgZe4403XfZbpWCo7iDDFAe6S40rOpH1JH-AMRm1Y_sG2z5YBFrgAi0bBiWJ8vV2aOrAMtzDZqZdY1jsqP9XJou7VXDe_Lu5c8kxb6cMIwM4esW_w4woMlEj_VGjr2Q) in 2015. Het spel was toen al gemaakt, en gezien het rond pasen was hebben we het spel daar gebruikt als een paashazenrace.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 💻 Programmeren (Visual Basic 6 en arduino)  
 ⚡Basis elektronica (knoppen solderen)  
@@ -1699,13 +1699,13 @@ Dit spel is gebruikt tijdens ons bezoek aan [Speelplein Zowiezo](https://web.arc
 - Gepubliceerd: 2018-11-07T19:34:26
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een spel waarbij je een ringetje over een draad die gebogen is moet loodsen zonder de draad aan te raken. Een oude klassieker. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? Een batterij is met 1 pool 
+- Samenvatting: Wat is het? Een spel waarbij je een ringetje over een draad die gebogen is moet loodsen zonder de draad aan te raken. Een oude klassieker. Hoe werkt het? Een batterij is met 1 pool 
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een spel waarbij je een ringetje over een draad die gebogen is moet loodsen zonder de draad aan te raken. Een oude klassieker.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 Een batterij is met 1 pool verbonden aan de ring, en met de andere pool aan een piepende luidspreker die vervolgens verbonden is met de gebogen draad. Als de ring de draad raakt, is het circuit gesloten en begint de luidspreker te piepen.
 
@@ -1713,7 +1713,7 @@ Een batterij is met 1 pool verbonden aan de ring, en met de andere pool aan een 
 
 We zochten een leuke workshop om te organiseren voor jonge kinderen. Dit is zeer makkelijk zelf te maken en kost niet veel. Toch leren ze hier de basisprincipes van hoe elektriciteit werkt.
 
-### 𝐖𝐚𝐭 𝐥𝐞𝐞𝐫 𝐣𝐞 𝐡𝐢𝐞𝐫𝐮𝐢𝐭?
+### Wat leer je hieruit?
 
 ⚡ Basis elektriciteit: batterijen, hoe werkt een circuit.
 
@@ -1723,13 +1723,13 @@ We zochten een leuke workshop om te organiseren voor jonge kinderen. Dit is zeer
 - Gepubliceerd: 2018-11-07T19:31:05
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een reeks foto&#8217;s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e
+- Samenvatting: Wat is het? Een reeks foto’s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Een reeks foto’s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je een streep trekt waar de LED overal aan geweest is.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 Door een foto te nemen met een heel lange sluitertijd en er rustig met een lichtbron voor te bewegen (wij deden het met een blauwe LED, je kan bijvoorbeeld ook een zaklamp gebruiken).
 
@@ -1752,15 +1752,15 @@ Gewoon voor de fun 😝
 - Gepubliceerd: 2018-11-07T19:25:47
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Buster is een decoratieve robot van bijna 3 meter hoog gemaakt van PVC buizen en een meubel bescherm hoes. Met een ingebouwde computer, lichtjes en een scherm als gezicht waar anim
+- Samenvatting: Wat is het? Buster is een decoratieve robot van bijna 3 meter hoog gemaakt van PVC buizen en een meubel bescherm hoes. Met een ingebouwde computer, lichtjes en een scherm als gezicht waar anim
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 Buster is een decoratieve robot van bijna 3 meter hoog gemaakt van PVC buizen en een meubel bescherm hoes.  
 Met een ingebouwde computer, lichtjes en een scherm als gezicht waar animaties op afgespeeld worden.  
 In zijn handen houd hij het logo van [Fri3d Camp](https://web.archive.org/web/20231130004045/https://www.facebook.com/Fri3dCamp/?__tn__=K-R&eid=ARBKwdtYhtdckOTvar9_3ulA27IxWceMHQEQzAOfA_tkDDDiyFoZ00I9fUjAd5hIXPeX6lktE44-tB7K&fref=mentions&__xts__%5B0%5D=68.ARAk1rctVR4JjeoTfqxSD5P3bOmukGopI7f1x09FZMn38fMD8P3dktsiqEgVT-rhIw3mwfw0z7oikyT42rNkKoaf3K1XUxnK8AvpUEYd_2P8jjovfvMOztyewUlO6Bkif2ZZ5MtogKWmI7PUYGYowbYTJ-cHmedOu69cpMR2SEgvYVgaBB1xkMqu5Ric71iHnbJGdw) wat ook voorzien is van LED’jes.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 De computer draait een programma gemaakt in [Unity](https://web.archive.org/web/20231130004045/https://www.facebook.com/unity3d/?__tn__=K-R&eid=ARAxNfylFQS8Fn9DMC2E-rHVHMOQQPBVjE8GlLrP07oNnKU8DxJ2-kB1ayBadFutLJtmRmBqdzcSmHwc&fref=mentions&__xts__%5B0%5D=68.ARAk1rctVR4JjeoTfqxSD5P3bOmukGopI7f1x09FZMn38fMD8P3dktsiqEgVT-rhIw3mwfw0z7oikyT42rNkKoaf3K1XUxnK8AvpUEYd_2P8jjovfvMOztyewUlO6Bkif2ZZ5MtogKWmI7PUYGYowbYTJ-cHmedOu69cpMR2SEgvYVgaBB1xkMqu5Ric71iHnbJGdw) (Een programma waar voornamelijk games mee gemaakt word).  
 Dit programma toont 6 verschillende gezichten die elk een 10-tal ’emoties’ hebben (lachen, boos, moe, rondkijken,…) bij elk van deze emoties gaat het programma de kleur en animatie van de lichtjes ook aanpassen zodat het past (bijvoorbeeld bij ‘boos’ is de kleur rood en bij het rondkijken fonkelen de lampjes in verschillende kleuren).  
@@ -1790,13 +1790,13 @@ Het zou ook een keer de mogelijkheid bieden om met meerdere mensen tegelijkertij
 - Gepubliceerd: 2018-11-07T19:21:43
 - Auteur: admin
 - Categorieën: ["projects"]
-- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry 
+- Samenvatting: Wat is het? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry 
 
-### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
+### Wat is het?
 
 mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een [Raspberry Pi](https://web.archive.org/web/20231130015420/https://www.facebook.com/raspberrypi/?__tn__=K-R&eid=ARApVQQHM2XX-XPvbMEPXckZl3JV9OI5wB_ZGmW156gjK3lfdTqo6oPGc6jX6qD4elZrVEF0Feci5t-i&fref=mentions&__xts__%5B0%5D=68.ARA1DYFUeG2jw2oYH7nj_apAbC_q7aY5FlIsKeTygj1CIMuUi4Sf4b4aqX1D6VDil9mNh6t6KWT4CvSkKnNfhPgM1nF8FhC2HS6sKh82NSNzhY1Llhb0yQhTDfH-nbFp8OgrQkB-mvPans9nG9ZlIjY0flDDSCzkggpTqHVZQS0sRk90_TFOPS6PHBLGk6SqAEEC8Q) en een bluetooth speaker.
 
-### 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭?
+### Hoe werkt het?
 
 In [Unity](https://web.archive.org/web/20231130015420/https://www.facebook.com/unity3d/?__tn__=K-R&eid=ARCHOAbtY05zBENe0Kt3GhjnONAVwyiQBdIFuTOMAADVLO6jUv2SO2T0O3hn-4e8rjElXGNIsHKmSNyM&fref=mentions&__xts__%5B0%5D=68.ARA1DYFUeG2jw2oYH7nj_apAbC_q7aY5FlIsKeTygj1CIMuUi4Sf4b4aqX1D6VDil9mNh6t6KWT4CvSkKnNfhPgM1nF8FhC2HS6sKh82NSNzhY1Llhb0yQhTDfH-nbFp8OgrQkB-mvPans9nG9ZlIjY0flDDSCzkggpTqHVZQS0sRk90_TFOPS6PHBLGk6SqAEEC8Q) (programma waar onder andere games mee gemaakt worden) hebben we een gezichtje gemaakt dat geanimeerd is en regelmatig veranderd (lachen, boos, slaperig…). De bluetooth speaker kan gebruikt worden om muziek te spelen en de ledstrip zorgt voor sfeerverlichting.
 
@@ -2103,7 +2103,7 @@ Oude spelkasten zijn pure nostalgie, maar nogal beperkt in hun aantal goede (lee
 - Gepubliceerd: 2018-11-07T14:57:05
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
-- Samenvatting: Wat is het? Een ge 3D printe versie van de &#8216;turret&#8217; uit het spel portal met een ledje in de voorkant. Hoe werkt het? De LED is vastgeplakt met hete lijm, de design is zo gemaakt dat de bat
+- Samenvatting: Wat is het? Een ge 3D printe versie van de ‘turret’ uit het spel portal met een ledje in de voorkant. Hoe werkt het? De LED is vastgeplakt met hete lijm, de design is zo gemaakt dat de bat
 
 ### Wat is het?
 
@@ -2225,7 +2225,7 @@ Ik heb absoluut geen groene vingers, en vergeet regelmatig mijn terrasplanten wa
 - Gepubliceerd: 2018-11-06T11:09:10
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
-- Samenvatting: Intro The right tools for the right job! But what if you don&#8217;t have the required tool, but merely a 3D printer? Well, let&#8217;s print the needed tool! For a repair I needed an &#8220;Allen Key
+- Samenvatting: Intro The right tools for the right job! But what if you don’t have the required tool, but merely a 3D printer? Well, let’s print the needed tool! For a repair I needed an “Allen Key
 
 ### Intro
 
@@ -2559,7 +2559,7 @@ of:
 
 Inschrijvingen zijn gesloten.
 
-## ledenactie 2020 &#8211; extra shirts
+## ledenactie 2020 – extra shirts
 
 - URL: https://www.brixel.be/ledenactie-2020-extra-shirts
 
@@ -2585,7 +2585,7 @@ Dit jaar hebben we 3 keuzes:
 
 De inschrijvingen zijn gesloten.
 
-## T-shirts &#038; hoodies 2019
+## T-shirts & hoodies 2019
 
 - URL: https://www.brixel.be/t-shirts-hoodies-2019
 

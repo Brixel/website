@@ -5,7 +5,7 @@ date: '2018-12-03T22:17:01'
 updated: '2018-12-03T22:17:01'
 author: 'admin'
 categories: ['berichten']
-description: 'Dit jaar doet brixel mee met het secret santa event van de Facebook groep &#8216;make in belgium&#8217;. Het concept is simpel, alle namen van de deelnemers worden samen gevoegd, en er word geloot wie'
+description: 'Dit jaar doet brixel mee met het secret santa event van de Facebook groep ‘make in belgium’. Het concept is simpel, alle namen van de deelnemers worden samen gevoegd, en er word geloot wie'
 ogImage: null
 oldUrl: '/secret-santa/'
 ---

@@ -5,7 +5,7 @@ date: '2018-11-07T19:31:05'
 updated: '2025-08-28T08:35:17'
 author: 'admin'
 categories: ['projects']
-description: 'Wat is het? Een reeks foto&#8217;s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e'
+description: 'Wat is het? Een reeks foto’s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e'
 ogImage: '/media/shared/ledtekeningen.jpg'
 oldUrl: '/led-tekeningen/'
 ---

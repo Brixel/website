@@ -6,7 +6,7 @@ date: '2015-09-10T06:29:16'
 updated: '2025-08-28T09:58:32'
 author: 'admin'
 categories: []
-description: 'Onze eigen evenementen Open avonden Typisch zijn we altijd open op dinsdag en vrijdagavond, vanaf 19h00 tot &#8230;Op deze avonden werken we aan onze projecten, maar wordt er evengoed gebabbeld over a'
+description: 'Onze eigen evenementen Open avonden Typisch zijn we altijd open op dinsdag en vrijdagavond, vanaf 19h00 tot …Op deze avonden werken we aan onze projecten, maar wordt er evengoed gebabbeld over a'
 ogImage: null
 oldUrl: '/events/'
 ---

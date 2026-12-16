@@ -5,7 +5,7 @@ date: '2018-11-06T11:09:10'
 updated: '2025-08-28T11:29:38'
 author: 'admin'
 categories: ['3d-printing', 'projects']
-description: 'Intro The right tools for the right job! But what if you don&#8217;t have the required tool, but merely a 3D printer? Well, let&#8217;s print the needed tool! For a repair I needed an &#8220;Allen Key'
+description: 'Intro The right tools for the right job! But what if you don’t have the required tool, but merely a 3D printer? Well, let’s print the needed tool! For a repair I needed an “Allen Key'
 ogImage: '/media/posts/3d-allen-key/allenkey.png'
 oldUrl: '/3d-allen-key/'
 ---

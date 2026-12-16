@@ -5,7 +5,7 @@ date: '2018-11-07T14:57:05'
 updated: '2025-08-28T09:16:49'
 author: 'admin'
 categories: ['3d-printing', 'projects']
-description: 'Wat is het? Een ge 3D printe versie van de &#8216;turret&#8217; uit het spel portal met een ledje in de voorkant. Hoe werkt het? De LED is vastgeplakt met hete lijm, de design is zo gemaakt dat de bat'
+description: 'Wat is het? Een ge 3D printe versie van de ‘turret’ uit het spel portal met een ledje in de voorkant. Hoe werkt het? De LED is vastgeplakt met hete lijm, de design is zo gemaakt dat de bat'
 ogImage: '/media/posts/3d-geprinte-portal-turret/WP_20140406_002.jpg'
 oldUrl: '/3d-geprinte-portal-turret/'
 ---

@@ -6,7 +6,7 @@ date: '2025-08-26T13:21:27'
 updated: '2025-08-26T13:22:34'
 author: 'kefcom'
 categories: []
-description: 'Samen houden we het veilig (Tips van Hackerspace Brixel) &nbsp; Tegenwoordig doen we van alles online: bankieren, formulieren invullen, shoppen, pakketjes volgen, vrienden maken of relaties aangaan, …'
+description: 'Samen houden we het veilig (Tips van Hackerspace Brixel) Tegenwoordig doen we van alles online: bankieren, formulieren invullen, shoppen, pakketjes volgen, vrienden maken of relaties aangaan, …'
 ogImage: null
 oldUrl: '/veiligheidstips/'
 ---

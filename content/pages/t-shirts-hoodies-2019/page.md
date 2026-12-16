@@ -1,12 +1,12 @@
 ---
-title: 'T-shirts &#038; hoodies 2019'
+title: 'T-shirts & hoodies 2019'
 slug: 't-shirts-hoodies-2019'
 kind: 'page'
 date: '2019-09-23T06:17:23'
 updated: '2019-09-23T06:17:23'
 author: 'admin'
 categories: []
-description: 'Groepsaankoop t-shirts en hoodies! &nbsp; Dit jaar gaan we nog eens t-shirts bedrukken, en voor de eerste keer hoodies! Het design is dit jaar het volgende: T-Shirts Voor het model van T-shirts is gek'
+description: 'Groepsaankoop t-shirts en hoodies! Dit jaar gaan we nog eens t-shirts bedrukken, en voor de eerste keer hoodies! Het design is dit jaar het volgende: T-Shirts Voor het model van T-shirts is gek'
 ogImage: null
 oldUrl: '/t-shirts-hoodies-2019/'
 ---

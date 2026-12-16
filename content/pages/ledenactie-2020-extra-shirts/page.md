@@ -1,5 +1,5 @@
 ---
-title: 'ledenactie 2020 &#8211; extra shirts'
+title: 'ledenactie 2020 – extra shirts'
 slug: 'ledenactie-2020-extra-shirts'
 kind: 'page'
 date: '2020-08-27T12:02:08'

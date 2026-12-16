@@ -6,7 +6,7 @@ date: '2024-07-13T00:08:28'
 updated: '2024-07-13T00:08:28'
 author: 'admin'
 categories: []
-description: 'This is an example page. It&#8217;s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that in'
+description: 'This is an example page. It’s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that in'
 ogImage: null
 oldUrl: '/sample-page/'
 ---

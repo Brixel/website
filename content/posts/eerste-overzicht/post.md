@@ -5,7 +5,7 @@ date: '2019-01-16T09:02:46'
 updated: '2019-01-16T09:02:46'
 author: 'admin'
 categories: ['ps4controller']
-description: 'Update van 16/01/2019 Allright, &nbsp; Op dit moment zijn er 2 dingen die we willen proberen om een aangepaste ps4 controller te maken, geen van beide zijn 100% zeker, maar lijken haalbaar te zijn. We'
+description: 'Update van 16/01/2019 Allright, Op dit moment zijn er 2 dingen die we willen proberen om een aangepaste ps4 controller te maken, geen van beide zijn 100% zeker, maar lijken haalbaar te zijn. We'
 ogImage: null
 oldUrl: '/eerste-overzicht/'
 ---
