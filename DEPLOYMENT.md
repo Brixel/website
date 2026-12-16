@@ -36,6 +36,11 @@ the Cloudflare dashboard:
 3. Worker secrets are **not** synced by CI — set them once per Worker with
    `npx wrangler secret put TURNSTILE_SECRET_KEY` and
    `npx wrangler secret put SLACK_INVITE_URL` (see Turnstile below).
+   3b. Add GitHub repo secret **`DELIJN_API_KEY`** (free "Open Data Free" key from
+   https://data.delijn.be). The build fetches the bus stops and lines near
+   Brixel for `/locatie` with it (`src/lib/server/delijn.ts`) and fails in CI
+   without it. Locally it is optional: put it in `.env`, or leave it out and
+   the build uses the recorded responses in `src/lib/server/delijn.fixture.json`.
 4. Bind the custom domain `www.brixel.be` to the Worker `website`
    (Worker → Settings → Domains & Routes). The zone is already on Cloudflare.
 5. Redirect the apex: a Cloudflare Bulk/Dynamic Redirect or Page Rule
