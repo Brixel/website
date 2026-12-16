@@ -19,7 +19,7 @@ content/
 
 ## Frontmatter
 
-Standard keys (written by `scripts/export-wordpress.mjs`):
+Standard keys (originally written by the WordPress export):
 
 | key           | meaning                                                      |
 | ------------- | ------------------------------------------------------------ |
@@ -68,9 +68,6 @@ template.
 - Posts and standard pages: edit the Markdown body directly.
 - Custom-template pages: edit the body and/or the extra frontmatter block;
   never edit the generated HTML by hand (there is none — the route renders it).
-- Do not re-run `scripts/export-wordpress.mjs` to "refresh" a custom-template
-  page: the export preserves `template` and the custom body/frontmatter of
-  those pages by design.
 - Images referenced from Markdown must live under the piece's `images/`
   folder or in `content/images/` (shared); URLs are `/media/...` and are
   bundled into the build by the `mediaBundle` plugin in `vite.config.ts`.
