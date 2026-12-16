@@ -28,7 +28,7 @@ Huisregels Brixel Versie 1.1 d.d. 2014/04/29.
 ## Wijzigingen
 
 - De huisregels kunnen te allen tijde door het bestuur gewijzigd worden. Alvorens deze bekrachtigd kunnen worden, moet de Raad van Bestuur deze goedkeuren. Deze beslissing tot wijziging zal gecommuniceerd worden via onze Slack en de website.
-- Het bestuur, of de sleutelhouder, heeft het recht om in uitzonderlijke en dwingende omstandigheden noodmaatregelen te nemen om de goede organisatorische werking of de veiligheid te garanderen, of de eigendommen van Brixel VZW te vrijwaren van schade en/of misbruik. Iedere genomen noodmaatregel die ingaat tegen de andere bepalingen in dit huisreglement heeft voorrang op dit huisreglement en zal binnen 24 uur bekend gemaakt worden via de publieke mailinglist en de gebruikelijke publicatie. De noodmaatregel kan maar maximaal duren tot de volgende Algemene Vergadering waar er beslist zal worden of deze maatregel permanent wordt, afgeschaft wordt, of vervangen wordt door andere maatregelen of regels.
+- Het bestuur, of de sleutelhouder, heeft het recht om in uitzonderlijke en dwingende omstandigheden noodmaatregelen te nemen om de goede organisatorische werking of de veiligheid te garanderen, of de eigendommen van Brixel VZW te vrijwaren van schade en/of misbruik. Iedere genomen noodmaatregel die ingaat tegen de andere bepalingen in deze huisregels heeft voorrang op deze huisregels en zal binnen 24 uur bekend gemaakt worden via de publieke mailinglist en de gebruikelijke publicatie. De noodmaatregel kan maar maximaal duren tot de volgende Algemene Vergadering waar er beslist zal worden of deze maatregel permanent wordt, afgeschaft wordt, of vervangen wordt door andere maatregelen of regels.
 
 ## Sleutels / Toegang
 
