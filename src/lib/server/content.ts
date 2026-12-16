@@ -47,6 +47,8 @@ export interface ContentMeta {
 
 export interface Piece extends ContentMeta {
 	html: string;
+	/** The Markdown body (authoring comments stripped), as written in the file. */
+	markdown: string;
 	/** The full parsed frontmatter, for template-specific structured data. */
 	data: Record<string, unknown>;
 }
@@ -112,6 +114,7 @@ async function readPiece(file: string, dirSlug: string, kind: 'post' | 'page'): 
 		ogImage: fm.ogImage ? String(fm.ogImage) : null,
 		oldUrl: String(fm.oldUrl ?? ''),
 		html: groupImages(withLazyImages(marked.parse(body, { async: false }) as string)),
+		markdown: body.trim(),
 		data: fm
 	};
 }
@@ -194,7 +197,7 @@ export async function newsPosts(): Promise<Post[]> {
 
 /** Post/page summaries: the metadata, without the rendered body or raw frontmatter. */
 export function summary(post: Piece): ContentMeta {
-	const { html: _html, data: _data, ...meta } = post;
+	const { html: _html, markdown: _markdown, data: _data, ...meta } = post;
 	return meta;
 }
 

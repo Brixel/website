@@ -11,7 +11,7 @@ time. Server routes exist for future features (forms), not for rendering.
 
 ```bash
 pnpm install        # once
-pnpm build          # redirects -> llms -> typecheck -> prerender -> worker
+pnpm build          # redirects -> typecheck -> prerender -> worker
 pnpm check          # wrangler types + svelte-check (0 errors expected)
 node scripts/verify-migration.mjs   # end-to-end link/redirect/media check (run after build)
 pnpm dev            # local dev server

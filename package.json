@@ -10,7 +10,7 @@
 	"scripts": {
 		"dev": "vite dev",
 		"build": "npm run prebuild && wrangler types --check && vite build",
-		"prebuild": "node scripts/generate-redirects.mjs && node scripts/generate-llms.mjs",
+		"prebuild": "node scripts/generate-redirects.mjs",
 		"preview": "wrangler dev --port 4173",
 		"prepare": "svelte-kit sync || echo ''",
 		"export:wp": "node scripts/export-wordpress.mjs",
