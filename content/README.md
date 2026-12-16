@@ -13,7 +13,6 @@ content/
   pages/<slug>/page.md          -> /<slug>
   pages/<slug>/images/          -> /media/pages/<slug>/
   images/                       -> /media/shared/   (images used by several pieces)
-  redirects.json                -> _redirects (scripts/generate-redirects.mjs)
   missing-media.md              -> media that 404s on the old site, kept for reference
 ```
 

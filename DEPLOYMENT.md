@@ -11,7 +11,7 @@ time. Server routes exist for future features (forms), not for rendering.
 
 ```bash
 pnpm install        # once
-pnpm build          # redirects -> typecheck -> prerender -> worker
+pnpm build          # typecheck -> prerender -> worker
 pnpm check          # wrangler types + svelte-check (0 errors expected)
 node scripts/verify-migration.mjs   # end-to-end link/redirect/media check (run after build)
 pnpm dev            # local dev server
@@ -131,5 +131,5 @@ and llms files all pick the post up automatically. Commit and push.
 | `/slack`                                                                 | Turnstile invite gate, prerendered; `/slack/verify` on the Worker |
 | `/zoek`                                                                  | client-side search over `/search-index.json`                      |
 | `/rss.xml`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/llms-full.txt` | generated                                                         |
-| `_redirects`                                                             | project root, from `content/redirects.json` (90 rules)            |
+| `_redirects`                                                             | hand-edited, project root (old WordPress URLs)                    |
 | `_headers`                                                               | project root, `Link: describedby` + security headers              |
