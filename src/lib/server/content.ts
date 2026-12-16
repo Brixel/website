@@ -70,19 +70,13 @@ const IMG_ITEM = /(?:<a[^>]*>)?<img[^>]*>(?:<\/a>)?/g;
  * full-width paragraph.
  */
 function groupImages(html: string): string {
-	return html.replace(
-		/(?:<p>(?:(?:<a[^>]*>)?<img[^>]*>(?:<\/a>)?\s*)+<\/p>\s*)+/g,
-		(run) => {
-			const items = [...run.matchAll(IMG_ITEM)].map((m) => m[0]);
-			if (items.length < 2) return run;
-			return `<div class="masonry">
-${items
-				.map((it) => `<div class="masonry-item">${it}</div>`)
-				.join('
-')}
-</div>`;
-		}
-	);
+	return html.replace(/(?:<p>(?:(?:<a[^>]*>)?<img[^>]*>(?:<\/a>)?\s*)+<\/p>\s*)+/g, (run) => {
+		const items = [...run.matchAll(IMG_ITEM)].map((m) => m[0]);
+		if (items.length < 2) return run;
+		return `<div class="masonry">\n${items
+			.map((it) => `<div class="masonry-item">${it}</div>`)
+			.join('\n')}\n</div>`;
+	});
 }
 
 function parseFrontmatter(raw: string): { fm: Record<string, unknown>; body: string } {
@@ -108,7 +102,7 @@ async function readPiece(file: string, dirSlug: string, kind: 'post' | 'page'): 
 		// Posts: the folder name is the slug (the `slug:` frontmatter line is
 		// ignored and stripped on re-export). Pages keep their frontmatter slug.
 		slug: kind === 'post' ? dirSlug : String(fm.slug ?? dirSlug),
-		kind: fm.kind === 'page' ? 'page' : 'post',
+		kind,
 		template: String(fm.template ?? 'default'),
 		date: toDate(fm.date),
 		updated: fm.updated ? toDate(fm.updated) : null,
@@ -152,14 +146,6 @@ export async function allPages(): Promise<Page[]> {
 	return pagesCache;
 }
 
-export async function getPost(slug: string): Promise<Post | null> {
-	return (await allPosts()).find((p) => p.slug === slug) ?? null;
-}
-
-export async function getPage(slug: string): Promise<Page | null> {
-	return (await allPages()).find((p) => p.slug === slug) ?? null;
-}
-
 /**
  * Pages rendered by the generic markdown route src/routes/[slug]/ — every
  * page whose frontmatter does not declare a custom `template`. This is the
@@ -168,6 +154,14 @@ export async function getPage(slug: string): Promise<Page | null> {
  */
 export async function standardPages(): Promise<Page[]> {
 	return (await allPages()).filter((p) => p.template === 'default');
+}
+
+export async function getPost(slug: string): Promise<Post | null> {
+	return (await allPosts()).find((p) => p.slug === slug) ?? null;
+}
+
+export async function getPage(slug: string): Promise<Page | null> {
+	return (await allPages()).find((p) => p.slug === slug) ?? null;
 }
 
 export interface Category {
@@ -216,3 +210,22 @@ export function summary(post: Piece): ContentMeta {
 	return meta;
 }
 
+const PHOTO_EXT = /\.(jpe?g|png|webp|gif)$/i;
+const NOT_A_PHOTO = /(logo|icon|avatar|banner|sidebar|button|favicon|cropped)/i;
+/** WordPress thumbnail variants like name-300x194.jpg — the original is kept. */
+const WP_THUMBNAIL = /-\d{2,4}x\d{2,4}\.(jpe?g|png|webp)$/i;
+
+const isPhotoFile = (file: string) =>
+	PHOTO_EXT.test(file) && !NOT_A_PHOTO.test(file) && !WP_THUMBNAIL.test(file);
+
+/**
+ * The picture for a post card: the featured image if set, otherwise the
+ * first usable photo in the post's images/ folder (deterministic order).
+ */
+export async function postImage(post: ContentMeta): Promise<string | null> {
+	if (post.ogImage) return post.ogImage;
+	const dir = path.join(CONTENT_DIR, 'posts', post.slug, 'images');
+	if (!existsSync(dir)) return null;
+	const files = (await readdir(dir)).filter(isPhotoFile).sort();
+	return files.length ? `/media/posts/${post.slug}/${files[0]}` : null;
+}
