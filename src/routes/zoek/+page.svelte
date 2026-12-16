@@ -70,7 +70,12 @@
 		<div
 			class="flex items-center rounded-lg border border-border bg-surface focus-within:border-accent"
 		>
-			<span class="pl-4 font-mono text-muted" aria-hidden="true">grep -i</span>
+			<span class="pl-4 text-muted" aria-hidden="true">
+				<svg viewBox="0 0 24 24" class="size-4" fill="none" stroke="currentColor" stroke-width="2">
+					<circle cx="11" cy="11" r="7" />
+					<path d="m21 21-4.35-4.35" />
+				</svg>
+			</span>
 			<input
 				type="search"
 				bind:value={query}
