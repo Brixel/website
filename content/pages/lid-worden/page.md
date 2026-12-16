@@ -33,7 +33,7 @@ Als je niet in staat bent om dit tarief te betalen mag je altijd iemand van het 
 
 Soms hebben we ook speciale acties op het inschrijvingsgeld. Zo is het vaak voordeliger om in september meteen voor een jaar te betalen. Houd hiervoor de [website](/) of [facebook](https://www.facebook.com/Brixel.Hasselt/) in de gaten rond september.
 
-Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en ons [huisreglement](/huisregels/) gelezen te hebben.
+Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en onze [huisregels](/huisregels/) gelezen te hebben.
 
 ### Voordelen van lid te worden
 
