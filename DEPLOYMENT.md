@@ -45,6 +45,10 @@ the Cloudflare dashboard:
    (Worker → Settings → Domains & Routes). The zone is already on Cloudflare.
 5. Redirect the apex: a Cloudflare Bulk/Dynamic Redirect or Page Rule
    `brixel.be/*` → `https://www.brixel.be/$1` (301).
+6. Set `SITE_ORIGIN: https://www.brixel.be` in `.github/workflows/deploy.yml`
+   (it points at `https://website.brixel.workers.dev` until the domain switch).
+   It is the origin of every absolute URL: canonical, `og:url`/`og:image`,
+   sitemap, RSS, `robots.txt` and `llms.txt` (declared in `src/env.ts`).
 
 Local equivalent: `pnpm build && pnpm exec wrangler deploy` (`--env preview` for a
 preview), `pnpm preview` for a local `wrangler dev`.

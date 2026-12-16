@@ -36,6 +36,9 @@ jobs:
         env:
           # Bus stops on /locatie come from De Lijn open data at build time.
           DELIJN_API_KEY: ${{ secrets.DELIJN_API_KEY }}
+          # Origin for canonical/og/sitemap/RSS URLs. Switch to https://www.brixel.be
+          # once that domain points to this Worker (see DEPLOYMENT.md).
+          SITE_ORIGIN: https://website.brixel.workers.dev
       - name: Deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
