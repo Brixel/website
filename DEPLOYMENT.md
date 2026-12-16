@@ -86,7 +86,7 @@ preview), `pnpm preview` for a local `wrangler dev`.
    `content/pages/sample-page/` if you want it gone.
 5. The `/fotos/` gallery and `/meme-kitchen/` page were removed in 2026-12
    (301 → `/` and `/locatie/#food` respectively). Photos now live only in
-   post `images/` folders; food info lives on the Locatie page.
+   their post folders; food info lives on the Locatie page.
 
 ## Writing a new post
 
@@ -101,14 +101,14 @@ updated: null
 author: 'jouw-naam'
 categories: ['berichten']
 description: 'Korte samenvatting voor kaarten, RSS en zoekindex.'
-ogImage: '/media/posts/my-slug/foto.jpg'
+ogImage: './foto.jpg'
 oldUrl: null
 ---
 
-Tekst in Markdown. Afbeeldingen: stop ze in `content/posts/my-slug/images/`
-en verwijs naar `/media/posts/my-slug/<bestand>`. Vite bundelt ze mee in de
-build en serveert ze op die URL (zie de `mediaBundle` plugin in
-`vite.config.ts`).
+Tekst in Markdown. Afbeeldingen: zet ze naast `post.md` in
+`content/posts/my-slug/` en verwijs ernaar met `![](./foto.jpg)`. Vite bundelt
+ze mee in de build (op `/media/posts/my-slug/foto.jpg`, zie de `mediaBundle`
+plugin in `vite.config.ts`).
 ```
 
 The folder name (`content/posts/my-slug/`) **is** the slug — there is no `slug:`

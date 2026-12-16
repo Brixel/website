@@ -9,10 +9,9 @@ build time and every route is prerendered from it.
 ```
 content/
   posts/<slug>/post.md          -> /posts/<slug>    (route src/routes/posts/[slug]/)
-  posts/<slug>/images/          -> /media/posts/<slug>/
+  posts/<slug>/<image>          -> /media/posts/<slug>/<image>
   pages/<slug>/page.md          -> /<slug>
-  pages/<slug>/images/          -> /media/pages/<slug>/
-  images/                       -> /media/shared/   (images used by several pieces)
+  pages/<slug>/<image>          -> /media/pages/<slug>/<image>
   missing-media.md              -> media that 404s on the old site, kept for reference
 ```
 
@@ -31,7 +30,7 @@ Standard keys (originally written by the WordPress export):
 | `author`      | byline                                                       |
 | `categories`  | post categories (feed `/category/<slug>` pages)              |
 | `description` | meta description / search snippet                            |
-| `ogImage`     | OpenGraph image (`/media/...`), optional                     |
+| `ogImage`     | OpenGraph image (`./foto.jpg`), optional                     |
 | `oldUrl`      | WordPress URL, for the redirect map                          |
 
 ## The `template` field — where a page ends up
@@ -67,6 +66,8 @@ template.
 - Posts and standard pages: edit the Markdown body directly.
 - Custom-template pages: edit the body and/or the extra frontmatter block;
   never edit the generated HTML by hand (there is none — the route renders it).
-- Images referenced from Markdown must live under the piece's `images/`
-  folder or in `content/images/` (shared); URLs are `/media/...` and are
-  bundled into the build by the `mediaBundle` plugin in `vite.config.ts`.
+- Images live next to the piece's Markdown file and are referenced
+  relatively: `![](./foto.jpg)` in the body, `'./foto.jpg'` in frontmatter
+  (e.g. `ogImage`). The build rewrites them to `/media/<posts|pages>/<slug>/...`
+  (see `src/lib/server/content.ts`) and bundles the files with the
+  `mediaBundle` plugin in `vite.config.ts`.
