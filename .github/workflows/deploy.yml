@@ -6,8 +6,8 @@ name: Deploy
 # Required GitHub repo secret:
 #   CLOUDFLARE_API_TOKEN  API token with "Edit Cloudflare Workers" rights on the
 #                         account (account_id is in wrangler.jsonc). See DEPLOYMENT.md.
-# Optional repo secrets, synced to Worker secrets on every deploy:
-#   TURNSTILE_SECRET_KEY, SLACK_INVITE_URL
+# Worker secrets (TURNSTILE_SECRET_KEY, SLACK_INVITE_URL) are set once with
+# `wrangler secret put` — they are not synced by this workflow.
 
 on:
   push:

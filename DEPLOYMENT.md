@@ -19,21 +19,46 @@ pnpm dev            # local dev server
 
 ## Deploying
 
-1. Create the GitHub repo (`Brixel/website`), push this directory.
-2. Deploy with Wrangler: `npx wrangler deploy` (needs `wrangler.jsonc` +
-   Cloudflare auth), or connect the repo in the Cloudflare dashboard
-   (Workers & Pages → Create → Workers with static assets) with build
-   command `pnpm build` and output directory `.svelte-kit/cloudflare/client`.
-   Deploy previews per branch come for free with CI mode.
-3. Bind the custom domain `www.brixel.be` to the Worker
+Deployment runs from **GitHub Actions** (`.github/workflows/deploy.yml`), not from
+the Cloudflare dashboard:
+
+- **push to `main`** → `pnpm check` → `pnpm build` → `node scripts/verify-migration.mjs`
+  → `wrangler deploy` (Worker `website`, assets from `.svelte-kit/cloudflare/client`).
+- **pull request** → same checks/build → `wrangler deploy --env preview`
+  (Worker `website-preview`, at `https://website-preview.<account>.workers.dev`).
+
+### One-time setup
+
+1. The repo `Brixel/website` exists; push this directory.
+2. Create a Cloudflare **API token** (My Profile → API Tokens → "Edit Cloudflare
+   Workers" template, scoped to account `6a7d1bea7575d0a8cc47852e466eb6ea` — the
+   `account_id` in `wrangler.jsonc`) and add it as GitHub repo secret
+   **`CLOUDFLARE_API_TOKEN`** (Settings → Secrets and variables → Actions).
+   The workflow authenticates wrangler with it.
+3. Worker secrets are **not** synced by CI — set them once per Worker with
+   `npx wrangler secret put TURNSTILE_SECRET_KEY` and
+   `npx wrangler secret put SLACK_INVITE_URL` (see Turnstile below).
+4. Bind the custom domain `www.brixel.be` to the Worker `website`
    (Worker → Settings → Domains & Routes). The zone is already on Cloudflare.
-4. Redirect the apex: a Cloudflare Bulk/Dynamic Redirect or Page Rule
+5. Redirect the apex: a Cloudflare Bulk/Dynamic Redirect or Page Rule
    `brixel.be/*` → `https://www.brixel.be/$1` (301).
+
+Local equivalent: `pnpm build && pnpm exec wrangler deploy` (`--env preview` for a
+preview), `pnpm preview` for a local `wrangler dev`.
 
 ## Post-deploy (Cloudflare dashboard)
 
 - **Web Analytics**: enable for the zone, copy the token into the beacon
   snippet in `src/app.html` (search for `YOUR_WEB_ANALYTICS_TOKEN`), redeploy.
+- **Turnstile (Slack invite gate on `/slack/`)**:
+  1. Cloudflare dashboard → Turnstile → Add site, copy the **sitekey** into
+     `PUBLIC_TURNSTILE_SITE_KEY` in `wrangler.jsonc` `vars` and push (the deploy
+     workflow ships it).
+  2. Set the widget's secret on the Worker once:
+     `npx wrangler secret put TURNSTILE_SECRET_KEY`.
+  3. Add **`SLACK_INVITE_URL`** the same way, with a fresh
+     `https://join.slack.com/t/brixel/shared_invite/...` link (rotate the old one
+     in Slack admin). Without it, a fallback link baked into the Worker is used.
 - **Agent Readiness → Markdown for Agents**: switch on. This serves
   `text/markdown` to agents that ask for it (HTTP content negotiation).
 - **Search for Agents**: switch on (informational for AI discoverability).
@@ -60,8 +85,9 @@ pnpm dev            # local dev server
 4. **`sample-page`** is WordPress's default placeholder page ("Sample Page").
    Kept per the "migrate everything" decision — delete
    `content/pages/sample-page/` if you want it gone.
-5. The old `/fotos/` gallery plugin was already broken on WordPress; the new
-   gallery is auto-generated from post images. Add future photos via posts.
+5. The `/fotos/` gallery and `/meme-kitchen/` page were removed in 2026-12
+   (301 → `/` and `/locatie/#food` respectively). Photos now live only in
+   post `images/` folders; food info lives on the Locatie page.
 
 ## Writing a new post
 
@@ -70,7 +96,6 @@ Create `content/posts/<my-slug>/post.md`:
 ```markdown
 ---
 title: 'Mijn titel'
-slug: 'my-slug'
 kind: 'post'
 date: '2026-12-06T20:00:00'
 updated: null
@@ -87,8 +112,9 @@ build en serveert ze op die URL (zie de `mediaBundle` plugin in
 `vite.config.ts`).
 ```
 
-Then run `pnpm build` — search index, sitemap, RSS, llms files and the
-gallery all pick the post up automatically. Commit and push.
+The folder name (`content/posts/my-slug/`) **is** the slug — there is no `slug:`
+frontmatter field for posts. Then run `pnpm build` — search index, sitemap, RSS
+and llms files all pick the post up automatically. Commit and push.
 
 ## Route map
 
@@ -99,9 +125,9 @@ gallery all pick the post up automatically. Commit and push.
 | `/posts/<slug>/`                                                         | `content/posts/<slug>/post.md`                                    |
 | `/category/<slug>/`                                                      | derived from post categories                                      |
 | `/<slug>/`                                                               | `content/pages/<slug>/page.md`                                    |
-| `/fotos/`                                                                | auto gallery over all content images                              |
-| `/locatie/`                                                              | custom page with embedded OpenStreetMap                           |
+| `/locatie/`                                                              | custom page (map, parking, food) from `page.md` frontmatter       |
 | `/projecten/`                                                            | custom timeline: project posts by year, newest first              |
+| `/slack/`                                                                | custom page: invite link behind Cloudflare Turnstile (Worker)     |
 | `/zoek/`                                                                 | client-side search over `/search-index.json`                      |
 | `/rss.xml`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/llms-full.txt` | generated                                                         |
 | `_redirects`                                                             | project root, from `content/redirects.json` (90 rules)            |
