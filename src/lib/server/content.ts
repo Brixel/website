@@ -130,11 +130,6 @@ function resolveData(value: unknown, base: string): unknown {
 async function readPiece(file: string, dirSlug: string, kind: 'post' | 'page'): Promise<Piece> {
 	const raw = await readFile(file, 'utf8');
 	const parsed = parseFrontmatter(raw);
-	// JSON.stringify escapes only *lone* surrogates (e.g. a YAML "\ud835" left by
-	// a truncated WordPress excerpt), which render as a broken character.
-	if (/\\ud[89a-f][0-9a-f]{2}/i.test(JSON.stringify(parsed.fm))) {
-		throw new Error(`${file}: frontmatter contains a broken character (lone \\uD8xx escape)`);
-	}
 	const base = mediaBase(kind, dirSlug);
 	const fm = resolveData(parsed.fm, base) as Record<string, unknown>;
 	const body = resolveBody(parsed.body, base);
