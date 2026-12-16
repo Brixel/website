@@ -46,47 +46,41 @@
 </svelte:head>
 
 <article class="mx-auto max-w-5xl">
-	<header class="relative mb-8">
+	<header class="mb-8 flex items-start gap-4 sm:gap-6">
+		<div class="min-w-0 flex-1">
+			<div class="flex flex-wrap items-center gap-x-2 font-mono text-xs text-muted">
+				<time datetime={data.post.date}>{dateFmt.format(new Date(data.post.date))}</time>
+				{#if data.post.author}
+					<span aria-hidden="true">·</span>
+					<span>door {data.post.author}</span>
+				{/if}
+			</div>
+			<h1 class="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl">
+				{data.post.title}
+			</h1>
+			{#if data.post.categories.length}
+				<div class="mt-3 flex flex-wrap gap-2">
+					{#each data.post.categories as cat (cat)}
+						<a
+							href="/category/{cat}/"
+							class="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted
+								transition-colors hover:border-accent hover:text-text"
+						>
+							{cat}
+						</a>
+					{/each}
+				</div>
+			{/if}
+		</div>
 		{#if data.post.ogImage}
+			<!-- Migrated featured images are often ~225px wide; keep the preview near that size. -->
 			<img
 				src={data.post.ogImage}
 				alt=""
 				aria-hidden="true"
-				loading="lazy"
 				decoding="async"
-				class="absolute top-0 right-0 size-24 rounded-lg border border-border object-cover sm:size-32"
+				class="max-h-64 w-32 shrink-0 rounded-lg border border-border object-cover sm:w-52"
 			/>
-		{/if}
-		<div
-			class="flex flex-wrap items-center gap-x-2 font-mono text-xs text-muted {data.post.ogImage
-				? 'pr-28 sm:pr-36'
-				: ''}"
-		>
-			<time datetime={data.post.date}>{dateFmt.format(new Date(data.post.date))}</time>
-			{#if data.post.author}
-				<span aria-hidden="true">·</span>
-				<span>door {data.post.author}</span>
-			{/if}
-		</div>
-		<h1
-			class="mt-2 font-display text-3xl font-bold tracking-tight sm:text-4xl {data.post.ogImage
-				? 'pr-28 sm:pr-36'
-				: ''}"
-		>
-			{data.post.title}
-		</h1>
-		{#if data.post.categories.length}
-			<div class="mt-3 flex flex-wrap gap-2">
-				{#each data.post.categories as cat (cat)}
-					<a
-						href="/category/{cat}/"
-						class="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted
-							transition-colors hover:border-accent hover:text-text"
-					>
-						{cat}
-					</a>
-				{/each}
-			</div>
 		{/if}
 	</header>
 
