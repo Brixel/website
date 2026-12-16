@@ -64,7 +64,8 @@
 			<a href="/statuten" class="hover:text-text">Statuten</a>
 			<a href="/huisregels" class="hover:text-text">Huisregels</a>
 			<a href="/cookie-policy" class="hover:text-text">Cookiebeleid</a>
-			<a href="/rss.xml" class="hover:text-text">RSS</a>
+			<!-- A file, not a page: the client router would treat /rss.xml as a [slug] page and 404. -->
+			<a href="/rss.xml" data-sveltekit-reload class="hover:text-text">RSS</a>
 		</div>
 	</div>
 </footer>
