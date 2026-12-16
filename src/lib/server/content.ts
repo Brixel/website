@@ -192,18 +192,6 @@ export async function newsPosts(): Promise<Post[]> {
 	return (await allPosts()).filter((p) => !p.categories.includes('projects'));
 }
 
-export async function postsPage(
-	page: number,
-	perPage = 12
-): Promise<{ posts: Post[]; total: number; pages: number }> {
-	const posts = await newsPosts();
-	return {
-		posts: posts.slice((page - 1) * perPage, page * perPage),
-		total: posts.length,
-		pages: Math.ceil(posts.length / perPage)
-	};
-}
-
 /** Post/page summaries: the metadata, without the rendered body or raw frontmatter. */
 export function summary(post: Piece): ContentMeta {
 	const { html: _html, data: _data, ...meta } = post;

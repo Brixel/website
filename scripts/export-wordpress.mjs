@@ -108,9 +108,9 @@ const normalizeMediaUrl = (url) => {
 const fileNameFrom = (rel) => decodeURIComponent(rel.split('/').pop());
 
 /**
- * WordPress artifact slugs (auto-generated post IDs) that would collide with
- * the new /posts/[page=integer] pagination route. Renamed here so re-runs of
- * the export stay consistent; old URLs land via the redirect map.
+ * WordPress artifact slugs (auto-generated post IDs) that would have collided
+ * with the former /posts/<n>/ pagination route. Kept so re-runs of the export
+ * stay consistent; old URLs land via the redirect map.
  */
 const SLUG_OVERRIDES = {
 	2287: 'gimx-update-2'

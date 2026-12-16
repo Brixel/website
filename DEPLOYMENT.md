@@ -122,7 +122,7 @@ and llms files all pick the post up automatically. Commit and push.
 | URL                                                                      | Source                                                            |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
 | `/`                                                                      | custom homepage (FAQ lives in the component)                      |
-| `/posts/`, `/posts/<page>/`                                              | Nieuws index (posts without the `projects` category), 12 per page |
+| `/posts/`, `/posts/?page=<n>`                                            | Nieuws index (posts without the `projects` category), 12 per page |
 | `/posts/<slug>/`                                                         | `content/posts/<slug>/post.md`                                    |
 | `/category/<slug>/`                                                      | derived from post categories                                      |
 | `/<slug>/`                                                               | `content/pages/<slug>/page.md`                                    |
