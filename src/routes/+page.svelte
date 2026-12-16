@@ -120,6 +120,7 @@
 	</div>
 </section>
 
+
 <section class="mt-14" id="kom-kennis-maken">
 	<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Kom kennis maken!</h2>
 	<div
@@ -238,6 +239,21 @@
 			</div>
 </section>
 
+
+<section class="mt-14">
+	<div class="flex items-baseline justify-between">
+		<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Nieuws</h2>
+		<a href="/posts/" class="text-sm text-muted underline decoration-border hover:text-text">
+			alle {data.total} berichten &raquo;
+		</a>
+	</div>
+	<div class="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+		{#each data.recent as post (post.slug)}
+			<PostCard {post} image={post.image} />
+		{/each}
+	</div>
+</section>
+
 {#if data.projects.length}
 	<section class="mt-14">
 		<div class="flex items-baseline justify-between">
@@ -253,17 +269,3 @@
 		</div>
 	</section>
 {/if}
-
-<section class="mt-14">
-	<div class="flex items-baseline justify-between">
-		<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Nieuws</h2>
-		<a href="/posts/" class="text-sm text-muted underline decoration-border hover:text-text">
-			alle {data.total} berichten &raquo;
-		</a>
-	</div>
-	<div class="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-		{#each data.recent as post (post.slug)}
-			<PostCard {post} image={post.image} />
-		{/each}
-	</div>
-</section>
