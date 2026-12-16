@@ -10,7 +10,7 @@ Belangrijke pagina's:
 - [Nieuws](https://www.brixel.be/posts/): nieuwsberichten (36 berichten)
 - [Projecten](https://www.brixel.be/projecten/): overzicht van alle projectverslagen (47 posts)
 - [Events](https://www.brixel.be/events/): openingsuren en evenementen
-- [Locatie](https://www.brixel.be/locatie/): adres en routebeschrijving
+- [Locatie](https://www.brixel.be/locatie/): adres, routebeschrijving en food in da hood
 - [Lid worden](https://www.brixel.be/lid-worden/): lidmaatschap (€15/maand, €10 studenten)
 - [Huisregels](https://www.brixel.be/huisregels/): regels van de space
 - [Statuten](https://www.brixel.be/statuten/): statuten van Brixel VZW
@@ -3654,7 +3654,7 @@ Door lid te worden geniet je van volgende voordelen:
 Heb je dit allemaal gelezen en ben je overtuigd om lid te worden? **super!**
 
 - Zit je al op onze [slack](/slack/)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
-- Heb je de [huisreglementen](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
+- Heb je de [huisregels](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
 
 ### Betalingsinformatie
 
@@ -3910,20 +3910,18 @@ https://www.facebook.com/Brixel.Hasselt/events
 
 ## Get in touch!
 
-Hackerspace brixel is gelegen in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek),  een rustig dorpje in [Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(Belgi%C3%AB)>).
+Hackerspace brixel is gelegen in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek), een rustig dorpje in [Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(België)>).
 
-Ons adres is:  
-Spalbeekstraat 34  
-3510 Spalbeek (Hasselt)  
+Ons adres is:
+Spalbeekstraat 34
+3510 Spalbeek (Hasselt)
 [Statuten van Brixel VZW](/statuten/)
 
 Ondernemingsnummer (KBO): BE 0568.955.775
 
-
 Bereik ons via E-mail: [info@brixel.be](mailto:info@brixel.be)
 
-Of volg ons op sociale media: [Bluesky](https://bsky.app/profile/brixel.be) - [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) - [Instagram](https://www.instagram.com/hackerspacebrixel/)
+Of volg ons op sociale media: [Bluesky](https://bsky.app/profile/brixel.be) - [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) - [Instagram](https://www.instagram.com/hackerspacebrixel/) - [Mastodon](https://mastodon.social/@brixel)
 
-
-Wil je bijdragen aan onze werking? Giften zijn altijd welkom op het rekeningnummer  
+Wil je bijdragen aan onze werking? Giften zijn altijd welkom op het rekeningnummer
 BE57 6718 0737 5935.

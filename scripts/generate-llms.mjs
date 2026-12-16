@@ -91,7 +91,7 @@ Belangrijke pagina's:
 - [Nieuws](${SITE}/posts/): nieuwsberichten (${news.length} berichten)
 - [Projecten](${SITE}/projecten/): overzicht van alle projectverslagen (${posts.length - news.length} posts)
 - [Events](${SITE}/events/): openingsuren en evenementen
-- [Locatie](${SITE}/locatie/): adres en routebeschrijving
+- [Locatie](${SITE}/locatie/): adres, routebeschrijving en food in da hood
 - [Lid worden](${SITE}/lid-worden/): lidmaatschap (€15/maand, €10 studenten)
 - [Huisregels](${SITE}/huisregels/): regels van de space
 - [Statuten](${SITE}/statuten/): statuten van Brixel VZW
