@@ -136,6 +136,7 @@
 .prose .masonry {
 	columns: 2;
 	column-gap: 1rem;
+	margin-block: 1.5em;
 }
 
 @media (min-width: 768px) {
@@ -149,7 +150,11 @@
 	margin-bottom: 1rem;
 }
 
+/* Reset the typography plugin's img margins: inside columns they'd push the
+   first photo away from the preceding heading and break the 1rem rhythm. */
 .prose .masonry-item img {
+	display: block;
+	margin: 0;
 	width: 100%;
 	border: 1px solid var(--brix-border);
 	border-radius: 0.5rem;
