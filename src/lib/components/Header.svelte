@@ -16,9 +16,8 @@
 
 <header class="sticky top-0 z-20 border-b border-border bg-bg/90 backdrop-blur">
 	<div class="mx-auto flex h-16 max-w-5xl items-center gap-4 px-4">
-		<a href="/" class="flex items-center gap-2 font-display text-xl font-bold tracking-tight">
-			<img src="/media/shared/logo.png" alt="Brixel logo" class="size-8" width="614" height="562" />
-			<span>Brixel<span class="animate-blink text-accent" aria-hidden="true">_</span></span>
+		<a href="/" class="flex items-center" aria-label="Brixel — home">
+			<img src="/media/shared/logo-full.svg" alt="Brixel" class="h-8 w-auto" width="600" height="195" />
 		</a>
 
 		<nav class="ml-auto hidden items-center gap-1 md:flex" aria-label="Hoofdmenu">
