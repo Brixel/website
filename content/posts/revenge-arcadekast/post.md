@@ -5,7 +5,7 @@ date: '2019-07-25T08:47:14'
 updated: '2025-08-28T08:04:58'
 author: 'admin'
 categories: ['projects']
-description: "Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Revenge arcade 🎮 Gemaakt d\ud835"
+description: "Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Revenge arcade 🎮"
 ogImage: './revenge.jpg'
 oldUrl: '/revenge-arcadekast/'
 ---

@@ -5,7 +5,7 @@ date: '2025-08-28T11:57:16'
 updated: '2025-08-28T11:57:16'
 author: 'kefcom'
 categories: ['pcb-design', 'projects']
-description: "Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag Gemaakt doo\ud835"
+description: "Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag."
 ogImage: './image6.png'
 oldUrl: '/soldeerkit-autoloze-zondag/'
 ---
