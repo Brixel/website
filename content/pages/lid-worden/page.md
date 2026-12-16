@@ -33,7 +33,7 @@ Als je niet in staat bent om dit tarief te betalen mag je altijd iemand van het 
 
 Soms hebben we ook speciale acties op het inschrijvingsgeld. Zo is het vaak voordeliger om in september meteen voor een jaar te betalen. Houd hiervoor de [website](/) of [facebook](https://www.facebook.com/Brixel.Hasselt/) in de gaten rond september.
 
-Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en onze [huisregels](/huisregels/) gelezen te hebben.
+Bij het inschrijven word je verondersteld om onze [statuten](/statuten) en onze [huisregels](/huisregels) gelezen te hebben.
 
 ### Voordelen van lid te worden
 
@@ -58,9 +58,9 @@ Door lid te worden geniet je van volgende voordelen:
 
 Heb je dit allemaal gelezen en ben je overtuigd om lid te worden? **super!**
 
-- Zit je al op onze [slack](/slack/)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
-- Heb je de [huisregels](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
+- Zit je al op onze [slack](/slack)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
+- Heb je de [huisregels](/huisregels) en [statuten](/statuten) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
 
 ### Betalingsinformatie
 
-Rekeningnummer van brixel vergeten? je vind hem op de [contact](/contact/) pagina!
+Rekeningnummer van brixel vergeten? je vind hem op de [contact](/contact) pagina!

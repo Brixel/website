@@ -3,16 +3,16 @@
 	import StatusBadge from './StatusBadge.svelte';
 
 	const nav = [
-		{ href: '/posts/', label: 'Nieuws' },
-		{ href: '/projecten/', label: 'Projecten' },
-		{ href: '/events/', label: 'Events' },
-		{ href: '/locatie/', label: 'Locatie' },
-		{ href: '/lid-worden/', label: 'Lid worden' },
-		{ href: '/contact/', label: 'Contact' }
+		{ href: '/posts', label: 'Nieuws' },
+		{ href: '/projecten', label: 'Projecten' },
+		{ href: '/events', label: 'Events' },
+		{ href: '/locatie', label: 'Locatie' },
+		{ href: '/lid-worden', label: 'Lid worden' },
+		{ href: '/contact', label: 'Contact' }
 	];
 
 	// Pages grouped under the "Varia" dropdown.
-	const varia = [{ href: '/bekende-belgen/', label: 'Bekende Belgen' }];
+	const varia = [{ href: '/bekende-belgen', label: 'Bekende Belgen' }];
 
 	let menuOpen = $state(false);
 	let variaOpen = $state(false);

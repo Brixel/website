@@ -68,7 +68,7 @@ async function readKind(kind, file) {
 		out.push({
 			fm,
 			body,
-			url: kind === 'post' ? `${SITE}/posts/${slug}/` : `${SITE}/${slug}/`
+			url: kind === 'post' ? `${SITE}/posts/${slug}` : `${SITE}/${slug}`
 		});
 	}
 	return out.sort((a, b) => (b.fm.date ?? '').localeCompare(a.fm.date ?? ''));

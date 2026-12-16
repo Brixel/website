@@ -12,4 +12,4 @@ oldUrl: '/custom-ps4-controller/'
 
 Voor maxime gaan we proberen een op maat gemaakte ps4 controller te maken. Gezien de playstation niet graag heeft dat er iets anders aan komt te hangen buiten een officiele controller zullen we creatief moeten zijn in het verzinnen van een oplossing.
 
-Het verloop van dit project kan je volgen op [deze pagina](/ps4-controller-blog/)
+Het verloop van dit project kan je volgen op [deze pagina](/ps4-controller-blog)

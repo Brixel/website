@@ -90,7 +90,14 @@ for (const file of htmlFiles) {
 			results.ok++;
 			continue;
 		}
-		const clean = ref.replace(/\/+$/, '');
+		// Canonical URLs have no trailing slash; /foo/ would cost a redirect.
+		if (/[^/]\/(?:[?#]|$)/.test(ref)) {
+			results.errors.push(
+				`trailing slash in internal link: ${ref} (linked from ${path.relative(OUT, file)})`
+			);
+			continue;
+		}
+		const clean = ref.replace(/[?].*$/, '').replace(/\/+$/, '');
 		const candidates = [
 			path.join(OUT, ref),
 			path.join(OUT, ref, 'index.html'),

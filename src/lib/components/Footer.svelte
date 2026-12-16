@@ -7,7 +7,7 @@
 		{ href: 'https://www.youtube.com/@brixel3510', label: 'YouTube' },
 		{ href: 'https://github.com/Brixel', label: 'GitHub' },
 		{ href: 'https://bsky.app/profile/brixel.be', label: 'Bluesky' },
-		{ href: '/slack/', label: 'Slack' }
+		{ href: '/slack', label: 'Slack' }
 	];
 </script>
 
@@ -33,8 +33,8 @@
 				vanaf 19:00
 			</p>
 			<p class="mt-2 text-sm text-muted">
-				<a href="/lid-worden/" class="underline decoration-border hover:text-text">Lid worden</a>: €15/maand
-				(€10 studenten)
+				<a href="/lid-worden" class="underline decoration-border hover:text-text">Lid worden</a>:
+				€15/maand (€10 studenten)
 			</p>
 		</div>
 		<div>
@@ -61,9 +61,9 @@
 			class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-1 px-4 py-3 font-mono text-xs text-muted"
 		>
 			<span>© {new Date().getFullYear()} Brixel VZW</span>
-			<a href="/statuten/" class="hover:text-text">Statuten</a>
-			<a href="/huisregels/" class="hover:text-text">Huisregels</a>
-			<a href="/cookie-policy/" class="hover:text-text">Cookiebeleid</a>
+			<a href="/statuten" class="hover:text-text">Statuten</a>
+			<a href="/huisregels" class="hover:text-text">Huisregels</a>
+			<a href="/cookie-policy" class="hover:text-text">Cookiebeleid</a>
 			<a href="/rss.xml" class="hover:text-text">RSS</a>
 		</div>
 	</div>

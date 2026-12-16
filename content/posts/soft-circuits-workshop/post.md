@@ -14,4 +14,4 @@ Op de makerfaire gaf dorien een workshop soft circuits.
 
 De handleiding van deze workshop kan je hier downloaden: [Workshop soft circuits v2](/wp-content/uploads/2019/05/Workshop-soft-circuits-v2.pdf)
 
-Meer info over soft circuits kan je vinden op [de projectpagina](/posts/soft-circuits/)
+Meer info over soft circuits kan je vinden op [de projectpagina](/posts/soft-circuits)

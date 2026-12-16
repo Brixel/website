@@ -28,7 +28,7 @@ Externe bronnen:
 
 ## Makerday 2026
 
-- URL: https://www.brixel.be/posts/makerday-2026/
+- URL: https://www.brixel.be/posts/makerday-2026
 - Gepubliceerd: 2026-10-10T14:39:17
 - Auteur: kefcom
 - Categorieën: ["berichten"]
@@ -40,7 +40,7 @@ Meer info op www.makerdays.be
 
 ## Soldeerkit autoloze zondag
 
-- URL: https://www.brixel.be/posts/soldeerkit-autoloze-zondag/
+- URL: https://www.brixel.be/posts/soldeerkit-autoloze-zondag
 - Gepubliceerd: 2025-08-28T11:57:16
 - Auteur: kefcom
 - Categorieën: ["pcb-design","projects"]
@@ -65,7 +65,7 @@ Vandaag in de spotlight: Soldeerkit autoloze zondag
 
 ## Opendeurdag 2025
 
-- URL: https://www.brixel.be/posts/opendeurdag-2025/
+- URL: https://www.brixel.be/posts/opendeurdag-2025
 - Gepubliceerd: 2025-08-28T09:48:18
 - Auteur: kefcom
 - Categorieën: ["berichten"]
@@ -79,7 +79,7 @@ Wil je mee BBQ’en? schrijf je dan zeker in via www.brixel.be/opendeurdag/
 
 ## Autloze zondag 2025
 
-- URL: https://www.brixel.be/posts/autloze-zondag-2025/
+- URL: https://www.brixel.be/posts/autloze-zondag-2025
 - Gepubliceerd: 2025-08-28T09:45:23
 - Auteur: kefcom
 - Categorieën: ["berichten"]
@@ -95,7 +95,7 @@ Hopelijk tot dan!
 
 ## purrChestrion
 
-- URL: https://www.brixel.be/posts/purrchestrion/
+- URL: https://www.brixel.be/posts/purrchestrion
 - Gepubliceerd: 2025-08-26T15:28:28
 - Auteur: noctis
 - Categorieën: ["projects"]
@@ -136,7 +136,7 @@ Meer info kan je vinden op de [blog van Steve](https://gilissen.me/blog/2025/6/m
 
 ## DIY ambient led-kader
 
-- URL: https://www.brixel.be/posts/diy-ambient-led-kader/
+- URL: https://www.brixel.be/posts/diy-ambient-led-kader
 - Gepubliceerd: 2025-08-08T19:26:06
 - Auteur: berend
 - Categorieën: ["3d-printing","projects"]
@@ -186,7 +186,7 @@ STL van de custom mount: [STL op github](https://github.com/BerendWouters/Design
 
 ## Fri3d Camp 2024 en opendeurdag
 
-- URL: https://www.brixel.be/posts/fri3d-camp-2024-en-opendeurdag/
+- URL: https://www.brixel.be/posts/fri3d-camp-2024-en-opendeurdag
 - Gepubliceerd: 2024-08-13T21:16:54
 - Auteur: berend
 - Categorieën: ["berichten"]
@@ -194,11 +194,11 @@ STL van de custom mount: [STL op github](https://github.com/BerendWouters/Design
 
 Vanaf donderdag 15 augustus 2024 tot en met zondag 18 augustus zijn we met een groot aantal van onze leden op [Fri3d Camp](https://fri3d.be), een familievriendelijk hackerkamp in de buurt van Leuven. Daarom zijn we vrijdag 16 augustus bij hoge uitzondering gesloten.
 
-We zijn wel open op zaterdag 7 september, want dan organiseren we onze  – je raadt het nooit – [opendeurdag](/opendeurdag/). Zoals elke keer kan je onze space dan bezoeken, we laten onze verschillende projecten zien en uiteraard organiseren we ook weer een barbecue. Inschrijvingen voor de barbecue komen zeer snel online.
+We zijn wel open op zaterdag 7 september, want dan organiseren we onze  – je raadt het nooit – [opendeurdag](/opendeurdag). Zoals elke keer kan je onze space dan bezoeken, we laten onze verschillende projecten zien en uiteraard organiseren we ook weer een barbecue. Inschrijvingen voor de barbecue komen zeer snel online.
 
 ## Secret santa 2023
 
-- URL: https://www.brixel.be/posts/secret-santa-2023/
+- URL: https://www.brixel.be/posts/secret-santa-2023
 - Gepubliceerd: 2023-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["lasercutting","projects"]
@@ -226,7 +226,7 @@ Vandaag in de spotlight: Secret santa 2023 (AT-AT)
 
 ## MiniPops drumcomputer
 
-- URL: https://www.brixel.be/posts/minipops-drumcomputer/
+- URL: https://www.brixel.be/posts/minipops-drumcomputer
 - Gepubliceerd: 2023-09-09T17:08:14
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -270,27 +270,27 @@ Elektronica van de MiniPops drumcomputer
 
 ## Opendeurdag 2023
 
-- URL: https://www.brixel.be/posts/opendeurdag-2023/
+- URL: https://www.brixel.be/posts/opendeurdag-2023
 - Gepubliceerd: 2023-07-22T14:44:58
 - Auteur: admin
 - Categorieën: ["berichten"]
 - Samenvatting: Dit jaar valt onze opendeurdag op 23 september 2023, kijk hier voor meer informatie
 
-Dit jaar valt onze opendeurdag op 23 september 2023, [kijk hier](/opendeurdag/) voor meer informatie
+Dit jaar valt onze opendeurdag op 23 september 2023, [kijk hier](/opendeurdag) voor meer informatie
 
 ## Opendeurdag 2022
 
-- URL: https://www.brixel.be/posts/opendeurdag-2022/
+- URL: https://www.brixel.be/posts/opendeurdag-2022
 - Gepubliceerd: 2022-08-16T17:58:38
 - Auteur: admin
 - Categorieën: ["berichten"]
 - Samenvatting: Dit jaar valt onze opendeurdag op 10 september 2022, kijk hier voor meer informatie
 
-Dit jaar valt onze opendeurdag op 10 september 2022, [kijk hier](/opendeurdag/) voor meer informatie
+Dit jaar valt onze opendeurdag op 10 september 2022, [kijk hier](/opendeurdag) voor meer informatie
 
 ## Secret santa 2021
 
-- URL: https://www.brixel.be/posts/secret-santa-2021/
+- URL: https://www.brixel.be/posts/secret-santa-2021
 - Gepubliceerd: 2021-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["3d-printing","lasercutting","projects","vinylcutting"]
@@ -319,7 +319,7 @@ Vandaag in de spotlight: Secret santa 2021 (Calvin & Hobbes canvas & rompertjes)
 
 ## We zijn weer open!
 
-- URL: https://www.brixel.be/posts/we-zijn-weer-open/
+- URL: https://www.brixel.be/posts/we-zijn-weer-open
 - Gepubliceerd: 2021-08-27T09:31:29
 - Auteur: admin
 - Categorieën: ["uncategorized"]
@@ -329,7 +329,7 @@ Nu de maatregelen rond de covid pandemie versoepelen mogen we weer publiek ontva
 
 ## kamelenrace spel
 
-- URL: https://www.brixel.be/posts/kamelenrace2/
+- URL: https://www.brixel.be/posts/kamelenrace2
 - Gepubliceerd: 2021-08-27T06:56:35
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -359,7 +359,7 @@ Ik heb de kamelenrace altijd een leuk spel gevonden op de kermis, en ik wou graa
 
 ## Secret santa 2020
 
-- URL: https://www.brixel.be/posts/secret-santa-2020/
+- URL: https://www.brixel.be/posts/secret-santa-2020
 - Gepubliceerd: 2020-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["haken","lasercutting","projects"]
@@ -396,7 +396,7 @@ Vandaag in de spotlight: Secret santa 2020 (Relaks bord)
 
 ## Brixel gesloten tot en met 3 april.
 
-- URL: https://www.brixel.be/posts/brixel-gesloten-tot-en-met-3-april/
+- URL: https://www.brixel.be/posts/brixel-gesloten-tot-en-met-3-april
 - Gepubliceerd: 2020-03-13T09:15:41
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -421,7 +421,7 @@ Met vriendelijke groeten,Brixel vzw.
 
 ## Onze secret santa inzending wint publieksprijs
 
-- URL: https://www.brixel.be/posts/onze-secret-santa-inzending-wint-publieksprijs/
+- URL: https://www.brixel.be/posts/onze-secret-santa-inzending-wint-publieksprijs
 - Gepubliceerd: 2020-01-08T10:48:39
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -435,7 +435,7 @@ Onze inzending was een lasercut model van een [AT-AT](<https://en.wikipedia.org/
 
 ## Secret santa 2019
 
-- URL: https://www.brixel.be/posts/secret-santa-2019/
+- URL: https://www.brixel.be/posts/secret-santa-2019
 - Gepubliceerd: 2019-12-15T12:00:00
 - Auteur: kefcom
 - Categorieën: ["lasercutting","projects"]
@@ -463,7 +463,7 @@ Vandaag in de spotlight: Secret santa 2019 (AT-AT)
 
 ## Brixel helpt Team Scheire tijdens de warmste makerspace
 
-- URL: https://www.brixel.be/posts/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace/
+- URL: https://www.brixel.be/posts/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace
 - Gepubliceerd: 2019-12-11T23:30:43
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -479,7 +479,7 @@ Meer info op [de website van BUDA::LAB](https://www.budalab.be/index.php/nl/2019
 
 ## Link&#8217;s master sword
 
-- URL: https://www.brixel.be/posts/links-master-sword/
+- URL: https://www.brixel.be/posts/links-master-sword
 - Gepubliceerd: 2019-11-02T18:20:21
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -499,7 +499,7 @@ Vervolgens zijn de basiskleuren aangebracht. de details zijn geaccentueerd door 
 
 ## c64 recap and ram replacement
 
-- URL: https://www.brixel.be/posts/c64-recap-and-ram-replacement/
+- URL: https://www.brixel.be/posts/c64-recap-and-ram-replacement
 - Gepubliceerd: 2019-11-02T18:06:45
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -521,7 +521,7 @@ Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets
 
 ## Quiz knoppen
 
-- URL: https://www.brixel.be/posts/quiz-knoppen/
+- URL: https://www.brixel.be/posts/quiz-knoppen
 - Gepubliceerd: 2019-11-02T17:56:43
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -541,7 +541,7 @@ Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets
 
 ## Buster Sword
 
-- URL: https://www.brixel.be/posts/buster-sword/
+- URL: https://www.brixel.be/posts/buster-sword
 - Gepubliceerd: 2019-11-02T17:47:36
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -564,7 +564,7 @@ Het zwaard moest ook tegen een stootje kunnen en niet te snel beschadigd geraken
 
 ## uDMX Blinkenleds
 
-- URL: https://www.brixel.be/posts/udmx-blinkenleds/
+- URL: https://www.brixel.be/posts/udmx-blinkenleds
 - Gepubliceerd: 2019-11-02T17:04:13
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -594,7 +594,7 @@ Door deze oplossing is er geen dure proprietaire software nodig om lichteffecten
 
 ## Android Game Cheater
 
-- URL: https://www.brixel.be/posts/android-game-cheater/
+- URL: https://www.brixel.be/posts/android-game-cheater
 - Gepubliceerd: 2019-11-02T16:53:55
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -621,7 +621,7 @@ We hebben zeer veel plezier gehad in het uitzoeken van mogelijke functionaliteit
 
 ## 64pi Breadbin
 
-- URL: https://www.brixel.be/posts/64pibreadbin/
+- URL: https://www.brixel.be/posts/64pibreadbin
 - Gepubliceerd: 2019-11-02T16:38:49
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -648,7 +648,7 @@ Vele van deze nu 35 jaar oude computers hebben falende hardware, maar kunne door
 
 ## Gehaakte pannenlappen
 
-- URL: https://www.brixel.be/posts/gehaakte-pannenlappen/
+- URL: https://www.brixel.be/posts/gehaakte-pannenlappen
 - Gepubliceerd: 2019-11-02T16:06:16
 - Auteur: admin
 - Categorieën: ["haken","projects"]
@@ -680,7 +680,7 @@ Eind: 1 keerlosse, X \* halve vaste (In achterste lus vorige rij + voorste lus r
 
 ## Dungeon Tiles
 
-- URL: https://www.brixel.be/posts/dungeon-tiles/
+- URL: https://www.brixel.be/posts/dungeon-tiles
 - Gepubliceerd: 2019-11-02T16:00:47
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -710,7 +710,7 @@ Door ze zelf te maken heb je plezier aan het proces van het maken en veel meer c
 
 ## Pixel Portal
 
-- URL: https://www.brixel.be/posts/pixel-portal/
+- URL: https://www.brixel.be/posts/pixel-portal
 - Gepubliceerd: 2019-10-31T15:30:03
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -740,7 +740,7 @@ Downloaden kan via [https://github.com/kefcom/PixelPortal](https://web.archive.o
 
 ## Opendeurdag 2019
 
-- URL: https://www.brixel.be/posts/opendeurdag-2019/
+- URL: https://www.brixel.be/posts/opendeurdag-2019
 - Gepubliceerd: 2019-09-17T08:15:47
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -752,7 +752,7 @@ Hier enkele sfeerbeelden:
 
 ## ESP32 Apparatenteller
 
-- URL: https://www.brixel.be/posts/esp32-apparatenteller/
+- URL: https://www.brixel.be/posts/esp32-apparatenteller
 - Gepubliceerd: 2019-07-25T09:21:18
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -776,7 +776,7 @@ Vandaag in de spotlight: Apparatenteller 📱
 
 ## Revenge arcadekast
 
-- URL: https://www.brixel.be/posts/revenge-arcadekast/
+- URL: https://www.brixel.be/posts/revenge-arcadekast
 - Gepubliceerd: 2019-07-25T08:47:14
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -801,7 +801,7 @@ Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 �
 
 ## Custom PS4 controller
 
-- URL: https://www.brixel.be/posts/custom-ps4-controller-2/
+- URL: https://www.brixel.be/posts/custom-ps4-controller-2
 - Gepubliceerd: 2019-07-23T12:52:05
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -809,11 +809,11 @@ Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 �
 
 Voor Maxime -die een motorische beperking heeft- maakte we een aangepaste ps4 controller zodat hij ook Playstation spelletjes kon spelen.
 
-Het hele traject van de ontwikkeling kan je [hier](/ps4-controller-blog/) volgen.
+Het hele traject van de ontwikkeling kan je [hier](/ps4-controller-blog) volgen.
 
 ## Custom PS4 controller project afgelopen.
 
-- URL: https://www.brixel.be/posts/custom-ps4-controller-project-afgelopen/
+- URL: https://www.brixel.be/posts/custom-ps4-controller-project-afgelopen
 - Gepubliceerd: 2019-07-23T12:39:35
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -821,7 +821,7 @@ Het hele traject van de ontwikkeling kan je [hier](/ps4-controller-blog/) volgen
 
 Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen.
 
-Een overzicht van alle afgelopen updates in dit project kan je [hier](/ps4-controller-blog/) terugvinden.
+Een overzicht van alle afgelopen updates in dit project kan je [hier](/ps4-controller-blog) terugvinden.
 
 Bedankt aan iedereen die het project heeft gevolgd, en speciale dank aan volgende personen of organisaties voor hun steun aan het project:
 
@@ -833,7 +833,7 @@ Bedankt aan iedereen die het project heeft gevolgd, en speciale dank aan volgend
 
 ## bestaande controller aanpassen update 23/07/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-23-07-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-23-07-2019
 - Gepubliceerd: 2019-07-23T12:29:54
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -861,7 +861,7 @@ Je kan er meer informatie over vinden op [www.ps4adaptive.be](http://www.ps4adap
 
 ## bestaande controller aanpassen update 22/05/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-22-05-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-22-05-2019
 - Gepubliceerd: 2019-05-22T07:22:48
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -887,7 +887,7 @@ Maar dat is allemaal achter de rug nu. Het bord is weer klaar voor de volgende t
 
 ## Soft Circuits workshop
 
-- URL: https://www.brixel.be/posts/soft-circuits-workshop/
+- URL: https://www.brixel.be/posts/soft-circuits-workshop
 - Gepubliceerd: 2019-05-13T07:06:04
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -897,11 +897,11 @@ Op de makerfaire gaf dorien een workshop soft circuits.
 
 De handleiding van deze workshop kan je hier downloaden: [Workshop soft circuits v2](/wp-content/uploads/2019/05/Workshop-soft-circuits-v2.pdf)
 
-Meer info over soft circuits kan je vinden op [de projectpagina](/posts/soft-circuits/)
+Meer info over soft circuits kan je vinden op [de projectpagina](/posts/soft-circuits)
 
 ## Soft Circuits
 
-- URL: https://www.brixel.be/posts/soft-circuits/
+- URL: https://www.brixel.be/posts/soft-circuits
 - Gepubliceerd: 2019-05-13T06:59:58
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -951,7 +951,7 @@ Zelf proberen? probeer deze handleiding: [Workshop soft circuits v2](https://web
 
 ## bestaande controller aanpassen update 17/04/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-17-04-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-17-04-2019
 - Gepubliceerd: 2019-04-17T16:50:30
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -975,7 +975,7 @@ We zijn klaar voor test #2!
 
 ## Makerfaire Gent
 
-- URL: https://www.brixel.be/posts/makerfaire-gent/
+- URL: https://www.brixel.be/posts/makerfaire-gent
 - Gepubliceerd: 2019-04-10T17:09:22
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -983,7 +983,7 @@ We zijn klaar voor test #2!
 
 Brixel zal een stand uitbaten op de [makerfaire in Gent](https://www.makerfairegent.be/) op 3,4 en 5 mei 2019.
 
-Kom ons bezoeken voor een babbel, een spelletje [Barcode Hunt](/posts/barcode-hunt/) of kom gewoon eens kijken naar onze projecten 🙂
+Kom ons bezoeken voor een babbel, een spelletje [Barcode Hunt](/posts/barcode-hunt) of kom gewoon eens kijken naar onze projecten 🙂
 
 We geven ook een workshop soft circuits waar je kan leren borduren! ?
 
@@ -991,7 +991,7 @@ Bekijk hier de flyer voor de makerfaire:
 
 ## bestaande controller aanpassen update 08/04/2019-2
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-08-04-2019-2/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-08-04-2019-2
 - Gepubliceerd: 2019-04-08T18:12:37
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1009,7 +1009,7 @@ Er zal nog veel aan veranderen, maar het is al een goed begin!
 
 ## bestaande controller aanpassen update 07/04/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-08-04-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-08-04-2019
 - Gepubliceerd: 2019-04-08T12:13:40
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1033,7 +1033,7 @@ Video van sommige van de prints:
 
 ## bestaande controller aanpassen update 04/04/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-04-04-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-04-04-2019
 - Gepubliceerd: 2019-04-04T08:24:37
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1055,7 +1055,7 @@ Hieronder een timelapse van de werken en op het einde misschien wel een verassin
 
 ## bestaande controller aanpassen update 03/04/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-03-04-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-03-04-2019
 - Gepubliceerd: 2019-04-03T12:46:45
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1079,7 +1079,7 @@ Hier een filmpje van het afwerken en troubleshooten van het prototype gisteravon
 
 ## bestaande controller aanpassen update 27/03/2019
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-27-03-2019/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-27-03-2019
 - Gepubliceerd: 2019-03-27T07:51:43
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1123,7 +1123,7 @@ Foto's van de vooruitgang gisteren:
 
 ## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-4/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-4
 - Gepubliceerd: 2019-03-20T20:49:48
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1139,7 +1139,7 @@ Dinsdag 26/03 gaan we in de makerspace de hele dag werken aan de behuizing en he
 
 ## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-3/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-3
 - Gepubliceerd: 2019-03-13T10:09:58
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1157,7 +1157,7 @@ Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe 
 
 ## Geocache online
 
-- URL: https://www.brixel.be/posts/geocache-online/
+- URL: https://www.brixel.be/posts/geocache-online
 - Gepubliceerd: 2019-03-13T10:05:41
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -1173,7 +1173,7 @@ Kom je hem ook zoeken? We leggen er regelmatig kleine goodies in om mee te nemen
 
 ## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-2/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-2
 - Gepubliceerd: 2019-03-04T15:43:55
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1203,7 +1203,7 @@ Na 13 test versies heb ik een versie gemaakt die vrij stabiel werkt, maar de kno
 
 ## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update/
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update
 - Gepubliceerd: 2019-02-19T12:33:18
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1225,7 +1225,7 @@ Het lijkt erop dat dit de beste oplossing gaat worden en we hopen er snel mee ve
 
 ## gimx update #4
 
-- URL: https://www.brixel.be/posts/gimx-update-4/
+- URL: https://www.brixel.be/posts/gimx-update-4
 - Gepubliceerd: 2019-02-04T14:47:54
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1245,7 +1245,7 @@ Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten om de statu
 
 ## Inktvisjes voor couveuse kindjes
 
-- URL: https://www.brixel.be/posts/inktvisjes-voor-couveuse-kindjes/
+- URL: https://www.brixel.be/posts/inktvisjes-voor-couveuse-kindjes
 - Gepubliceerd: 2019-01-31T08:44:42
 - Auteur: admin
 - Categorieën: ["haken","projects"]
@@ -1287,7 +1287,7 @@ Ook was dit een goed project om eens spiraal te haken met 2 verschillende draden
 
 ## gimx update #3
 
-- URL: https://www.brixel.be/posts/gimx-update-3/
+- URL: https://www.brixel.be/posts/gimx-update-3
 - Gepubliceerd: 2019-01-25T21:58:44
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1307,7 +1307,7 @@ Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂
 
 ## Gimx update #2
 
-- URL: https://www.brixel.be/posts/gimx-update-2/
+- URL: https://www.brixel.be/posts/gimx-update-2
 - Gepubliceerd: 2019-01-24T22:04:15
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1329,7 +1329,7 @@ Helaas is de bluetooth dongle niet geschikt om verbinding te maken 🙁 daar zul
 
 ## Optie 2 voortgang
 
-- URL: https://www.brixel.be/posts/optie-2-voortgang/
+- URL: https://www.brixel.be/posts/optie-2-voortgang
 - Gepubliceerd: 2019-01-22T13:55:49
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1359,7 +1359,7 @@ We hebben een eerste test met succes gedaan, en hebben er een filmpje van gemaak
 
 ## Custom PS4 controller
 
-- URL: https://www.brixel.be/posts/custom-ps4-controller/
+- URL: https://www.brixel.be/posts/custom-ps4-controller
 - Gepubliceerd: 2019-01-22T13:48:41
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -1367,11 +1367,11 @@ We hebben een eerste test met succes gedaan, en hebben er een filmpje van gemaak
 
 Voor maxime gaan we proberen een op maat gemaakte ps4 controller te maken. Gezien de playstation niet graag heeft dat er iets anders aan komt te hangen buiten een officiele controller zullen we creatief moeten zijn in het verzinnen van een oplossing.
 
-Het verloop van dit project kan je volgen op [deze pagina](/ps4-controller-blog/)
+Het verloop van dit project kan je volgen op [deze pagina](/ps4-controller-blog)
 
 ## Eerste overzicht
 
-- URL: https://www.brixel.be/posts/eerste-overzicht/
+- URL: https://www.brixel.be/posts/eerste-overzicht
 - Gepubliceerd: 2019-01-16T09:02:46
 - Auteur: admin
 - Categorieën: ["ps4controller"]
@@ -1422,7 +1422,7 @@ Ook hier zijn er nog wat onderdelen onderweg uit china, maar die zijn al een tij
 
 ## Secret santa 2018
 
-- URL: https://www.brixel.be/posts/secret-santa-2018/
+- URL: https://www.brixel.be/posts/secret-santa-2018
 - Gepubliceerd: 2019-01-07T09:00:22
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1464,7 +1464,7 @@ solderen van een voeding (voor de ledstrips)
 
 ## Aangepaste computermuis van Tom
 
-- URL: https://www.brixel.be/posts/muis-tom/
+- URL: https://www.brixel.be/posts/muis-tom
 - Gepubliceerd: 2018-12-16T20:04:11
 - Auteur: admin
 - Categorieën: ["berichten","projects"]
@@ -1512,7 +1512,7 @@ Ook de muismat was behoorlijk versleten en aan vervanging toe. Hiervoor namen we
 
 ## Secret Santa
 
-- URL: https://www.brixel.be/posts/secret-santa/
+- URL: https://www.brixel.be/posts/secret-santa
 - Gepubliceerd: 2018-12-03T22:17:01
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -1532,7 +1532,7 @@ We zijn benieuwd en wensen onze secret santa alvast veel plezier met het maken, 
 
 ## Powertool racer: &#8216;the drag queen&#8217;
 
-- URL: https://www.brixel.be/posts/powertool-racer-the-drag-queen/
+- URL: https://www.brixel.be/posts/powertool-racer-the-drag-queen
 - Gepubliceerd: 2018-11-27T13:47:30
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1566,7 +1566,7 @@ Verven
 
 ## Hack week-end December 2018
 
-- URL: https://www.brixel.be/posts/hack-week-end-december-2018/
+- URL: https://www.brixel.be/posts/hack-week-end-december-2018
 - Gepubliceerd: 2018-11-27T13:09:19
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -1580,7 +1580,7 @@ We starten vrijdag 14 December om 19 uur.
 
 ## Brixel nam deel aan het BK Powertool Dragracing 2018
 
-- URL: https://www.brixel.be/posts/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018/
+- URL: https://www.brixel.be/posts/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018
 - Gepubliceerd: 2018-11-26T13:35:12
 - Auteur: admin
 - Categorieën: ["berichten"]
@@ -1604,7 +1604,7 @@ De winnaar van de publieksprijs ging naar de hovercraft van FabLab Klein-Brabant
 
 ## Yuri Gagarin space suit
 
-- URL: https://www.brixel.be/posts/yuri-gagarin-space-suit/
+- URL: https://www.brixel.be/posts/yuri-gagarin-space-suit
 - Gepubliceerd: 2018-11-14T10:50:43
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1638,7 +1638,7 @@ EVA foam lijmen, verven en bewerken
 
 ## Barcode hunt
 
-- URL: https://www.brixel.be/posts/barcode-hunt/
+- URL: https://www.brixel.be/posts/barcode-hunt
 - Gepubliceerd: 2018-11-07T19:46:21
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1665,7 +1665,7 @@ Om een klassieker uit de gamegeschiedenis nog eens opnieuw te kunnen spelen met 
 
 ## paashaasrace
 
-- URL: https://www.brixel.be/posts/paashaasrace/
+- URL: https://www.brixel.be/posts/paashaasrace
 - Gepubliceerd: 2018-11-07T19:37:04
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1695,7 +1695,7 @@ Dit spel is gebruikt tijdens ons bezoek aan [Speelplein Zowiezo](https://web.arc
 
 ## Focus spel
 
-- URL: https://www.brixel.be/posts/focus-spel/
+- URL: https://www.brixel.be/posts/focus-spel
 - Gepubliceerd: 2018-11-07T19:34:26
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1719,7 +1719,7 @@ We zochten een leuke workshop om te organiseren voor jonge kinderen. Dit is zeer
 
 ## LED tekeningen
 
-- URL: https://www.brixel.be/posts/led-tekeningen/
+- URL: https://www.brixel.be/posts/led-tekeningen
 - Gepubliceerd: 2018-11-07T19:31:05
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1748,7 +1748,7 @@ Gewoon voor de fun 😝
 
 ## Buster de robot
 
-- URL: https://www.brixel.be/posts/buster-de-robot/
+- URL: https://www.brixel.be/posts/buster-de-robot
 - Gepubliceerd: 2018-11-07T19:25:47
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -1786,7 +1786,7 @@ Het zou ook een keer de mogelijkheid bieden om met meerdere mensen tegelijkertij
 
 ## Mini-B
 
-- URL: https://www.brixel.be/posts/mini-b/
+- URL: https://www.brixel.be/posts/mini-b
 - Gepubliceerd: 2018-11-07T19:21:43
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1817,7 +1817,7 @@ Goeie vraag 😃 drang om te creëren denk ik? Tijdens het maken van Buster de r
 
 ## Ludolph the LED-nosed reindeer
 
-- URL: https://www.brixel.be/posts/ludolph-the-led-nosed-reindeer/
+- URL: https://www.brixel.be/posts/ludolph-the-led-nosed-reindeer
 - Gepubliceerd: 2018-11-07T19:17:08
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -1845,7 +1845,7 @@ Tijdens een van onze eerste hack week-ends kwamen we op het gekke idee om van 'r
 
 ## Harry plotter
 
-- URL: https://www.brixel.be/posts/harry-plotter/
+- URL: https://www.brixel.be/posts/harry-plotter
 - Gepubliceerd: 2018-11-07T19:09:38
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -1897,7 +1897,7 @@ Originele documentatie van de printer: [http://www.hpmuseum.net/document.php?hwf
 
 ## De tweetende koffiepot
 
-- URL: https://www.brixel.be/posts/de-tweetende-koffiepot/
+- URL: https://www.brixel.be/posts/de-tweetende-koffiepot
 - Gepubliceerd: 2018-11-07T19:01:46
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -1931,7 +1931,7 @@ Dit kan ook handig zijn als er koffie op een evenement geserveerd word, zo kan i
 
 ## Tandenborstelrobots
 
-- URL: https://www.brixel.be/posts/tandenborstelrobots/
+- URL: https://www.brixel.be/posts/tandenborstelrobots
 - Gepubliceerd: 2018-11-07T18:44:02
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -1963,7 +1963,7 @@ Na erover gelezen te hebben in een online magazine leek het mij wel leuk om er z
 
 ## Flesraketten
 
-- URL: https://www.brixel.be/posts/flesraketten/
+- URL: https://www.brixel.be/posts/flesraketten
 - Gepubliceerd: 2018-11-07T18:29:20
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -1995,7 +1995,7 @@ Als entertainment voor de kinderen op speelpleinwerking zowiezo. Het is een leuk
 
 ## Spionnenspel
 
-- URL: https://www.brixel.be/posts/spionnenspel/
+- URL: https://www.brixel.be/posts/spionnenspel
 - Gepubliceerd: 2018-11-07T18:16:55
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -2026,7 +2026,7 @@ Als entertainment voor de kinderen op speelpleinwerking zowiezo. Het is leuk én
 
 ## Aurora
 
-- URL: https://www.brixel.be/posts/aurora/
+- URL: https://www.brixel.be/posts/aurora
 - Gepubliceerd: 2018-11-07T15:29:27
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -2057,7 +2057,7 @@ LED verlichting is leuk als sfeerverlichting en verbruikt gevoelig minder dan de
 
 ## Arcaduino
 
-- URL: https://www.brixel.be/posts/arcaduino/
+- URL: https://www.brixel.be/posts/arcaduino
 - Gepubliceerd: 2018-11-07T15:08:43
 - Auteur: admin
 - Categorieën: ["projects"]
@@ -2099,7 +2099,7 @@ Oude spelkasten zijn pure nostalgie, maar nogal beperkt in hun aantal goede (lee
 
 ## 3D geprinte portal turret
 
-- URL: https://www.brixel.be/posts/3d-geprinte-portal-turret/
+- URL: https://www.brixel.be/posts/3d-geprinte-portal-turret
 - Gepubliceerd: 2018-11-07T14:57:05
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -2127,7 +2127,7 @@ Ik ben grote fan van het spel portal, het leek mij leuk om zelf eens een design 
 
 ## 3D geprinte pokébal
 
-- URL: https://www.brixel.be/posts/3d-geprinte-pokebal/
+- URL: https://www.brixel.be/posts/3d-geprinte-pokebal
 - Gepubliceerd: 2018-11-07T14:39:39
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -2157,7 +2157,7 @@ Ik kwam de design tegen op thingiverse ([oringinele link](https://web.archive.or
 
 ## 3D geprinte schaakset
 
-- URL: https://www.brixel.be/posts/3d-geprinte-schaakset/
+- URL: https://www.brixel.be/posts/3d-geprinte-schaakset
 - Gepubliceerd: 2018-11-07T14:15:15
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -2191,7 +2191,7 @@ Toen ik pas de 3D printer had zocht ik een leuke uitdaging om iets ‘nuttig’ 
 
 ## 3D Geprinte grondbevochtiger
 
-- URL: https://www.brixel.be/posts/3d-geprinte-grondbevochtiger/
+- URL: https://www.brixel.be/posts/3d-geprinte-grondbevochtiger
 - Gepubliceerd: 2018-11-07T10:06:38
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -2221,7 +2221,7 @@ Ik heb absoluut geen groene vingers, en vergeet regelmatig mijn terrasplanten wa
 
 ## 3D Allen Key
 
-- URL: https://www.brixel.be/posts/3d-allen-key/
+- URL: https://www.brixel.be/posts/3d-allen-key
 - Gepubliceerd: 2018-11-06T11:09:10
 - Auteur: admin
 - Categorieën: ["3d-printing","projects"]
@@ -2398,7 +2398,7 @@ cube([4*Bocht,2*Maat,2*Bocht],center=false);
 
 ## Veiligheidstips
 
-- URL: https://www.brixel.be/veiligheidstips/
+- URL: https://www.brixel.be/veiligheidstips
 
 Samen houden we het veilig (Tips van Hackerspace Brixel)
 
@@ -2458,7 +2458,7 @@ Hou het veilig!
 
 ## Ledenactie 2024
 
-- URL: https://www.brixel.be/ledenactie-2024/
+- URL: https://www.brixel.be/ledenactie-2024
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2474,7 +2474,7 @@ Notice: JavaScript is required for this content.
 
 ## Sample Page
 
-- URL: https://www.brixel.be/sample-page/
+- URL: https://www.brixel.be/sample-page
 
 This is an example page. It’s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this:
 
@@ -2488,7 +2488,7 @@ As a new WordPress user, you should go to [your dashboard](/) to delete this pag
 
 ## Kerstmarkt feedback
 
-- URL: https://www.brixel.be/kerstmarkt-feedback/
+- URL: https://www.brixel.be/kerstmarkt-feedback
 
 Notice: JavaScript is required for this content.
 
@@ -2496,7 +2496,7 @@ No Fields Found.
 
 ## ledenactie 2023
 
-- URL: https://www.brixel.be/ledenactie-2023/
+- URL: https://www.brixel.be/ledenactie-2023
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2513,7 +2513,7 @@ No Fields Found.
 
 ## ledenactie 2022
 
-- URL: https://www.brixel.be/ledenactie-2022/
+- URL: https://www.brixel.be/ledenactie-2022
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2546,7 +2546,7 @@ No Fields Found.
 
 ## ledenactie 2021
 
-- URL: https://www.brixel.be/ledenactie-2021/
+- URL: https://www.brixel.be/ledenactie-2021
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2561,7 +2561,7 @@ Inschrijvingen zijn gesloten.
 
 ## ledenactie 2020 &#8211; extra shirts
 
-- URL: https://www.brixel.be/ledenactie-2020-extra-shirts/
+- URL: https://www.brixel.be/ledenactie-2020-extra-shirts
 
 Wil je extra t-shirts bestellen voor de workshop vinyl snijden en t-shirts persen? Gelieve dan onderstaand formulier in te vullen.
 
@@ -2571,7 +2571,7 @@ De inschrijvingen  zijn gesloten.
 
 ## ledenactie2020
 
-- URL: https://www.brixel.be/ledenactie2020/
+- URL: https://www.brixel.be/ledenactie2020
 
 ### Ledenactie 2020
 
@@ -2587,7 +2587,7 @@ De inschrijvingen zijn gesloten.
 
 ## T-shirts &#038; hoodies 2019
 
-- URL: https://www.brixel.be/t-shirts-hoodies-2019/
+- URL: https://www.brixel.be/t-shirts-hoodies-2019
 
 ## Groepsaankoop t-shirts en hoodies!
 
@@ -2617,7 +2617,7 @@ Als we op voorhand al denken dat de personalisatie niet gaat lukken bespreken we
 
 ## Help wanted!
 
-Zin om zelf ook deel uit te maken van de sweatshop die al deze bedrukking gaat doen? Join [onze slack](/slack/) en join kanaal #shirt\_ideas om op de hoogte te blijven van wanneer we de vinylsticker gaan pellen en op het textiel strijken. In tegenstelling tot een echte sweatshop zullen de werknemers hier zeker in de watten gelegd worden.
+Zin om zelf ook deel uit te maken van de sweatshop die al deze bedrukking gaat doen? Join [onze slack](/slack) en join kanaal #shirt\_ideas om op de hoogte te blijven van wanneer we de vinylsticker gaan pellen en op het textiel strijken. In tegenstelling tot een echte sweatshop zullen de werknemers hier zeker in de watten gelegd worden.
 
 ## Deadline
 
@@ -2631,13 +2631,13 @@ Alles gelezen en goed begrepen? dan kan je hieronder bestellen:
 
 ## PS4 controller blog
 
-- URL: https://www.brixel.be/ps4-controller-blog/
+- URL: https://www.brixel.be/ps4-controller-blog
 
 # PS4 controller blog
 
 Berichten van nieuw naar oud ↓
 
-# [bestaande controller aanpassen update 23/07/2019](/posts/bestaande-controller-aanpassen-update-23-07-2019/)
+# [bestaande controller aanpassen update 23/07/2019](/posts/bestaande-controller-aanpassen-update-23-07-2019)
 
 ---
 
@@ -2659,9 +2659,9 @@ Voor mensen die zelf aan de slag willen om een custom ps4 controller te maken: u
 
 Je kan er meer informatie over vinden op [www.ps4adaptive.be](http://www.ps4adaptive.be)
 
-Posted [7 years ago](/posts/bestaande-controller-aanpassen-update-23-07-2019/ '12:29') by [admin](/ 'View all posts by admin').
+Posted [7 years ago](/posts/bestaande-controller-aanpassen-update-23-07-2019 '12:29') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 22/05/2019](/posts/bestaande-controller-aanpassen-update-22-05-2019/)
+# [bestaande controller aanpassen update 22/05/2019](/posts/bestaande-controller-aanpassen-update-22-05-2019)
 
 ---
 
@@ -2681,9 +2681,9 @@ Helaas geen foto's of filmpjes deze keer, de frustratie was te groot tijdens het
 
 Maar dat is allemaal achter de rug nu. Het bord is weer klaar voor de volgende testfase, wie weet is het wel de laatste :).
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-22-05-2019/ '07:22') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-22-05-2019 '07:22') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 17/04/2019](/posts/bestaande-controller-aanpassen-update-17-04-2019/)
+# [bestaande controller aanpassen update 17/04/2019](/posts/bestaande-controller-aanpassen-update-17-04-2019)
 
 ---
 
@@ -2701,9 +2701,9 @@ Alles werkt zo goed dat ik tijdens een test zelfs 14-1 scoorde tegen een bot op 
 
 We zijn klaar voor test #2!
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-17-04-2019/ '16:50') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-17-04-2019 '16:50') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 08/04/2019-2](/posts/bestaande-controller-aanpassen-update-08-04-2019-2/)
+# [bestaande controller aanpassen update 08/04/2019-2](/posts/bestaande-controller-aanpassen-update-08-04-2019-2)
 
 ---
 
@@ -2715,9 +2715,9 @@ Nu we klaar zijn om het prototype te testen heb ik er wat foto's van gemaakt.
 
 Er zal nog veel aan veranderen, maar het is al een goed begin!
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019-2/ '18:12') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019-2 '18:12') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 07/04/2019](/posts/bestaande-controller-aanpassen-update-08-04-2019/)
+# [bestaande controller aanpassen update 07/04/2019](/posts/bestaande-controller-aanpassen-update-08-04-2019)
 
 ---
 
@@ -2735,9 +2735,9 @@ Video van sommige van de prints:
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/E7Ze-Wc9CL4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019/ '12:13') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019 '12:13') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 04/04/2019](/posts/bestaande-controller-aanpassen-update-04-04-2019/)
+# [bestaande controller aanpassen update 04/04/2019](/posts/bestaande-controller-aanpassen-update-04-04-2019)
 
 ---
 
@@ -2753,9 +2753,9 @@ Hieronder een timelapse van de werken en op het einde misschien wel een verassin
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/9f7kAGix7X8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-04-04-2019/ '08:24') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-04-04-2019 '08:24') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 03/04/2019](/posts/bestaande-controller-aanpassen-update-03-04-2019/)
+# [bestaande controller aanpassen update 03/04/2019](/posts/bestaande-controller-aanpassen-update-03-04-2019)
 
 ---
 
@@ -2773,9 +2773,9 @@ Hier een filmpje van het afwerken en troubleshooten van het prototype gisteravon
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/GJjzI5u0wY8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-03-04-2019/ '12:46') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-03-04-2019 '12:46') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 27/03/2019](/posts/bestaande-controller-aanpassen-update-27-03-2019/)
+# [bestaande controller aanpassen update 27/03/2019](/posts/bestaande-controller-aanpassen-update-27-03-2019)
 
 ---
 
@@ -2813,9 +2813,9 @@ Video van eerste test (1 iemand om te sturen, 1 iemand om de juiste pinnetjes ko
 
 Foto's van de vooruitgang gisteren:
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-27-03-2019/ '07:51') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-27-03-2019 '07:51') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-4/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-4)
 
 ---
 
@@ -2825,9 +2825,9 @@ Update van 20/03/2019
 
 Dinsdag 26/03 gaan we in de makerspace de hele dag werken aan de behuizing en het optimaliseren van de 3D printjes om de knoppen te houden. Hopelijk komt er een werkend prototype uit!
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-4/ '20:49') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-4 '20:49') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-3/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-3)
 
 ---
 
@@ -2839,9 +2839,9 @@ Kleine update: gisteren zijn we erin geslaagd om de joysticks van het bord te so
 
 Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe bord, en dan kunnen we beginnen tekenen en prototypen aan het bord zelf.
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-3/ '10:09') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-3 '10:09') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-2/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-2)
 
 ---
 
@@ -2865,9 +2865,9 @@ Na 13 test versies heb ik een versie gemaakt die vrij stabiel werkt, maar de kno
 
 [![](/wp-content/uploads/2019/03/IMG_20190304_161453-1024x768.jpg)](/wp-content/uploads/2019/03/IMG_20190304_161453.jpg)
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-2/ '15:43') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-2 '15:43') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update)
 
 ---
 
@@ -2883,9 +2883,9 @@ We zijn er in geslaagd om alle verbindingen voor de knopjes naar buiten te breng
 
 Het lijkt erop dat dit de beste oplossing gaat worden en we hopen er snel mee verder te kunnen gaan.
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update/ '12:33') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update '12:33') by [admin](/ 'View all posts by admin').
 
-# [gimx update #4](/posts/gimx-update-4/)
+# [gimx update #4](/posts/gimx-update-4)
 
 ---
 
@@ -2899,9 +2899,9 @@ Na lang prutsen eindelijk een arduino leonardo kunnen programmeren om als joysti
 
 Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten om de status van de joysticks en knoppen door te geven (en dan verder naar de ps4), en dankzij een usb-switch zal het ook mogelijk zijn om het hele bord ook op de PC te gebruiken voor games te spelen! 🙂
 
-Posted [8 years ago](/posts/gimx-update-4/ '14:47') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/gimx-update-4 '14:47') by [admin](/ 'View all posts by admin').
 
-# [gimx update #3](/posts/gimx-update-3/)
+# [gimx update #3](/posts/gimx-update-3)
 
 ---
 
@@ -2915,9 +2915,9 @@ Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/rzKwPJTDg8U" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/gimx-update-3/ '21:58') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/gimx-update-3 '21:58') by [admin](/ 'View all posts by admin').
 
-# [Gimx update #2](/posts/gimx-update-2/)
+# [Gimx update #2](/posts/gimx-update-2)
 
 ---
 
@@ -2933,9 +2933,9 @@ Helaas is de bluetooth dongle niet geschikt om verbinding te maken 🙁 daar zul
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/J4xIt0Z7Nh0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/gimx-update-2/ '22:04') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/gimx-update-2 '22:04') by [admin](/ 'View all posts by admin').
 
-# [Optie 2 voortgang](/posts/optie-2-voortgang/)
+# [Optie 2 voortgang](/posts/optie-2-voortgang)
 
 ---
 
@@ -2959,9 +2959,9 @@ We hebben een eerste test met succes gedaan, en hebben er een filmpje van gemaak
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Rk2GohHrE_4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/optie-2-voortgang/ '13:55') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/optie-2-voortgang '13:55') by [admin](/ 'View all posts by admin').
 
-# [Eerste overzicht](/posts/eerste-overzicht/)
+# [Eerste overzicht](/posts/eerste-overzicht)
 
 ---
 
@@ -3006,11 +3006,11 @@ De arduino doet zich voor op de raspberry pi als een game controller, en de rasp
 
 Ook hier zijn er nog wat onderdelen onderweg uit china, maar die zijn al een tijdje eerder besteld dus dit zal iets sneller voortgang maken dan de eerste optie.
 
-Posted [8 years ago](/posts/eerste-overzicht/ '09:02') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/eerste-overzicht '09:02') by [admin](/ 'View all posts by admin').
 
 ## Bekende belgen
 
-- URL: https://www.brixel.be/bekende-belgen/
+- URL: https://www.brixel.be/bekende-belgen
 
 Als belgische hackerspace zijn we trots op wat bepaalde belgen hebben bereikt.
 
@@ -3371,7 +3371,7 @@ klik op hun naam voor meer info (externe link).
 
 ## Cookie policy
 
-- URL: https://www.brixel.be/cookie-policy/
+- URL: https://www.brixel.be/cookie-policy
 
 ## Cookies
 
@@ -3385,7 +3385,7 @@ Heb je toch vragen? Mail naar [info@brixel.be](mailto:info@brixel.be).
 
 ## statuten
 
-- URL: https://www.brixel.be/statuten/
+- URL: https://www.brixel.be/statuten
 
 Bekijk onze statuten op de website van het staatsblad: [https://www.ejustice.just.fgov.be/tsv\_pdf/2021/07/30/21092165.pdf](https://www.ejustice.just.fgov.be/tsv_pdf/2023/04/20/23054244.pdf)
 
@@ -3517,7 +3517,7 @@ Op 05 December 2025
 
 ## Huisregels
 
-- URL: https://www.brixel.be/huisregels/
+- URL: https://www.brixel.be/huisregels
 
 Huisregels Brixel Versie 1.1 d.d. 2014/04/29.
 
@@ -3604,7 +3604,7 @@ Huisregels Brixel Versie 1.1 d.d. 2014/04/29.
 
 ## Lid worden
 
-- URL: https://www.brixel.be/lid-worden/
+- URL: https://www.brixel.be/lid-worden
 
 ### Lid worden
 
@@ -3628,7 +3628,7 @@ Als je niet in staat bent om dit tarief te betalen mag je altijd iemand van het 
 
 Soms hebben we ook speciale acties op het inschrijvingsgeld. Zo is het vaak voordeliger om in september meteen voor een jaar te betalen. Houd hiervoor de [website](/) of [facebook](https://www.facebook.com/Brixel.Hasselt/) in de gaten rond september.
 
-Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en onze [huisregels](/huisregels/) gelezen te hebben.
+Bij het inschrijven word je verondersteld om onze [statuten](/statuten) en onze [huisregels](/huisregels) gelezen te hebben.
 
 ### Voordelen van lid te worden
 
@@ -3653,16 +3653,16 @@ Door lid te worden geniet je van volgende voordelen:
 
 Heb je dit allemaal gelezen en ben je overtuigd om lid te worden? **super!**
 
-- Zit je al op onze [slack](/slack/)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
-- Heb je de [huisregels](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
+- Zit je al op onze [slack](/slack)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
+- Heb je de [huisregels](/huisregels) en [statuten](/statuten) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
 
 ### Betalingsinformatie
 
-Rekeningnummer van brixel vergeten? je vind hem op de [contact](/contact/) pagina!
+Rekeningnummer van brixel vergeten? je vind hem op de [contact](/contact) pagina!
 
 ## Locatie
 
-- URL: https://www.brixel.be/locatie/
+- URL: https://www.brixel.be/locatie
 
 Hackerspace Brixel is gelegen op de Spalbeekstraat 34 in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek) ([Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(Belgi%C3%AB)>)). De ingang bevindt zich aan de achterzijde van het gebouw.
 
@@ -3841,13 +3841,13 @@ locatie:
 
 ## Projecten
 
-- URL: https://www.brixel.be/projecten/
+- URL: https://www.brixel.be/projecten
 
 Projecten waar onze leden zoal mee bezig zijn (geweest), van oud naar nieuw onderaan, nieuwste bovenaan.
 
 ## Opendeurdag
 
-- URL: https://www.brixel.be/opendeurdag/
+- URL: https://www.brixel.be/opendeurdag
 
 Op 20 september 2025 organiseren we naar goede gewoonte onze jaarlijkse opendeurdag.
 
@@ -3864,7 +3864,7 @@ Inschrijven voor de BBQ zijn gesloten!
 
 ## Slack
 
-- URL: https://www.brixel.be/slack/
+- URL: https://www.brixel.be/slack
 
 Dagelijkse communicatie tussen onze leden loopt hoofdzakelijk via onze Slack: tech/geek-onderwerpen, hulp bij vraagstukken en de details van onze evenementen.
 
@@ -3872,7 +3872,7 @@ De uitnodigingslink staat achter een Turnstile-check (anti-spam). Vink hieronder
 
 ## WorkshopDay
 
-- URL: https://www.brixel.be/workshopday/
+- URL: https://www.brixel.be/workshopday
 
 ### WorkshopDay
 
@@ -3917,7 +3917,7 @@ Ook op 13 Mei 2016 organiseerden we een Workshopday met als thema: Internet Of T
 
 ## Evenementen
 
-- URL: https://www.brixel.be/events/
+- URL: https://www.brixel.be/events
 
 ## Onze eigen evenementen
 
@@ -3956,7 +3956,7 @@ https://www.facebook.com/Brixel.Hasselt/events
 
 ## Contact
 
-- URL: https://www.brixel.be/contact/
+- URL: https://www.brixel.be/contact
 
 ## Get in touch!
 
@@ -3965,13 +3965,11 @@ Hackerspace brixel is gelegen in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbe
 Ons adres is:
 Spalbeekstraat 34
 3510 Spalbeek (Hasselt)
-[Statuten van Brixel VZW](/statuten/)
+[Statuten van Brixel VZW](/statuten)
 
 Ondernemingsnummer (KBO): BE 0568.955.775
 
 Bereik ons via E-mail: [info@brixel.be](mailto:info@brixel.be)
-
-Of volg ons op sociale media: [Bluesky](https://bsky.app/profile/brixel.be) - [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) - [Instagram](https://www.instagram.com/hackerspacebrixel/) - [Mastodon](https://mastodon.social/@brixel)
 
 Wil je bijdragen aan onze werking? Giften zijn altijd welkom op het rekeningnummer
 BE57 6718 0737 5935.

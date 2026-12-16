@@ -15,7 +15,7 @@
 	<p class="mt-4 text-muted">
 		{#if page.status === 404}
 			Deze pagina bestaat niet (meer). Misschien vind je wat je zoekt op de{' '}
-			<a href="/posts/" class="underline decoration-border hover:text-text">nieuwspagina</a> of op
+			<a href="/posts" class="underline decoration-border hover:text-text">nieuwspagina</a> of op
 			de{' '}
 			<a href="/" class="underline decoration-border hover:text-text">homepage</a>.
 		{:else}

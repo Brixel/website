@@ -28,7 +28,7 @@
 			{/if}
 		</div>
 		<h3 class="mt-2 font-display text-lg font-bold">
-			<a href="/posts/{post.slug}/" class="hover:text-accent">{post.title}</a>
+			<a href="/posts/{post.slug}" class="hover:text-accent">{post.title}</a>
 		</h3>
 		{#if post.description}
 			<p class="mt-2 line-clamp-3 text-sm text-muted">{post.description}</p>
@@ -37,7 +37,7 @@
 			<div class="mt-3 flex flex-wrap gap-2">
 				{#each post.categories as cat (cat)}
 					<a
-						href="/category/{cat}/"
+						href="/category/{cat}"
 						class="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted
 							transition-colors hover:border-accent hover:text-text"
 					>

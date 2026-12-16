@@ -15,7 +15,7 @@ oldUrl: '/projecten/ps4-controller-blog/'
 
 Berichten van nieuw naar oud ↓
 
-# [bestaande controller aanpassen update 23/07/2019](/posts/bestaande-controller-aanpassen-update-23-07-2019/)
+# [bestaande controller aanpassen update 23/07/2019](/posts/bestaande-controller-aanpassen-update-23-07-2019)
 
 ---
 
@@ -37,9 +37,9 @@ Voor mensen die zelf aan de slag willen om een custom ps4 controller te maken: u
 
 Je kan er meer informatie over vinden op [www.ps4adaptive.be](http://www.ps4adaptive.be)
 
-Posted [7 years ago](/posts/bestaande-controller-aanpassen-update-23-07-2019/ '12:29') by [admin](/ 'View all posts by admin').
+Posted [7 years ago](/posts/bestaande-controller-aanpassen-update-23-07-2019 '12:29') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 22/05/2019](/posts/bestaande-controller-aanpassen-update-22-05-2019/)
+# [bestaande controller aanpassen update 22/05/2019](/posts/bestaande-controller-aanpassen-update-22-05-2019)
 
 ---
 
@@ -59,9 +59,9 @@ Helaas geen foto's of filmpjes deze keer, de frustratie was te groot tijdens het
 
 Maar dat is allemaal achter de rug nu. Het bord is weer klaar voor de volgende testfase, wie weet is het wel de laatste :).
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-22-05-2019/ '07:22') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-22-05-2019 '07:22') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 17/04/2019](/posts/bestaande-controller-aanpassen-update-17-04-2019/)
+# [bestaande controller aanpassen update 17/04/2019](/posts/bestaande-controller-aanpassen-update-17-04-2019)
 
 ---
 
@@ -79,9 +79,9 @@ Alles werkt zo goed dat ik tijdens een test zelfs 14-1 scoorde tegen een bot op 
 
 We zijn klaar voor test #2!
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-17-04-2019/ '16:50') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-17-04-2019 '16:50') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 08/04/2019-2](/posts/bestaande-controller-aanpassen-update-08-04-2019-2/)
+# [bestaande controller aanpassen update 08/04/2019-2](/posts/bestaande-controller-aanpassen-update-08-04-2019-2)
 
 ---
 
@@ -93,9 +93,9 @@ Nu we klaar zijn om het prototype te testen heb ik er wat foto's van gemaakt.
 
 Er zal nog veel aan veranderen, maar het is al een goed begin!
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019-2/ '18:12') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019-2 '18:12') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 07/04/2019](/posts/bestaande-controller-aanpassen-update-08-04-2019/)
+# [bestaande controller aanpassen update 07/04/2019](/posts/bestaande-controller-aanpassen-update-08-04-2019)
 
 ---
 
@@ -113,9 +113,9 @@ Video van sommige van de prints:
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/E7Ze-Wc9CL4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019/ '12:13') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-08-04-2019 '12:13') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 04/04/2019](/posts/bestaande-controller-aanpassen-update-04-04-2019/)
+# [bestaande controller aanpassen update 04/04/2019](/posts/bestaande-controller-aanpassen-update-04-04-2019)
 
 ---
 
@@ -131,9 +131,9 @@ Hieronder een timelapse van de werken en op het einde misschien wel een verassin
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/9f7kAGix7X8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-04-04-2019/ '08:24') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-04-04-2019 '08:24') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 03/04/2019](/posts/bestaande-controller-aanpassen-update-03-04-2019/)
+# [bestaande controller aanpassen update 03/04/2019](/posts/bestaande-controller-aanpassen-update-03-04-2019)
 
 ---
 
@@ -151,9 +151,9 @@ Hier een filmpje van het afwerken en troubleshooten van het prototype gisteravon
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/GJjzI5u0wY8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-03-04-2019/ '12:46') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-03-04-2019 '12:46') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update 27/03/2019](/posts/bestaande-controller-aanpassen-update-27-03-2019/)
+# [bestaande controller aanpassen update 27/03/2019](/posts/bestaande-controller-aanpassen-update-27-03-2019)
 
 ---
 
@@ -191,9 +191,9 @@ Video van eerste test (1 iemand om te sturen, 1 iemand om de juiste pinnetjes ko
 
 Foto's van de vooruitgang gisteren:
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-27-03-2019/ '07:51') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-27-03-2019 '07:51') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-4/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-4)
 
 ---
 
@@ -203,9 +203,9 @@ Update van 20/03/2019
 
 Dinsdag 26/03 gaan we in de makerspace de hele dag werken aan de behuizing en het optimaliseren van de 3D printjes om de knoppen te houden. Hopelijk komt er een werkend prototype uit!
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-4/ '20:49') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-4 '20:49') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-3/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-3)
 
 ---
 
@@ -217,9 +217,9 @@ Kleine update: gisteren zijn we erin geslaagd om de joysticks van het bord te so
 
 Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe bord, en dan kunnen we beginnen tekenen en prototypen aan het bord zelf.
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-3/ '10:09') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-3 '10:09') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-2/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update-2)
 
 ---
 
@@ -243,9 +243,9 @@ Na 13 test versies heb ik een versie gemaakt die vrij stabiel werkt, maar de kno
 
 [![](/wp-content/uploads/2019/03/IMG_20190304_161453-1024x768.jpg)](/wp-content/uploads/2019/03/IMG_20190304_161453.jpg)
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-2/ '15:43') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update-2 '15:43') by [admin](/ 'View all posts by admin').
 
-# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update/)
+# [bestaande controller aanpassen update](/posts/bestaande-controller-aanpassen-update)
 
 ---
 
@@ -261,9 +261,9 @@ We zijn er in geslaagd om alle verbindingen voor de knopjes naar buiten te breng
 
 Het lijkt erop dat dit de beste oplossing gaat worden en we hopen er snel mee verder te kunnen gaan.
 
-Posted [8 years ago](/posts/bestaande-controller-aanpassen-update/ '12:33') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/bestaande-controller-aanpassen-update '12:33') by [admin](/ 'View all posts by admin').
 
-# [gimx update #4](/posts/gimx-update-4/)
+# [gimx update #4](/posts/gimx-update-4)
 
 ---
 
@@ -277,9 +277,9 @@ Na lang prutsen eindelijk een arduino leonardo kunnen programmeren om als joysti
 
 Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten om de status van de joysticks en knoppen door te geven (en dan verder naar de ps4), en dankzij een usb-switch zal het ook mogelijk zijn om het hele bord ook op de PC te gebruiken voor games te spelen! 🙂
 
-Posted [8 years ago](/posts/gimx-update-4/ '14:47') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/gimx-update-4 '14:47') by [admin](/ 'View all posts by admin').
 
-# [gimx update #3](/posts/gimx-update-3/)
+# [gimx update #3](/posts/gimx-update-3)
 
 ---
 
@@ -293,9 +293,9 @@ Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/rzKwPJTDg8U" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/gimx-update-3/ '21:58') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/gimx-update-3 '21:58') by [admin](/ 'View all posts by admin').
 
-# [Gimx update #2](/posts/gimx-update-2/)
+# [Gimx update #2](/posts/gimx-update-2)
 
 ---
 
@@ -311,9 +311,9 @@ Helaas is de bluetooth dongle niet geschikt om verbinding te maken 🙁 daar zul
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/J4xIt0Z7Nh0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/gimx-update-2/ '22:04') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/gimx-update-2 '22:04') by [admin](/ 'View all posts by admin').
 
-# [Optie 2 voortgang](/posts/optie-2-voortgang/)
+# [Optie 2 voortgang](/posts/optie-2-voortgang)
 
 ---
 
@@ -337,9 +337,9 @@ We hebben een eerste test met succes gedaan, en hebben er een filmpje van gemaak
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Rk2GohHrE_4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-Posted [8 years ago](/posts/optie-2-voortgang/ '13:55') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/optie-2-voortgang '13:55') by [admin](/ 'View all posts by admin').
 
-# [Eerste overzicht](/posts/eerste-overzicht/)
+# [Eerste overzicht](/posts/eerste-overzicht)
 
 ---
 
@@ -384,4 +384,4 @@ De arduino doet zich voor op de raspberry pi als een game controller, en de rasp
 
 Ook hier zijn er nog wat onderdelen onderweg uit china, maar die zijn al een tijdje eerder besteld dus dit zal iets sneller voortgang maken dan de eerste optie.
 
-Posted [8 years ago](/posts/eerste-overzicht/ '09:02') by [admin](/ 'View all posts by admin').
+Posted [8 years ago](/posts/eerste-overzicht '09:02') by [admin](/ 'View all posts by admin').

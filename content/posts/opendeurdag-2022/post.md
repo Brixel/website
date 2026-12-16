@@ -10,4 +10,4 @@ ogImage: null
 oldUrl: '/opendeurdag-2022/'
 ---
 
-Dit jaar valt onze opendeurdag op 10 september 2022, [kijk hier](/opendeurdag/) voor meer informatie
+Dit jaar valt onze opendeurdag op 10 september 2022, [kijk hier](/opendeurdag) voor meer informatie

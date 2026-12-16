@@ -28,7 +28,7 @@
 	<meta property="og:title" content="Nieuws | Brixel" />
 	<meta property="og:description" content="Alle nieuwsberichten van hackerspace Brixel." />
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://www.brixel.be/posts/" />
+	<meta property="og:url" content="https://www.brixel.be/posts" />
 </svelte:head>
 
 <header class="mb-8">
@@ -36,7 +36,7 @@
 	<h1 class="mt-2 font-display text-3xl font-bold tracking-tight">Nieuws</h1>
 	<p class="mt-2 text-muted">
 		{data.posts.length} nieuwsberichten over events en het leven in de space. Projectverslagen staan onder
-		<a href="/projecten/" class="underline decoration-border hover:text-text">Projecten</a>.
+		<a href="/projecten" class="underline decoration-border hover:text-text">Projecten</a>.
 	</p>
 </header>
 

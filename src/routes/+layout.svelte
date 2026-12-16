@@ -10,8 +10,8 @@
 
 	let { children }: LayoutProps = $props();
 
-	// Trailing-slash canonical URLs: https://www.brixel.be/<path>/.
-	const canonical = $derived(`https://www.brixel.be${page.url.pathname.replace(/\/?$/, '/')}`);
+	// Canonical URLs have no trailing slash (except the homepage itself).
+	const canonical = $derived(`https://www.brixel.be${page.url.pathname.replace(/(.)\/+$/, '$1')}`);
 </script>
 
 <svelte:head>

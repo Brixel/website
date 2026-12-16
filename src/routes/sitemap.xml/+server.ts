@@ -16,7 +16,7 @@ function esc(value: string): string {
 function url(path: string, lastmod?: string | null): string {
 	return `\t<url>\n\t\t<loc>${SITE}${path}</loc>\n${
 		lastmod ? `\t\t<lastmod>${new Date(lastmod).toISOString().split('T')[0]}</lastmod>\n` : ''
-	}\t\t<changefreq>${path === '/' || path === '/posts/' ? 'weekly' : 'monthly'}</changefreq>\n\t</url>`;
+	}\t\t<changefreq>${path === '/' || path === '/posts' ? 'weekly' : 'monthly'}</changefreq>\n\t</url>`;
 }
 
 export async function GET(): Promise<Response> {
@@ -24,13 +24,13 @@ export async function GET(): Promise<Response> {
 
 	const urls = [
 		url('/', posts[0]?.updated),
-		url('/posts/'),
-		...posts.map((p) => url(`/posts/${p.slug}/`, p.updated)),
-		// Every page lives at /<slug>/, including custom-template pages
+		url('/posts'),
+		...posts.map((p) => url(`/posts/${p.slug}`, p.updated)),
+		// Every page lives at /<slug>, including custom-template pages
 		// (locatie, projecten, slack): those URLs are served by their own
 		// route directories, so no special-casing is needed here.
-		...pages.filter((p) => p.slug !== 'home').map((p) => url(`/${p.slug}/`, p.updated)),
-		...categories.map((c) => url(`/category/${c.slug}/`))
+		...pages.filter((p) => p.slug !== 'home').map((p) => url(`/${p.slug}`, p.updated)),
+		...categories.map((c) => url(`/category/${c.slug}`))
 	];
 
 	const xml = `<?xml version="1.0" encoding="UTF-8"?>

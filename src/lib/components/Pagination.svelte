@@ -6,7 +6,7 @@
 	<nav class="mt-10 flex items-center justify-between font-mono text-sm" aria-label="Paginering">
 		{#if page > 1}
 			<a
-				href={page === 2 ? '/posts/' : `/posts/?page=${page - 1}`}
+				href={page === 2 ? '/posts' : `/posts?page=${page - 1}`}
 				class="rounded-md border border-border px-3 py-1.5 hover:bg-surface-alt"
 			>
 				&laquo; nieuwer
@@ -17,7 +17,7 @@
 		<span class="text-muted">pagina {page} / {pages}</span>
 		{#if page < pages}
 			<a
-				href="/posts/?page={page + 1}"
+				href="/posts?page={page + 1}"
 				class="rounded-md border border-border px-3 py-1.5 hover:bg-surface-alt"
 			>
 				ouder &raquo;

@@ -23,7 +23,7 @@ const extra = [
 	// Pages removed after the migration: gallery -> home, meme-kitchen ->
 	// the food section on the Locatie page.
 	{ from: '/fotos', to: '/', status: 301 },
-	{ from: '/meme-kitchen', to: '/locatie/#food', status: 301 }
+	{ from: '/meme-kitchen', to: '/locatie#food', status: 301 }
 ];
 
 // Cloudflare rejects _redirects files with duplicate source paths (error

@@ -10,4 +10,4 @@ ogImage: null
 oldUrl: '/opendeurdag-2023/'
 ---
 
-Dit jaar valt onze opendeurdag op 23 september 2023, [kijk hier](/opendeurdag/) voor meer informatie
+Dit jaar valt onze opendeurdag op 23 september 2023, [kijk hier](/opendeurdag) voor meer informatie

@@ -50,10 +50,10 @@ preview), `pnpm preview` for a local `wrangler dev`.
 
 - **Web Analytics**: enable for the zone, copy the token into the beacon
   snippet in `src/app.html` (search for `YOUR_WEB_ANALYTICS_TOKEN`), redeploy.
-- **Turnstile (Slack invite gate on `/slack/`)**:
+- **Turnstile (Slack invite gate on `/slack`)**:
   1. Cloudflare dashboard → Turnstile → Add site, copy the **sitekey** into
      `PUBLIC_TURNSTILE_SITE_KEY` in `wrangler.jsonc` `vars` and push (the deploy
-     workflow ships it). The `/slack/` page is prerendered, so the sitekey is
+     workflow ships it). The `/slack` page is prerendered, so the sitekey is
      baked into its HTML at build time; changing it needs a rebuild.
   2. Set the widget's secret on the Worker once:
      `npx wrangler secret put TURNSTILE_SECRET_KEY`.
@@ -122,14 +122,14 @@ and llms files all pick the post up automatically. Commit and push.
 | URL                                                                      | Source                                                            |
 | ------------------------------------------------------------------------ | ----------------------------------------------------------------- |
 | `/`                                                                      | custom homepage (FAQ lives in the component)                      |
-| `/posts/`, `/posts/?page=<n>`                                            | Nieuws index (posts without the `projects` category), 12 per page |
-| `/posts/<slug>/`                                                         | `content/posts/<slug>/post.md`                                    |
-| `/category/<slug>/`                                                      | derived from post categories                                      |
-| `/<slug>/`                                                               | `content/pages/<slug>/page.md`                                    |
-| `/locatie/`                                                              | custom page (map, parking, food) from `page.md` frontmatter       |
-| `/projecten/`                                                            | custom timeline: project posts by year, newest first              |
-| `/slack/`                                                                | Turnstile invite gate, prerendered; `/slack/verify` on the Worker |
-| `/zoek/`                                                                 | client-side search over `/search-index.json`                      |
+| `/posts`, `/posts?page=<n>`                                              | Nieuws index (posts without the `projects` category), 12 per page |
+| `/posts/<slug>`                                                          | `content/posts/<slug>/post.md`                                    |
+| `/category/<slug>`                                                       | derived from post categories                                      |
+| `/<slug>`                                                                | `content/pages/<slug>/page.md`                                    |
+| `/locatie`                                                               | custom page (map, parking, food) from `page.md` frontmatter       |
+| `/projecten`                                                             | custom timeline: project posts by year, newest first              |
+| `/slack`                                                                 | Turnstile invite gate, prerendered; `/slack/verify` on the Worker |
+| `/zoek`                                                                  | client-side search over `/search-index.json`                      |
 | `/rss.xml`, `/sitemap.xml`, `/robots.txt`, `/llms.txt`, `/llms-full.txt` | generated                                                         |
 | `_redirects`                                                             | project root, from `content/redirects.json` (90 rules)            |
 | `_headers`                                                               | project root, `Link: describedby` + security headers              |

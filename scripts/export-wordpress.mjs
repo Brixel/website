@@ -212,18 +212,18 @@ async function main() {
 	const postSlugs = new Set(posts.map((p) => SLUG_OVERRIDES[p.slug] ?? p.slug));
 	// Map WordPress IDs (for ?page_id= / ?p= links) to new URLs.
 	const idToNew = new Map();
-	for (const p of posts) idToNew.set(p.id, `/posts/${SLUG_OVERRIDES[p.slug] ?? p.slug}/`);
-	for (const p of pages) idToNew.set(p.id, `/${p.slug}/`);
+	for (const p of posts) idToNew.set(p.id, `/posts/${SLUG_OVERRIDES[p.slug] ?? p.slug}`);
+	for (const p of pages) idToNew.set(p.id, `/${p.slug}`);
 	// Map every page's old URL (including parent-prefixed child pages like
 	// /projecten/ps4-controller-blog/) to its new flat URL.
 	const pageOldToNew = new Map(
-		pages.map((p) => [new URL(p.link, BASE).pathname.replace(/\/+$/, '') || '/', `/${p.slug}/`])
+		pages.map((p) => [new URL(p.link, BASE).pathname.replace(/\/+$/, '') || '/', `/${p.slug}`])
 	);
 	// Map every post's old URL (e.g. /2287/ for renamed slugs) to its new URL.
 	const postOldToNew = new Map(
 		posts.map((p) => [
 			new URL(p.link, BASE).pathname.replace(/\/+$/, ''),
-			`/posts/${SLUG_OVERRIDES[p.slug] ?? p.slug}/`
+			`/posts/${SLUG_OVERRIDES[p.slug] ?? p.slug}`
 		])
 	);
 
@@ -251,7 +251,7 @@ async function main() {
 		const { wp, kind } = piece;
 		const slug = SLUG_OVERRIDES[wp.slug] ?? wp.slug;
 		const dir = path.join(CONTENT, kind === 'post' ? 'posts' : 'pages', slug);
-		const newUrl = kind === 'post' ? `/posts/${slug}/` : `/${slug}/`;
+		const newUrl = kind === 'post' ? `/posts/${slug}` : `/${slug}`;
 		const oldUrl = new URL(wp.link, BASE).pathname;
 
 		let html = cleanHtml(wp.content.rendered);
@@ -338,11 +338,11 @@ async function main() {
 			if (/^\/author\//.test(clean)) return '/';
 			// The old wp-admin is gone with WordPress.
 			if (clean.startsWith('/wp-admin') || clean.startsWith('/wp-login')) return '/';
-			if (clean.startsWith('/category/')) return `${clean}/`;
+			if (clean.startsWith('/category/')) return clean;
 			const postNew = postOldToNew.get(clean);
 			if (postNew) return postNew;
 			const lastSegment = clean.split('/').filter(Boolean).pop() ?? '';
-			if (postSlugs.has(lastSegment)) return `/posts/${lastSegment}/`;
+			if (postSlugs.has(lastSegment)) return `/posts/${lastSegment}`;
 			const pageNew = pageOldToNew.get(clean);
 			if (pageNew) return pageNew;
 			return m; // unknown target: leave untouched, review list catches it

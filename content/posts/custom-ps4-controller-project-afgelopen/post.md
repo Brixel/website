@@ -12,7 +12,7 @@ oldUrl: '/custom-ps4-controller-project-afgelopen/'
 
 Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen.
 
-Een overzicht van alle afgelopen updates in dit project kan je [hier](/ps4-controller-blog/) terugvinden.
+Een overzicht van alle afgelopen updates in dit project kan je [hier](/ps4-controller-blog) terugvinden.
 
 Bedankt aan iedereen die het project heeft gevolgd, en speciale dank aan volgende personen of organisaties voor hun steun aan het project:
 

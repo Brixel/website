@@ -39,7 +39,7 @@ Als we op voorhand al denken dat de personalisatie niet gaat lukken bespreken we
 
 ## Help wanted!
 
-Zin om zelf ook deel uit te maken van de sweatshop die al deze bedrukking gaat doen? Join [onze slack](/slack/) en join kanaal #shirt\_ideas om op de hoogte te blijven van wanneer we de vinylsticker gaan pellen en op het textiel strijken. In tegenstelling tot een echte sweatshop zullen de werknemers hier zeker in de watten gelegd worden.
+Zin om zelf ook deel uit te maken van de sweatshop die al deze bedrukking gaat doen? Join [onze slack](/slack) en join kanaal #shirt\_ideas om op de hoogte te blijven van wanneer we de vinylsticker gaan pellen en op het textiel strijken. In tegenstelling tot een echte sweatshop zullen de werknemers hier zeker in de watten gelegd worden.
 
 ## Deadline
 

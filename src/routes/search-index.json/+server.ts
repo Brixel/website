@@ -29,7 +29,7 @@ export async function GET(): Promise<Response> {
 	const index = [
 		...posts.map((p) => ({
 			title: p.title,
-			url: `/posts/${p.slug}/`,
+			url: `/posts/${p.slug}`,
 			description: p.description ?? '',
 			text: textOf(p),
 			categories: p.categories,
@@ -39,7 +39,7 @@ export async function GET(): Promise<Response> {
 			.filter((p) => p.slug !== 'home')
 			.map((p) => ({
 				title: p.title,
-				url: `/${p.slug}/`,
+				url: `/${p.slug}`,
 				description: p.description ?? '',
 				text: textOf(p),
 				categories: [] as string[],

@@ -6,8 +6,8 @@
  *
  * Content model (see content/README.md):
  *
- *   content/posts/<slug>/post.md    -> /posts/<slug>/   (route posts/[slug])
- *   content/pages/<slug>/page.md    -> /<slug>/
+ *   content/posts/<slug>/post.md    -> /posts/<slug>    (route posts/[slug])
+ *   content/pages/<slug>/page.md    -> /<slug>
  *
  * A page's frontmatter `template` field decides which route renders it:
  * the default ('default') is the generic markdown route src/routes/[slug]/,

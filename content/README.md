@@ -8,9 +8,9 @@ build time and every route is prerendered from it.
 
 ```
 content/
-  posts/<slug>/post.md          -> /posts/<slug>/   (route src/routes/posts/[slug]/)
+  posts/<slug>/post.md          -> /posts/<slug>    (route src/routes/posts/[slug]/)
   posts/<slug>/images/          -> /media/posts/<slug>/
-  pages/<slug>/page.md          -> /<slug>/
+  pages/<slug>/page.md          -> /<slug>
   pages/<slug>/images/          -> /media/pages/<slug>/
   images/                       -> /media/shared/   (images used by several pieces)
   redirects.json                -> _redirects (scripts/generate-redirects.mjs)
@@ -30,7 +30,7 @@ Standard keys (written by `scripts/export-wordpress.mjs`):
 | `date`        | published date                                               |
 | `updated`     | last-modified date (feeds sitemap `lastmod`)                 |
 | `author`      | byline                                                       |
-| `categories`  | post categories (feed `/category/<slug>/` pages)             |
+| `categories`  | post categories (feed `/category/<slug>` pages)              |
 | `description` | meta description / search snippet                            |
 | `ogImage`     | OpenGraph image (`/media/...`), optional                     |
 | `oldUrl`      | WordPress URL, for the redirect map                          |

@@ -81,7 +81,7 @@
 			Kom kennis maken!
 		</a>
 		<a
-			href="/posts/"
+			href="/posts"
 			class="rounded-md border border-border px-4 py-2 font-medium transition-colors hover:bg-surface-alt"
 		>
 			Lees het nieuws
@@ -93,14 +93,14 @@
 	<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Nieuw hier?</h2>
 	<div class="mt-3 grid gap-4 sm:grid-cols-3">
 		<a
-			href="/locatie/"
+			href="/locatie"
 			class="rounded-lg border border-border bg-surface p-5 transition-colors hover:border-accent"
 		>
 			<p class="font-display font-bold">Waar?</p>
 			<p class="mt-1 text-sm text-muted">Spalbeekstraat 34, Spalbeek. Ingang aan de achterkant.</p>
 		</a>
 		<a
-			href="/events/"
+			href="/events"
 			class="rounded-lg border border-border bg-surface p-5 transition-colors hover:border-accent"
 		>
 			<p class="font-display font-bold">Wanneer?</p>
@@ -109,7 +109,7 @@
 			</p>
 		</a>
 		<a
-			href="/lid-worden/"
+			href="/lid-worden"
 			class="rounded-lg border border-border bg-surface p-5 transition-colors hover:border-accent"
 		>
 			<p class="font-display font-bold">Lid worden?</p>
@@ -135,12 +135,12 @@
 			Als je een laptop wil gebruiken kan je gebruik maken van onze WiFi netwerk. De naam en
 			wachtwoord voor de wifi vind je op het prikbord naast de ingang. Iets drinken is ook altijd
 			een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te verkrijgen.
-			Indien er een <a href="/locatie/#food">meme-kitchen event</a> gepland is, kan je ook inschrijven
+			Indien er een <a href="/locatie#food">meme-kitchen event</a> gepland is, kan je ook inschrijven
 			om mee te eten. In de keuken is het huiselijk en gezellig.
 		</p>
 		<p>
 			<em>
-				check eerst even op de <a href="/events/">evenementen pagina</a> of we effectief open zijn
+				check eerst even op de <a href="/events">evenementen pagina</a> of we effectief open zijn
 			</em>
 		</p>
 	</div>
@@ -203,17 +203,17 @@
 			<div class="prose prose-sm mt-3 max-w-none text-muted">
 				<p>
 					Momenteel komen we elke dinsdag en vrijdag samen in
-					<a href="/locatie/">ons lokaal</a>
+					<a href="/locatie">ons lokaal</a>
 					vanaf 19:00 uur.
 					<strong>
 						Om zeker te zijn dat je niet voor een gesloten deur komt te staan, check zeker onze
-						<a href="/events/">Events</a>
+						<a href="/events">Events</a>
 						pagina om te controleren of we effectief open zullen zijn.
 					</strong>
 					Andere events worden aangekondigd op onze
-					<a href="/slack/">Slack</a>
+					<a href="/slack">Slack</a>
 					en zijn ook terug te vinden op de
-					<a href="/events/">Events</a>
+					<a href="/events">Events</a>
 					pagina.
 				</p>
 			</div>
@@ -231,8 +231,8 @@
 					Zeker! Zo nu en dan organiseren we eens een Workshopdag, of een hack-the-space.
 					Occasioneel doen we ook eens een LAN-party of bezoeken we een andere space of interessant
 					evenement zoals Fri3d Camp of een makerfaire. Meer info over komende evenementen vind je
-					<a href="/events/">hier</a>. In september houden we onze jaarlijkse
-					<a href="/opendeurdag/">Opendeurdag</a>.
+					<a href="/events">hier</a>. In september houden we onze jaarlijkse
+					<a href="/opendeurdag">Opendeurdag</a>.
 				</p>
 			</div>
 		</details>
@@ -243,7 +243,7 @@
 <section class="mt-14">
 	<div class="flex items-baseline justify-between">
 		<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Nieuws</h2>
-		<a href="/posts/" class="text-sm text-muted underline decoration-border hover:text-text">
+		<a href="/posts" class="text-sm text-muted underline decoration-border hover:text-text">
 			alle {data.total} berichten &raquo;
 		</a>
 	</div>
@@ -258,7 +258,7 @@
 	<section class="mt-14">
 		<div class="flex items-baseline justify-between">
 			<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Laatste projecten</h2>
-			<a href="/projecten/" class="text-sm text-muted underline decoration-border hover:text-text">
+			<a href="/projecten" class="text-sm text-muted underline decoration-border hover:text-text">
 				alle projecten &raquo;
 			</a>
 		</div>

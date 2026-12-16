@@ -23,7 +23,7 @@ export async function GET(): Promise<Response> {
 
 	const items = posts
 		.map((post) => {
-			const url = `${SITE}/posts/${post.slug}/`;
+			const url = `${SITE}/posts/${post.slug}`;
 			return `		<item>
 			<title>${esc(post.title)}</title>
 			<link>${url}</link>

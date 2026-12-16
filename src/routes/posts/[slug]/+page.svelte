@@ -15,7 +15,7 @@
 		<meta property="og:description" content={data.post.description} />
 	{/if}
 	<meta property="og:type" content="article" />
-	<meta property="og:url" content="https://www.brixel.be/posts/{data.post.slug}/" />
+	<meta property="og:url" content="https://www.brixel.be/posts/{data.post.slug}" />
 	{#if data.post.ogImage}
 		<meta property="og:image" content="https://www.brixel.be{data.post.ogImage}" />
 	{/if}
@@ -27,7 +27,7 @@
 			'@context': 'https://schema.org',
 			'@type': 'BlogPosting',
 			headline: data.post.title,
-			url: `https://www.brixel.be/posts/${data.post.slug}/`,
+			url: `https://www.brixel.be/posts/${data.post.slug}`,
 			datePublished: new Date(data.post.date).toISOString(),
 			...(data.post.updated
 				? { dateModified: new Date(data.post.updated).toISOString() }
@@ -37,7 +37,7 @@
 			...(data.post.ogImage ? { image: `https://www.brixel.be${data.post.ogImage}` } : {}),
 			publisher: { '@type': 'Organization', name: 'Brixel', url: 'https://www.brixel.be/' },
 			inLanguage: 'nl-BE',
-			mainEntityOfPage: `https://www.brixel.be/posts/${data.post.slug}/`
+			mainEntityOfPage: `https://www.brixel.be/posts/${data.post.slug}`
 		},
 		null,
 		2
@@ -62,7 +62,7 @@
 				<div class="mt-3 flex flex-wrap gap-2">
 					{#each data.post.categories as cat (cat)}
 						<a
-							href="/category/{cat}/"
+							href="/category/{cat}"
 							class="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted
 								transition-colors hover:border-accent hover:text-text"
 						>

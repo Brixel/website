@@ -4,7 +4,7 @@ import { error } from '@sveltejs/kit';
 
 import type { EntryGenerator, PageServerLoad } from './$types';
 
-// The standard WordPress pages, served at their original /<slug>/ URLs.
+// The standard WordPress pages, served at their original /<slug> URLs.
 // Pages with a custom frontmatter `template` (locatie, projecten, slack)
 // have their own route directory and are excluded here automatically,
 // see content/README.md.

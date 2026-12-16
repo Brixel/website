@@ -84,7 +84,7 @@
 		<meta property="og:description" content={data.page.description} />
 	{/if}
 	<meta property="og:type" content="website" />
-	<meta property="og:url" content="https://www.brixel.be/{data.page.slug}/" />
+	<meta property="og:url" content="https://www.brixel.be/{data.page.slug}" />
 	<meta name="robots" content="noindex" />
 	<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </svelte:head>
