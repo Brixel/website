@@ -46,7 +46,7 @@ Vuurwerk variant: [https://editor.p5js.org/steven.rkm/sketches/R9\_HG5mBZ](https
 
 Op 26 november 2016 en 28 april 2018 organiseerde Brixel al eerder een Workshopday.
 
-Foto's zijn terug te vinden op [/fotos/](/fotos/)
+Foto's zijn terug te vinden op de homepage
 
 ---
 

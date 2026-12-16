@@ -5,7 +5,6 @@
 		{ href: '/posts/', label: 'Nieuws' },
 		{ href: '/projecten/', label: 'Projecten' },
 		{ href: '/events/', label: 'Events' },
-		{ href: '/fotos/', label: "Foto's" },
 		{ href: '/locatie/', label: 'Locatie' },
 		{ href: '/lid-worden/', label: 'Lid worden' },
 		{ href: '/contact/', label: 'Contact' }

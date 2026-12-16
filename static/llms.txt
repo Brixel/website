@@ -10,7 +10,6 @@ Belangrijke pagina's:
 - [Nieuws](https://www.brixel.be/posts/): nieuwsberichten (36 berichten)
 - [Projecten](https://www.brixel.be/projecten/): overzicht van alle projectverslagen (47 posts)
 - [Events](https://www.brixel.be/events/): openingsuren en evenementen
-- [Foto's](https://www.brixel.be/fotos/): fotogalerij
 - [Locatie](https://www.brixel.be/locatie/): adres en routebeschrijving
 - [Lid worden](https://www.brixel.be/lid-worden/): lidmaatschap (€15/maand, €10 studenten)
 - [Huisregels](https://www.brixel.be/huisregels/): regels van de space

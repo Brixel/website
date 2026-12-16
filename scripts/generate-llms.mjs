@@ -92,7 +92,6 @@ Belangrijke pagina's:
 - [Projecten](${SITE}/projecten/): overzicht van alle projectverslagen (${posts.length - news.length} posts)
 - [Events](${SITE}/events/): openingsuren en evenementen
 - [Locatie](${SITE}/locatie/): adres en routebeschrijving
-- [Foto's](${SITE}/fotos/): fotogalerij
 - [Lid worden](${SITE}/lid-worden/): lidmaatschap (€15/maand, €10 studenten)
 - [Huisregels](${SITE}/huisregels/): regels van de space
 - [Statuten](${SITE}/statuten/): statuten van Brixel VZW

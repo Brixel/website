@@ -19,7 +19,9 @@ const extra = [
 	})),
 	// Legacy favicon location (WordPress era) -> the SvelteKit favicon.
 	// (/feed -> /rss.xml comes from content/redirects.json, written by the export.)
-	{ from: '/favicon.ico', to: '/favicon.png', status: 301 }
+	{ from: '/favicon.ico', to: '/favicon.png', status: 301 },
+	// The gallery page was removed after the migration.
+	{ from: '/fotos', to: '/', status: 301 }
 ];
 
 // Cloudflare rejects _redirects files with duplicate source paths (error

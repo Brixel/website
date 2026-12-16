@@ -10,7 +10,6 @@ Belangrijke pagina's:
 - [Nieuws](https://www.brixel.be/posts/): nieuwsberichten (36 berichten)
 - [Projecten](https://www.brixel.be/projecten/): overzicht van alle projectverslagen (47 posts)
 - [Events](https://www.brixel.be/events/): openingsuren en evenementen
-- [Foto's](https://www.brixel.be/fotos/): fotogalerij
 - [Locatie](https://www.brixel.be/locatie/): adres en routebeschrijving
 - [Lid worden](https://www.brixel.be/lid-worden/): lidmaatschap (€15/maand, €10 studenten)
 - [Huisregels](https://www.brixel.be/huisregels/): regels van de space
@@ -27,25 +26,25 @@ Externe bronnen:
 
 ---
 
-## 'Makerday 2026'
+## Makerday 2026
 
-- URL: https://www.brixel.be/posts/'makerday-2026'/
-- Gepubliceerd: '2026-10-10T14:39:17'
-- Auteur: 'kefcom'
-- Categorieën: ['berichten']
-- Samenvatting: 'Op 15 November is het weer makerdays in de PXL makerspace in Diepenbeek. We zullen er weer bij zijn met onze projectjes en soldeerkits. Hopelijk zien we jullie daar ook weer! Meer info op www.makerday'
+- URL: https://www.brixel.be/posts/makerday-2026/
+- Gepubliceerd: 2026-10-10T14:39:17
+- Auteur: kefcom
+- Categorieën: ["berichten"]
+- Samenvatting: Op 15 November is het weer makerdays in de PXL makerspace in Diepenbeek. We zullen er weer bij zijn met onze projectjes en soldeerkits. Hopelijk zien we jullie daar ook weer! Meer info op www.makerday
 
 Op 15 November is het weer makerdays in de PXL makerspace in Diepenbeek. We zullen er weer bij zijn met onze projectjes en soldeerkits. Hopelijk zien we jullie daar ook weer!
 
 Meer info op www.makerdays.be
 
-## 'Soldeerkit autoloze zondag'
+## Soldeerkit autoloze zondag
 
-- URL: https://www.brixel.be/posts/'soldeerkit-autoloze-zondag'/
-- Gepubliceerd: '2025-08-28T11:57:16'
-- Auteur: 'kefcom'
-- Categorieën: ['pcb-design', 'projects']
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨\ud835
+- URL: https://www.brixel.be/posts/soldeerkit-autoloze-zondag/
+- Gepubliceerd: 2025-08-28T11:57:16
+- Auteur: kefcom
+- Categorieën: ["pcb-design","projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Soldeerkit autoloze zondag 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨�
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -64,13 +63,13 @@ Vandaag in de spotlight: Soldeerkit autoloze zondag
 
 ![](/media/posts/soldeerkit-autoloze-zondag/IMG_20250729_2054201-300x135.jpg) ![](/media/posts/soldeerkit-autoloze-zondag/image5-300x207.png) ![](/media/posts/soldeerkit-autoloze-zondag/image6-300x194.png)
 
-## 'Opendeurdag 2025'
+## Opendeurdag 2025
 
-- URL: https://www.brixel.be/posts/'opendeurdag-2025'/
-- Gepubliceerd: '2025-08-28T09:48:18'
-- Auteur: 'kefcom'
-- Categorieën: ['berichten']
-- Samenvatting: 'Zaterdag 20 september houden we onze jaarlijkse opendeurdag. Kom gezellig langs voor een rondleiding, demonstratie van wat we doen en een hapje of een drankje. Wil je mee BBQ&#8217;en? schrijf je dan '
+- URL: https://www.brixel.be/posts/opendeurdag-2025/
+- Gepubliceerd: 2025-08-28T09:48:18
+- Auteur: kefcom
+- Categorieën: ["berichten"]
+- Samenvatting: Zaterdag 20 september houden we onze jaarlijkse opendeurdag. Kom gezellig langs voor een rondleiding, demonstratie van wat we doen en een hapje of een drankje. Wil je mee BBQ&#8217;en? schrijf je dan 
 
 Zaterdag 20 september houden we onze jaarlijkse opendeurdag.
 
@@ -78,13 +77,13 @@ Kom gezellig langs voor een rondleiding, demonstratie van wat we doen en een hap
 
 Wil je mee BBQ’en? schrijf je dan zeker in via www.brixel.be/opendeurdag/
 
-## 'Autloze zondag 2025'
+## Autloze zondag 2025
 
-- URL: https://www.brixel.be/posts/'autloze-zondag-2025'/
-- Gepubliceerd: '2025-08-28T09:45:23'
-- Auteur: 'kefcom'
-- Categorieën: ['berichten']
-- Samenvatting: 'Brixel zal aanwezig zijn op de autoloze zondag in Hasselt op zondag 14 september. Wat gaan we doen? Bezoekers leren solderen! kom langs en leer gratis lampjes op een printplaat solderen. Nadien kan je'
+- URL: https://www.brixel.be/posts/autloze-zondag-2025/
+- Gepubliceerd: 2025-08-28T09:45:23
+- Auteur: kefcom
+- Categorieën: ["berichten"]
+- Samenvatting: Brixel zal aanwezig zijn op de autoloze zondag in Hasselt op zondag 14 september. Wat gaan we doen? Bezoekers leren solderen! kom langs en leer gratis lampjes op een printplaat solderen. Nadien kan je
 
 Brixel zal aanwezig zijn op de autoloze zondag in Hasselt op zondag 14 september.
 
@@ -94,13 +93,13 @@ https://autolozezondag.hasselt.be/nl
 
 Hopelijk tot dan!
 
-## 'purrChestrion'
+## purrChestrion
 
-- URL: https://www.brixel.be/posts/'purrchestrion'/
-- Gepubliceerd: '2025-08-26T15:28:28'
-- Auteur: 'noctis'
-- Categorieën: ['projects']
-- Samenvatting: 'purrChestrion Wat is het? Een circuit om een speelgoedkeyboard (in de vorm van een poes) te voorzien van MIDI input. MIDI (Musical Instrument Digital Interface) is een communicatiestandaard tussen syn'
+- URL: https://www.brixel.be/posts/purrchestrion/
+- Gepubliceerd: 2025-08-26T15:28:28
+- Auteur: noctis
+- Categorieën: ["projects"]
+- Samenvatting: purrChestrion Wat is het? Een circuit om een speelgoedkeyboard (in de vorm van een poes) te voorzien van MIDI input. MIDI (Musical Instrument Digital Interface) is een communicatiestandaard tussen syn
 
 # purrChestrion
 
@@ -135,13 +134,13 @@ De meeste “meowsic to midi” projecten op het internet tonen hoe je dergelijk
 
 Meer info kan je vinden op de [blog van Steve](https://gilissen.me/blog/2025/6/meowsic-midi-purrchestrion/)
 
-## 'DIY ambient led-kader'
+## DIY ambient led-kader
 
-- URL: https://www.brixel.be/posts/'diy-ambient-led-kader'/
-- Gepubliceerd: '2025-08-08T19:26:06'
-- Auteur: 'berend'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'DIY ambient led-kader Het frame en de ledstrip Het is een ledstrip op een rechthoekig houten frame. Het frame heeft de afmetingen van een 34&#8243; ultrawide scherm, zodat het net achter een Iiyama G-'
+- URL: https://www.brixel.be/posts/diy-ambient-led-kader/
+- Gepubliceerd: 2025-08-08T19:26:06
+- Auteur: berend
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: DIY ambient led-kader Het frame en de ledstrip Het is een ledstrip op een rechthoekig houten frame. Het frame heeft de afmetingen van een 34&#8243; ultrawide scherm, zodat het net achter een Iiyama G-
 
 # DIY ambient led-kader
 
@@ -185,25 +184,25 @@ Firmware van de ledstrip: [WLED](https://kno.wled.ge)
 
 STL van de custom mount: [STL op github](https://github.com/BerendWouters/DesignSpark/blob/main/VesaMountRiser.stl)
 
-## 'Fri3d Camp 2024 en opendeurdag'
+## Fri3d Camp 2024 en opendeurdag
 
-- URL: https://www.brixel.be/posts/'fri3d-camp-2024-en-opendeurdag'/
-- Gepubliceerd: '2024-08-13T21:16:54'
-- Auteur: 'berend'
-- Categorieën: ['berichten']
-- Samenvatting: 'Vanaf donderdag 15 augustus 2024 tot en met zondag 18 augustus zijn we met een groot aantal van onze leden op Fri3d Camp, een familievriendelijk hackerkamp in de buurt van Leuven. Daarom zijn we vrijd'
+- URL: https://www.brixel.be/posts/fri3d-camp-2024-en-opendeurdag/
+- Gepubliceerd: 2024-08-13T21:16:54
+- Auteur: berend
+- Categorieën: ["berichten"]
+- Samenvatting: Vanaf donderdag 15 augustus 2024 tot en met zondag 18 augustus zijn we met een groot aantal van onze leden op Fri3d Camp, een familievriendelijk hackerkamp in de buurt van Leuven. Daarom zijn we vrijd
 
 Vanaf donderdag 15 augustus 2024 tot en met zondag 18 augustus zijn we met een groot aantal van onze leden op [Fri3d Camp](https://fri3d.be), een familievriendelijk hackerkamp in de buurt van Leuven. Daarom zijn we vrijdag 16 augustus bij hoge uitzondering gesloten.
 
 We zijn wel open op zaterdag 7 september, want dan organiseren we onze  – je raadt het nooit – [opendeurdag](/opendeurdag/). Zoals elke keer kan je onze space dan bezoeken, we laten onze verschillende projecten zien en uiteraard organiseren we ook weer een barbecue. Inschrijvingen voor de barbecue komen zeer snel online.
 
-## 'Secret santa 2023'
+## Secret santa 2023
 
-- URL: https://www.brixel.be/posts/'secret-santa-2023'/
-- Gepubliceerd: '2023-12-15T12:00:00'
-- Auteur: 'kefcom'
-- Categorieën: ['lasercutting', 'projects']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2023 (AT-AT) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫'
+- URL: https://www.brixel.be/posts/secret-santa-2023/
+- Gepubliceerd: 2023-12-15T12:00:00
+- Auteur: kefcom
+- Categorieën: ["lasercutting","projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2023 (AT-AT) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -225,13 +224,13 @@ Vandaag in de spotlight: Secret santa 2023 (AT-AT)
 
 ![](/media/posts/secret-santa-2023/515669532_10162979351539197_5222669275683520956_n-300x225.jpg) ![](/media/posts/secret-santa-2023/515743296_10162979351549197_6880926736668329387_n-300x225.jpg)
 
-## 'MiniPops drumcomputer'
+## MiniPops drumcomputer
 
-- URL: https://www.brixel.be/posts/'minipops-drumcomputer'/
-- Gepubliceerd: '2023-09-09T17:08:14'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Gemaakt door: Steve Wat is het?Een toestel dat de legendarische MiniPops drumcomputer emuleert. De originele drumcomputer is onder andere gebruikt door Jean-Michel Jarre. Dit toestel is een kloon van '
+- URL: https://www.brixel.be/posts/minipops-drumcomputer/
+- Gepubliceerd: 2023-09-09T17:08:14
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Gemaakt door: Steve Wat is het?Een toestel dat de legendarische MiniPops drumcomputer emuleert. De originele drumcomputer is onder andere gebruikt door Jean-Michel Jarre. Dit toestel is een kloon van 
 
 Gemaakt door: Steve
 
@@ -269,33 +268,33 @@ Voorzijde van de MiniPops drumcomputer
 
 Elektronica van de MiniPops drumcomputer
 
-## 'Opendeurdag 2023'
+## Opendeurdag 2023
 
-- URL: https://www.brixel.be/posts/'opendeurdag-2023'/
-- Gepubliceerd: '2023-07-22T14:44:58'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Dit jaar valt onze opendeurdag op 23 september 2023, kijk hier voor meer informatie'
+- URL: https://www.brixel.be/posts/opendeurdag-2023/
+- Gepubliceerd: 2023-07-22T14:44:58
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Dit jaar valt onze opendeurdag op 23 september 2023, kijk hier voor meer informatie
 
 Dit jaar valt onze opendeurdag op 23 september 2023, [kijk hier](/opendeurdag/) voor meer informatie
 
-## 'Opendeurdag 2022'
+## Opendeurdag 2022
 
-- URL: https://www.brixel.be/posts/'opendeurdag-2022'/
-- Gepubliceerd: '2022-08-16T17:58:38'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Dit jaar valt onze opendeurdag op 10 september 2022, kijk hier voor meer informatie'
+- URL: https://www.brixel.be/posts/opendeurdag-2022/
+- Gepubliceerd: 2022-08-16T17:58:38
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Dit jaar valt onze opendeurdag op 10 september 2022, kijk hier voor meer informatie
 
 Dit jaar valt onze opendeurdag op 10 september 2022, [kijk hier](/opendeurdag/) voor meer informatie
 
-## 'Secret santa 2021'
+## Secret santa 2021
 
-- URL: https://www.brixel.be/posts/'secret-santa-2021'/
-- Gepubliceerd: '2021-12-15T12:00:00'
-- Auteur: 'kefcom'
-- Categorieën: ['3d-printing', 'lasercutting', 'projects', 'vinylcutting']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2021 (Calvin &amp; Hobbes canvas &am'
+- URL: https://www.brixel.be/posts/secret-santa-2021/
+- Gepubliceerd: 2021-12-15T12:00:00
+- Auteur: kefcom
+- Categorieën: ["3d-printing","lasercutting","projects","vinylcutting"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2021 (Calvin &amp; Hobbes canvas &am
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -318,23 +317,23 @@ Vandaag in de spotlight: Secret santa 2021 (Calvin & Hobbes canvas & rompertjes)
 
 ![](/media/posts/secret-santa-2021/476837728_8567351000033608_8217521738773063197_n-300x268.jpg)
 
-## 'We zijn weer open!'
+## We zijn weer open!
 
-- URL: https://www.brixel.be/posts/'we-zijn-weer-open'/
-- Gepubliceerd: '2021-08-27T09:31:29'
-- Auteur: 'admin'
-- Categorieën: ['uncategorized']
-- Samenvatting: 'Nu de maatregelen rond de covid pandemie versoepelen mogen we weer publiek ontvangen. Kom gerust eens langs op een dinsdag of vrijdag avond om een kijkje te nemen of kennis te maken. tot dan!'
+- URL: https://www.brixel.be/posts/we-zijn-weer-open/
+- Gepubliceerd: 2021-08-27T09:31:29
+- Auteur: admin
+- Categorieën: ["uncategorized"]
+- Samenvatting: Nu de maatregelen rond de covid pandemie versoepelen mogen we weer publiek ontvangen. Kom gerust eens langs op een dinsdag of vrijdag avond om een kijkje te nemen of kennis te maken. tot dan!
 
 Nu de maatregelen rond de covid pandemie versoepelen mogen we weer publiek ontvangen. Kom gerust eens langs op een dinsdag of vrijdag avond om een kijkje te nemen of kennis te maken. tot dan!
 
-## 'kamelenrace spel'
+## kamelenrace spel
 
-- URL: https://www.brixel.be/posts/'kamelenrace2'/
-- Gepubliceerd: '2021-08-27T06:56:35'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Houten bakken waar men moet proberen knikkers in gekleurde gaten te rollen. Een succesvolle worp doet een kameel op het scherm vooruit lopen. De eerste kameel die de finish bereikt'
+- URL: https://www.brixel.be/posts/kamelenrace2/
+- Gepubliceerd: 2021-08-27T06:56:35
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Houten bakken waar men moet proberen knikkers in gekleurde gaten te rollen. Een succesvolle worp doet een kameel op het scherm vooruit lopen. De eerste kameel die de finish bereikt
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -358,13 +357,13 @@ Ik heb de kamelenrace altijd een leuk spel gevonden op de kermis, en ik wou graa
 
 <iframe loading="lazy" title="Kamelenrace" width="640" height="360" src="https://www.youtube.com/embed/g2I1nRm8u4Q?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
 
-## 'Secret santa 2020'
+## Secret santa 2020
 
-- URL: https://www.brixel.be/posts/'secret-santa-2020'/
-- Gepubliceerd: '2020-12-15T12:00:00'
-- Auteur: 'kefcom'
-- Categorieën: ['haken', 'lasercutting', 'projects']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2020 (Relaks bord) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝'
+- URL: https://www.brixel.be/posts/secret-santa-2020/
+- Gepubliceerd: 2020-12-15T12:00:00
+- Auteur: kefcom
+- Categorieën: ["haken","lasercutting","projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2020 (Relaks bord) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -395,13 +394,13 @@ Vandaag in de spotlight: Secret santa 2020 (Relaks bord)
 
 ![](/media/posts/secret-santa-2020/133009582_2883442818555851_6057668449008385621_n-300x225.jpg)
 
-## 'Brixel gesloten tot en met 3 april.'
+## Brixel gesloten tot en met 3 april.
 
-- URL: https://www.brixel.be/posts/'brixel-gesloten-tot-en-met-3-april'/
-- Gepubliceerd: '2020-03-13T09:15:41'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Het huidige coronavirus (COVID-19 / SARS-CoV-2) zorgt voor wereldwijde bezorgdheid en heeft een enorme impact op onze maatschappij. Brixel hecht veel belang aan de gezondheid en het welvaren van haar '
+- URL: https://www.brixel.be/posts/brixel-gesloten-tot-en-met-3-april/
+- Gepubliceerd: 2020-03-13T09:15:41
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Het huidige coronavirus (COVID-19 / SARS-CoV-2) zorgt voor wereldwijde bezorgdheid en heeft een enorme impact op onze maatschappij. Brixel hecht veel belang aan de gezondheid en het welvaren van haar 
 
 Het huidige coronavirus (COVID-19 / SARS-CoV-2) zorgt voor wereldwijde bezorgdheid en heeft een enorme impact op onze maatschappij.
 
@@ -420,13 +419,13 @@ Tot slot rekenen wij op jullie verantwoordelijkheidszin en vragen met aandrang o
 Alvast bedankt voor jullie begrip en medewerking!  
 Met vriendelijke groeten,Brixel vzw.
 
-## 'Onze secret santa inzending wint publieksprijs'
+## Onze secret santa inzending wint publieksprijs
 
-- URL: https://www.brixel.be/posts/'onze-secret-santa-inzending-wint-publieksprijs'/
-- Gepubliceerd: '2020-01-08T10:48:39'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Onze deelname aan de secret santa van make in Belgium heeft de publieksprijs gewonnen. Hierdoor mogen we spoedig een Velleman vertex delta 3D printer in ontvangst nemen die een mooi plekje zal krijgen'
+- URL: https://www.brixel.be/posts/onze-secret-santa-inzending-wint-publieksprijs/
+- Gepubliceerd: 2020-01-08T10:48:39
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Onze deelname aan de secret santa van make in Belgium heeft de publieksprijs gewonnen. Hierdoor mogen we spoedig een Velleman vertex delta 3D printer in ontvangst nemen die een mooi plekje zal krijgen
 
 Onze deelname aan de secret santa van make in Belgium heeft de publieksprijs gewonnen.
 
@@ -434,13 +433,13 @@ Hierdoor mogen we spoedig een Velleman vertex delta 3D printer in ontvangst neme
 
 Onze inzending was een lasercut model van een [AT-AT](<https://en.wikipedia.org/wiki/Walker_(Star_Wars)>) die we voorzien hadden van een bluetooth speaker en led verlichting.
 
-## 'Secret santa 2019'
+## Secret santa 2019
 
-- URL: https://www.brixel.be/posts/'secret-santa-2019'/
-- Gepubliceerd: '2019-12-15T12:00:00'
-- Auteur: 'kefcom'
-- Categorieën: ['lasercutting', 'projects']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2019 (AT-AT) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫'
+- URL: https://www.brixel.be/posts/secret-santa-2019/
+- Gepubliceerd: 2019-12-15T12:00:00
+- Auteur: kefcom
+- Categorieën: ["lasercutting","projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Secret santa 2019 (AT-AT) 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -462,13 +461,13 @@ Vandaag in de spotlight: Secret santa 2019 (AT-AT)
 
 ![](/media/posts/secret-santa-2019/IMG_0384-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0386-225x300.jpg) ![](/media/posts/secret-santa-2019/IMG_0405-225x300.jpg) ![](/media/posts/secret-santa-2019/IMG_0410-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0411-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0413-300x225.jpg) ![](/media/posts/secret-santa-2019/IMG_0414-300x225.jpg)
 
-## 'Brixel helpt Team Scheire tijdens de warmste makerspace'
+## Brixel helpt Team Scheire tijdens de warmste makerspace
 
-- URL: https://www.brixel.be/posts/'brixel-helpt-team-scheire-tijdens-de-warmste-makerspace'/
-- Gepubliceerd: '2019-12-11T23:30:43'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Voor de warmste week organiseren de mensen achter het tv-programma Team Scheire &#8216;de warmste makerspace&#8217;, een hackathon waarbij kleine problemen van mensen opgelost zullen worden. Brixel za'
+- URL: https://www.brixel.be/posts/brixel-helpt-team-scheire-tijdens-de-warmste-makerspace/
+- Gepubliceerd: 2019-12-11T23:30:43
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Voor de warmste week organiseren de mensen achter het tv-programma Team Scheire &#8216;de warmste makerspace&#8217;, een hackathon waarbij kleine problemen van mensen opgelost zullen worden. Brixel za
 
 Voor de warmste week organiseren de mensen achter het tv-programma Team Scheire 'de warmste makerspace', een hackathon waarbij kleine problemen van mensen opgelost zullen worden.
 
@@ -478,13 +477,13 @@ Kom zeker eens langs tijdens dit event op 20, 21 of 22 december 2019.
 
 Meer info op [de website van BUDA::LAB](https://www.budalab.be/index.php/nl/2019/11/19/team-scheire-in-het-budalab-tijdens-de-warmste-week/)
 
-## 'Link&#8217;s master sword'
+## Link&#8217;s master sword
 
-- URL: https://www.brixel.be/posts/'links-master-sword'/
-- Gepubliceerd: '2019-11-02T18:20:21'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met'
+- URL: https://www.brixel.be/posts/links-master-sword/
+- Gepubliceerd: 2019-11-02T18:20:21
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De verschillende onderdelen zijn ge 3D print in PLA aan elkaar gelijmd, verstevigd met
 
 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van Link’s master Sword uit de spellenreeks Legend of Zelda
 
@@ -498,13 +497,13 @@ Vervolgens zijn de basiskleuren aangebracht. de details zijn geaccentueerd door 
 🛠 Materiaalkennis, eigenschappen van lijnen en plamuur.  
 🎨 Schildertechnieken washing en drybrushing
 
-## 'c64 recap and ram replacement'
+## c64 recap and ram replacement
 
-- URL: https://www.brixel.be/posts/'c64-recap-and-ram-replacement'/
-- Gepubliceerd: '2019-11-02T18:06:45'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Herstellen van een defecte homecomputer uit 1984 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te '
+- URL: https://www.brixel.be/posts/c64-recap-and-ram-replacement/
+- Gepubliceerd: 2019-11-02T18:06:45
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Herstellen van een defecte homecomputer uit 1984 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Condensatoren hebben de neiging om na een aantal jaren uit te drogen en hun electrische eigenschappen te 
 
 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Herstellen van een defecte homecomputer uit 1984
 
@@ -520,13 +519,13 @@ Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets
 💡 Inzicht krijgen in oude computer architectuur  
 ⚡️ Desolderen en solderen.
 
-## 'Quiz knoppen'
+## Quiz knoppen
 
-- URL: https://www.brixel.be/posts/'quiz-knoppen'/
-- Gepubliceerd: '2019-11-02T17:56:43'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een reeks knoppen die gebruikt kunnen worden bij een quiz. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing.'
+- URL: https://www.brixel.be/posts/quiz-knoppen/
+- Gepubliceerd: 2019-11-02T17:56:43
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een reeks knoppen die gebruikt kunnen worden bij een quiz. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Een aantal aangekochte drukknoppen worden gebruikt in combinatie met een 3D geprinte behuizing.
 
 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Een reeks knoppen die gebruikt kunnen worden bij een quiz.
 
@@ -540,13 +539,13 @@ Het vervangen van defect geheugen door werkend, en tegelijk plaatsen van sockets
 ⚡️ Solderen  
 🖥 Arduino programmeren
 
-## 'Buster Sword'
+## Buster Sword
 
-- URL: https://www.brixel.be/posts/'buster-sword'/
-- Gepubliceerd: '2019-11-02T17:47:36'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe'
+- URL: https://www.brixel.be/posts/buster-sword/
+- Gepubliceerd: 2019-11-02T17:47:36
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: Het zwaard is gemaakt van goedkope materialen makkelijk te verkrijgen in de doe
 
 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Replica van een fictief zwaard uit Final Fantasy VII gemaakt voor cosplay.
 
@@ -563,13 +562,13 @@ Het zwaard moest ook tegen een stootje kunnen en niet te snel beschadigd geraken
 🛠 Materiaalkennis  
 🎨 Esthetische effecten door met kleuren, natte en droge verflagen te werken etc.
 
-## 'uDMX Blinkenleds'
+## uDMX Blinkenleds
 
-- URL: https://www.brixel.be/posts/'udmx-blinkenleds'/
-- Gepubliceerd: '2019-11-02T17:04:13'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Vandaag in de spotlight: 𝐮𝐃𝐌𝐗 𝐁𝐥𝐢𝐧𝐤𝐞𝐧𝐋𝐞𝐝𝐬 💡 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: 10 Lampionnetjes met RGB Leds voor sfeerverlichting. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De lampionnetjes zijn met een central con'
+- URL: https://www.brixel.be/posts/udmx-blinkenleds/
+- Gepubliceerd: 2019-11-02T17:04:13
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Vandaag in de spotlight: 𝐮𝐃𝐌𝐗 𝐁𝐥𝐢𝐧𝐤𝐞𝐧𝐋𝐞𝐝𝐬 💡 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: 10 Lampionnetjes met RGB Leds voor sfeerverlichting. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭: De lampionnetjes zijn met een central con
 
 Vandaag in de spotlight: 𝐮𝐃𝐌𝐗 𝐁𝐥𝐢𝐧𝐤𝐞𝐧𝐋𝐞𝐝𝐬 💡
 
@@ -593,13 +592,13 @@ Door deze oplossing is er geen dure proprietaire software nodig om lichteffecten
 🖥 Python code (uDMX)  
 🖥 Linux omgeving (OLA)
 
-## 'Android Game Cheater'
+## Android Game Cheater
 
-- URL: https://www.brixel.be/posts/'android-game-cheater'/
-- Gepubliceerd: '2019-11-02T16:53:55'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐀𝐧𝐝𝐫𝐨𝐢𝐝 𝐆𝐚𝐦𝐞 𝐂𝐡𝐞𝐚𝐭𝐞𝐫 👾🥇 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij &#8220;cl'
+- URL: https://www.brixel.be/posts/android-game-cheater/
+- Gepubliceerd: 2019-11-02T16:53:55
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐀𝐧𝐝𝐫𝐨𝐢𝐝 𝐆𝐚𝐦𝐞 𝐂𝐡𝐞𝐚𝐭𝐞𝐫 👾🥇 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Toestel dat aan een android telefoon gekoppeld kan worden om het tappen of swipen te automatiseren om vals te kunne spelen bij &#8220;cl
 
 𝐀𝐧𝐝𝐫𝐨𝐢𝐝 𝐆𝐚𝐦𝐞 𝐂𝐡𝐞𝐚𝐭𝐞𝐫 👾🥇
 
@@ -620,13 +619,13 @@ We hebben zeer veel plezier gehad in het uitzoeken van mogelijke functionaliteit
 🖥 Code voor arduino  
 ⚡️ Solderen en elektronica
 
-## '64pi Breadbin'
+## 64pi Breadbin
 
-- URL: https://www.brixel.be/posts/'64pibreadbin'/
-- Gepubliceerd: '2019-11-02T16:38:49'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 Vandaag in de spotlight: 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 📺🕹️ 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Functionerende Raspberry pi In een oude C64 &#8220;Breadbin&#8221; computer, met alle aansluitingen'
+- URL: https://www.brixel.be/posts/64pibreadbin/
+- Gepubliceerd: 2019-11-02T16:38:49
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 Vandaag in de spotlight: 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧 📺🕹️ 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Functionerende Raspberry pi In een oude C64 &#8220;Breadbin&#8221; computer, met alle aansluitingen
 
 ### 𝟔𝟒𝐩𝐢𝐁𝐫𝐞𝐚𝐝𝐛𝐢𝐧
 
@@ -647,13 +646,13 @@ Vele van deze nu 35 jaar oude computers hebben falende hardware, maar kunne door
 🗜 3D Printing  
 🖥 Linux als besturingssysteem voor de Rasberry Pi
 
-## 'Gehaakte pannenlappen'
+## Gehaakte pannenlappen
 
-- URL: https://www.brixel.be/posts/'gehaakte-pannenlappen'/
-- Gepubliceerd: '2019-11-02T16:06:16'
-- Auteur: 'admin'
-- Categorieën: ['haken', 'projects']
-- Samenvatting: 'Vandaag in de spotlight: 𝐆𝐞𝐡𝐚𝐚𝐤𝐭𝐞 𝐩𝐚𝐧𝐧𝐞𝐧𝐥𝐚𝐩𝐩𝐞𝐧 🧶 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt'
+- URL: https://www.brixel.be/posts/gehaakte-pannenlappen/
+- Gepubliceerd: 2019-11-02T16:06:16
+- Auteur: admin
+- Categorieën: ["haken","projects"]
+- Samenvatting: Vandaag in de spotlight: 𝐆𝐞𝐡𝐚𝐚𝐤𝐭𝐞 𝐩𝐚𝐧𝐧𝐞𝐧𝐥𝐚𝐩𝐩𝐞𝐧 🧶 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭: Kerstcadeaus kunnen ook praktisch en handgemaakt zijn. Een familielid had nood aan extra pannenlappen, je hebt
 
 Vandaag in de spotlight: 𝐆𝐞𝐡𝐚𝐚𝐤𝐭𝐞 𝐩𝐚𝐧𝐧𝐞𝐧𝐥𝐚𝐩𝐩𝐞𝐧 🧶
 
@@ -679,13 +678,13 @@ Rij 2: 1 keerlosse, X \* vaste (In achterste lus vorige rij + tweede lus van opz
 Rij 3 – … : 1 keerlosse, X \* vaste (In achterste lus vorige rij + voorste lus rij daarvoor)  
 Eind: 1 keerlosse, X \* halve vaste (In achterste lus vorige rij + voorste lus rij daarvoor)
 
-## 'Dungeon Tiles'
+## Dungeon Tiles
 
-- URL: https://www.brixel.be/posts/'dungeon-tiles'/
-- Gepubliceerd: '2019-11-02T16:00:47'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen en waar we mee bezig zijn gaan we regelmatig een van onze projecten in de spotlight zetten. We leggen uit wat het is, hoe het werkt, waarom '
+- URL: https://www.brixel.be/posts/dungeon-tiles/
+- Gepubliceerd: 2019-11-02T16:00:47
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen en waar we mee bezig zijn gaan we regelmatig een van onze projecten in de spotlight zetten. We leggen uit wat het is, hoe het werkt, waarom 
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen en waar we mee bezig zijn gaan we regelmatig een van onze projecten in de spotlight zetten. We leggen uit wat het is, hoe het werkt, waarom we het doen en wat we er uit leren om dit te maken.
 
@@ -709,13 +708,13 @@ Door ze zelf te maken heb je plezier aan het proces van het maken en veel meer c
 🔪 PU Isolatie bewerken, snijden, krassen, busten.  
 🎨 verftechnieken zoals washing en dry brushing.
 
-## 'Pixel Portal'
+## Pixel Portal
 
-- URL: https://www.brixel.be/posts/'pixel-portal'/
-- Gepubliceerd: '2019-10-31T15:30:03'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Pixel Portal 🎮🔴🔵 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevi'
+- URL: https://www.brixel.be/posts/pixel-portal/
+- Gepubliceerd: 2019-10-31T15:30:03
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Pixel Portal 🎮🔴🔵 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Kevi
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -739,25 +738,25 @@ Downloaden kan via [https://github.com/kefcom/PixelPortal](https://web.archive.o
 💻 programmeren (Visual Basic for Applications)  
 💻 Microsoft Excel rekenblad gebruiken
 
-## 'Opendeurdag 2019'
+## Opendeurdag 2019
 
-- URL: https://www.brixel.be/posts/'opendeurdag-2019'/
-- Gepubliceerd: '2019-09-17T08:15:47'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Op 7 September hielden we onze jaarlijkse opendeurdag. Naast een gezellige barbecue werden er onze projecten getoond en rondleidingen gegeven. Als afsluiter was er een quiz. Hier enkele sfeerbeelden:'
+- URL: https://www.brixel.be/posts/opendeurdag-2019/
+- Gepubliceerd: 2019-09-17T08:15:47
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Op 7 September hielden we onze jaarlijkse opendeurdag. Naast een gezellige barbecue werden er onze projecten getoond en rondleidingen gegeven. Als afsluiter was er een quiz. Hier enkele sfeerbeelden:
 
 Op 7 September hielden we onze jaarlijkse opendeurdag. Naast een gezellige barbecue werden er onze projecten getoond en rondleidingen gegeven. Als afsluiter was er een quiz.
 
 Hier enkele sfeerbeelden:
 
-## 'ESP32 Apparatenteller'
+## ESP32 Apparatenteller
 
-- URL: https://www.brixel.be/posts/'esp32-apparatenteller'/
-- Gepubliceerd: '2019-07-25T09:21:18'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Apparatenteller 📱 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Alex '
+- URL: https://www.brixel.be/posts/esp32-apparatenteller/
+- Gepubliceerd: 2019-07-25T09:21:18
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: Apparatenteller 📱 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝𝐨𝐨𝐫: Alex 
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -775,13 +774,13 @@ Vandaag in de spotlight: Apparatenteller 📱
 ⚡️ Elektronica (display aansturen, batterij, voeding,…)  
 💻 programmeren (scannen van devices, aansturen van display,…)
 
-## 'Revenge arcadekast'
+## Revenge arcadekast
 
-- URL: https://www.brixel.be/posts/'revenge-arcadekast'/
-- Gepubliceerd: '2019-07-25T08:47:14'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 🎮 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝\ud835
+- URL: https://www.brixel.be/posts/revenge-arcadekast/
+- Gepubliceerd: 2019-07-25T08:47:14
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten. Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 🎮 𝐆𝐞𝐦𝐚𝐚𝐤𝐭 𝐝�
 
 Om een beetje duidelijkheid te scheppen in wat we zoal doen gaan we regelmatig een van onze projecten in de spotlight zetten.
 
@@ -800,25 +799,25 @@ Vandaag in de spotlight: 𝐑𝐞𝐯𝐞𝐧𝐠𝐞 𝐚𝐫𝐜𝐚𝐝𝐞 �
 💻 Computer hardware en interfacing  
 ⚡ Basis elektronica
 
-## 'Custom PS4 controller'
+## Custom PS4 controller
 
-- URL: https://www.brixel.be/posts/'custom-ps4-controller-2'/
-- Gepubliceerd: '2019-07-23T12:52:05'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Voor Maxime -die een motorische beperking heeft- maakte we een aangepaste ps4 controller zodat hij ook Playstation spelletjes kon spelen. Het hele traject van de ontwikkeling kan je hier volgen.'
+- URL: https://www.brixel.be/posts/custom-ps4-controller-2/
+- Gepubliceerd: 2019-07-23T12:52:05
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Voor Maxime -die een motorische beperking heeft- maakte we een aangepaste ps4 controller zodat hij ook Playstation spelletjes kon spelen. Het hele traject van de ontwikkeling kan je hier volgen.
 
 Voor Maxime -die een motorische beperking heeft- maakte we een aangepaste ps4 controller zodat hij ook Playstation spelletjes kon spelen.
 
 Het hele traject van de ontwikkeling kan je [hier](/ps4-controller-blog/) volgen.
 
-## 'Custom PS4 controller project afgelopen.'
+## Custom PS4 controller project afgelopen.
 
-- URL: https://www.brixel.be/posts/'custom-ps4-controller-project-afgelopen'/
-- Gepubliceerd: '2019-07-23T12:39:35'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen. Een overzicht van alle afgelopen updates in'
+- URL: https://www.brixel.be/posts/custom-ps4-controller-project-afgelopen/
+- Gepubliceerd: 2019-07-23T12:39:35
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen. Een overzicht van alle afgelopen updates in
 
 Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen.
 
@@ -832,13 +831,13 @@ Bedankt aan iedereen die het project heeft gevolgd, en speciale dank aan volgend
 
 \- **Alex Goris** voor het helpen met algemeen design en het maken van een prototype breadboard.
 
-## 'bestaande controller aanpassen update 23/07/2019'
+## bestaande controller aanpassen update 23/07/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-23-07-2019'/
-- Gepubliceerd: '2019-07-23T12:29:54'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 23/07/2019 Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen. Bedankt aan iedereen '
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-23-07-2019/
+- Gepubliceerd: 2019-07-23T12:29:54
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 23/07/2019 Het PS4 controller project is afgelopen. Na nog een laatste testfase is alles werkend bevonden en kan Maxime toch iets makkelijker op de Playstation spelen. Bedankt aan iedereen 
 
 ---
 
@@ -860,13 +859,13 @@ Voor mensen die zelf aan de slag willen om een custom ps4 controller te maken: u
 
 Je kan er meer informatie over vinden op [www.ps4adaptive.be](http://www.ps4adaptive.be)
 
-## 'bestaande controller aanpassen update 22/05/2019'
+## bestaande controller aanpassen update 22/05/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-22-05-2019'/
-- Gepubliceerd: '2019-05-22T07:22:48'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 22/05/2019 Het is hier alweer een tijdje stil en dat heeft te maken dat het project stilaan ten einde loopt. Na een testperiode bleek dat de batterij niet meer wou opladen. We hebben dan be'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-22-05-2019/
+- Gepubliceerd: 2019-05-22T07:22:48
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 22/05/2019 Het is hier alweer een tijdje stil en dat heeft te maken dat het project stilaan ten einde loopt. Na een testperiode bleek dat de batterij niet meer wou opladen. We hebben dan be
 
 ---
 
@@ -886,13 +885,13 @@ Helaas geen foto's of filmpjes deze keer, de frustratie was te groot tijdens het
 
 Maar dat is allemaal achter de rug nu. Het bord is weer klaar voor de volgende testfase, wie weet is het wel de laatste :).
 
-## 'Soft Circuits workshop'
+## Soft Circuits workshop
 
-- URL: https://www.brixel.be/posts/'soft-circuits-workshop'/
-- Gepubliceerd: '2019-05-13T07:06:04'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Op de makerfaire gaf dorien een workshop soft circuits. De handleiding van deze workshop kan je hier downloaden: Workshop soft circuits v2 Meer info over soft circuits kan je vinden op de projectpagin'
+- URL: https://www.brixel.be/posts/soft-circuits-workshop/
+- Gepubliceerd: 2019-05-13T07:06:04
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Op de makerfaire gaf dorien een workshop soft circuits. De handleiding van deze workshop kan je hier downloaden: Workshop soft circuits v2 Meer info over soft circuits kan je vinden op de projectpagin
 
 Op de makerfaire gaf dorien een workshop soft circuits.
 
@@ -900,13 +899,13 @@ De handleiding van deze workshop kan je hier downloaden: [Workshop soft circuits
 
 Meer info over soft circuits kan je vinden op [de projectpagina](/posts/soft-circuits/)
 
-## 'Soft Circuits'
+## Soft Circuits
 
-- URL: https://www.brixel.be/posts/'soft-circuits'/
-- Gepubliceerd: '2019-05-13T06:59:58'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Soft circuits en de workshop soft circuits Gemaakt door: Dorien &nbsp; Wat is het: Dit is een projectje dat borduren combineert met ledlampjes. Dit levert een decoratief geheel. Van hieruit kan je led'
+- URL: https://www.brixel.be/posts/soft-circuits/
+- Gepubliceerd: 2019-05-13T06:59:58
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Soft circuits en de workshop soft circuits Gemaakt door: Dorien &nbsp; Wat is het: Dit is een projectje dat borduren combineert met ledlampjes. Dit levert een decoratief geheel. Van hieruit kan je led
 
 # Soft circuits en de workshop soft circuits
 
@@ -950,13 +949,13 @@ Naalden: [https://nl.aliexpress.com/item/100-PCS-Staart-Borduurwerk-Stof-Kruisst
 
 Zelf proberen? probeer deze handleiding: [Workshop soft circuits v2](https://web.archive.org/web/20231201105240//wp-content/uploads/2019/05/Workshop-soft-circuits-v2.pdf)
 
-## 'bestaande controller aanpassen update 17/04/2019'
+## bestaande controller aanpassen update 17/04/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-17-04-2019'/
-- Gepubliceerd: '2019-04-17T16:50:30'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 17/04/2019 Na het testen van prototype 1 hebben we een paar wijzigingen doorgevoerd aan het design. Zo werd de rechter joystick (die de linkse joystick op de playstation bedient) hoger gema'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-17-04-2019/
+- Gepubliceerd: 2019-04-17T16:50:30
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 17/04/2019 Na het testen van prototype 1 hebben we een paar wijzigingen doorgevoerd aan het design. Zo werd de rechter joystick (die de linkse joystick op de playstation bedient) hoger gema
 
 ---
 
@@ -974,13 +973,13 @@ Alles werkt zo goed dat ik tijdens een test zelfs 14-1 scoorde tegen een bot op 
 
 We zijn klaar voor test #2!
 
-## 'Makerfaire Gent'
+## Makerfaire Gent
 
-- URL: https://www.brixel.be/posts/'makerfaire-gent'/
-- Gepubliceerd: '2019-04-10T17:09:22'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Brixel zal een stand uitbaten op de makerfaire in Gent op 3,4 en 5 mei 2019. Kom ons bezoeken voor een babbel, een spelletje Barcode Hunt of kom gewoon eens kijken naar onze projecten 🙂 We geven ook '
+- URL: https://www.brixel.be/posts/makerfaire-gent/
+- Gepubliceerd: 2019-04-10T17:09:22
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Brixel zal een stand uitbaten op de makerfaire in Gent op 3,4 en 5 mei 2019. Kom ons bezoeken voor een babbel, een spelletje Barcode Hunt of kom gewoon eens kijken naar onze projecten 🙂 We geven ook 
 
 Brixel zal een stand uitbaten op de [makerfaire in Gent](https://www.makerfairegent.be/) op 3,4 en 5 mei 2019.
 
@@ -990,13 +989,13 @@ We geven ook een workshop soft circuits waar je kan leren borduren! ?
 
 Bekijk hier de flyer voor de makerfaire:
 
-## 'bestaande controller aanpassen update 08/04/2019-2'
+## bestaande controller aanpassen update 08/04/2019-2
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-08-04-2019-2'/
-- Gepubliceerd: '2019-04-08T18:12:37'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 08/04/2019 Nu we klaar zijn om het prototype te testen heb ik er wat foto&#8217;s van gemaakt. Er zal nog veel aan veranderen, maar het is al een goed begin! &nbsp;'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-08-04-2019-2/
+- Gepubliceerd: 2019-04-08T18:12:37
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 08/04/2019 Nu we klaar zijn om het prototype te testen heb ik er wat foto&#8217;s van gemaakt. Er zal nog veel aan veranderen, maar het is al een goed begin! &nbsp;
 
 ---
 
@@ -1008,13 +1007,13 @@ Nu we klaar zijn om het prototype te testen heb ik er wat foto's van gemaakt.
 
 Er zal nog veel aan veranderen, maar het is al een goed begin!
 
-## 'bestaande controller aanpassen update 07/04/2019'
+## bestaande controller aanpassen update 07/04/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-08-04-2019'/
-- Gepubliceerd: '2019-04-08T12:13:40'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 07/04/2019 Dit week-end bezig geweest met het ontwerpen en printen van een houder voor het pinouts bordje en 2 thumbstick raisers. Van die laatste heb ik een aantal versies geprint, later o'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-08-04-2019/
+- Gepubliceerd: 2019-04-08T12:13:40
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 07/04/2019 Dit week-end bezig geweest met het ontwerpen en printen van een houder voor het pinouts bordje en 2 thumbstick raisers. Van die laatste heb ik een aantal versies geprint, later o
 
 ---
 
@@ -1032,13 +1031,13 @@ Video van sommige van de prints:
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/E7Ze-Wc9CL4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-## 'bestaande controller aanpassen update 04/04/2019'
+## bestaande controller aanpassen update 04/04/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-04-04-2019'/
-- Gepubliceerd: '2019-04-04T08:24:37'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 04/04/2019 Zo. een avondje door gewerkt om een nieuw bord en nieuwe kabels te maken. Het nieuwe bord bevat een andere flex en schijnt wel goed te werken! Hieronder een timelapse van de werk'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-04-04-2019/
+- Gepubliceerd: 2019-04-04T08:24:37
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 04/04/2019 Zo. een avondje door gewerkt om een nieuw bord en nieuwe kabels te maken. Het nieuwe bord bevat een andere flex en schijnt wel goed te werken! Hieronder een timelapse van de werk
 
 ---
 
@@ -1054,13 +1053,13 @@ Hieronder een timelapse van de werken en op het einde misschien wel een verassin
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/9f7kAGix7X8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-## 'bestaande controller aanpassen update 03/04/2019'
+## bestaande controller aanpassen update 03/04/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-03-04-2019'/
-- Gepubliceerd: '2019-04-03T12:46:45'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 03/04/2019 Zo dichtbij, en toch nog zo ver&#8230; de planning om gisteren een werkend prototype te hebben is mislukt 🙁 Het lijkt erop dat de flex kabel intern ergens een slecht contact maa'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-03-04-2019/
+- Gepubliceerd: 2019-04-03T12:46:45
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 03/04/2019 Zo dichtbij, en toch nog zo ver&#8230; de planning om gisteren een werkend prototype te hebben is mislukt 🙁 Het lijkt erop dat de flex kabel intern ergens een slecht contact maa
 
 ---
 
@@ -1078,13 +1077,13 @@ Hier een filmpje van het afwerken en troubleshooten van het prototype gisteravon
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/GJjzI5u0wY8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-## 'bestaande controller aanpassen update 27/03/2019'
+## bestaande controller aanpassen update 27/03/2019
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-27-03-2019'/
-- Gepubliceerd: '2019-03-27T07:51:43'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 27/03/2019 Er is geen werkend prototype uitgekomen, maar we zijn op de goede weg! Gisteren zijn we er in geslaagd om: &#8212; Het bord aan te sluiten zonder dat het in de controllerbehuizin'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-27-03-2019/
+- Gepubliceerd: 2019-03-27T07:51:43
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 27/03/2019 Er is geen werkend prototype uitgekomen, maar we zijn op de goede weg! Gisteren zijn we er in geslaagd om: &#8212; Het bord aan te sluiten zonder dat het in de controllerbehuizin
 
 ---
 
@@ -1122,13 +1121,13 @@ Video van eerste test (1 iemand om te sturen, 1 iemand om de juiste pinnetjes ko
 
 Foto's van de vooruitgang gisteren:
 
-## 'bestaande controller aanpassen update'
+## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-4'/
-- Gepubliceerd: '2019-03-20T20:49:48'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 20/03/2019 Dinsdag 26/03 gaan we in de makerspace de hele dag werken aan de behuizing en het optimaliseren van de 3D printjes om de knoppen te houden. Hopelijk komt er een werkend prototype'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-4/
+- Gepubliceerd: 2019-03-20T20:49:48
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 20/03/2019 Dinsdag 26/03 gaan we in de makerspace de hele dag werken aan de behuizing en het optimaliseren van de 3D printjes om de knoppen te houden. Hopelijk komt er een werkend prototype
 
 ---
 
@@ -1138,13 +1137,13 @@ Update van 20/03/2019
 
 Dinsdag 26/03 gaan we in de makerspace de hele dag werken aan de behuizing en het optimaliseren van de 3D printjes om de knoppen te houden. Hopelijk komt er een werkend prototype uit!
 
-## 'bestaande controller aanpassen update'
+## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-3'/
-- Gepubliceerd: '2019-03-13T10:09:58'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 13/03/2019 Kleine update: gisteren zijn we erin geslaagd om de joysticks van het bord te solderen. Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe bord, en d'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-3/
+- Gepubliceerd: 2019-03-13T10:09:58
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 13/03/2019 Kleine update: gisteren zijn we erin geslaagd om de joysticks van het bord te solderen. Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe bord, en d
 
 ---
 
@@ -1156,13 +1155,13 @@ Kleine update: gisteren zijn we erin geslaagd om de joysticks van het bord te so
 
 Hopelijk kunnen we snel een 3D model maken om deze vast te zetten in het nieuwe bord, en dan kunnen we beginnen tekenen en prototypen aan het bord zelf.
 
-## 'Geocache online'
+## Geocache online
 
-- URL: https://www.brixel.be/posts/'geocache-online'/
-- Gepubliceerd: '2019-03-13T10:05:41'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Sinds vandaag hebben we een geocache aan het gebouw. De eerste bezoekers hebben &#8216;m al gevonden. Kom je hem ook zoeken? We leggen er regelmatig kleine goodies in om mee te nemen! https://www.geoc'
+- URL: https://www.brixel.be/posts/geocache-online/
+- Gepubliceerd: 2019-03-13T10:05:41
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Sinds vandaag hebben we een geocache aan het gebouw. De eerste bezoekers hebben &#8216;m al gevonden. Kom je hem ook zoeken? We leggen er regelmatig kleine goodies in om mee te nemen! https://www.geoc
 
 Sinds vandaag hebben we een geocache aan het gebouw.
 
@@ -1172,13 +1171,13 @@ Kom je hem ook zoeken? We leggen er regelmatig kleine goodies in om mee te nemen
 
 [https://www.geocaching.com/geocache/GC7Y7P3](https://www.geocaching.com/geocache/GC7Y7P3)
 
-## 'bestaande controller aanpassen update'
+## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update-2'/
-- Gepubliceerd: '2019-03-04T15:43:55'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 04/03/2019 bestaande controller aanpassen update Het had de simpelste optie moeten zijn, maar simpel is het allesbehalve. Vandaag bezig geweest met het proberen klemmen van de flex printjes'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update-2/
+- Gepubliceerd: 2019-03-04T15:43:55
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 04/03/2019 bestaande controller aanpassen update Het had de simpelste optie moeten zijn, maar simpel is het allesbehalve. Vandaag bezig geweest met het proberen klemmen van de flex printjes
 
 ---
 
@@ -1202,13 +1201,13 @@ Na 13 test versies heb ik een versie gemaakt die vrij stabiel werkt, maar de kno
 
 [![](/wp-content/uploads/2019/03/IMG_20190304_161453-1024x768.jpg)](/wp-content/uploads/2019/03/IMG_20190304_161453.jpg)
 
-## 'bestaande controller aanpassen update'
+## bestaande controller aanpassen update
 
-- URL: https://www.brixel.be/posts/'bestaande-controller-aanpassen-update'/
-- Gepubliceerd: '2019-02-19T12:33:18'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 19/02/2019 bestaande controller aanpassen update Het is momenteel wachten op onderdelen uit china, maar er is een klein beetje vooruitgang geboekt met het aanpassen van een bestaande contro'
+- URL: https://www.brixel.be/posts/bestaande-controller-aanpassen-update/
+- Gepubliceerd: 2019-02-19T12:33:18
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 19/02/2019 bestaande controller aanpassen update Het is momenteel wachten op onderdelen uit china, maar er is een klein beetje vooruitgang geboekt met het aanpassen van een bestaande contro
 
 ---
 
@@ -1224,13 +1223,13 @@ We zijn er in geslaagd om alle verbindingen voor de knopjes naar buiten te breng
 
 Het lijkt erop dat dit de beste oplossing gaat worden en we hopen er snel mee verder te kunnen gaan.
 
-## 'gimx update #4'
+## gimx update #4
 
-- URL: https://www.brixel.be/posts/'gimx-update-4'/
-- Gepubliceerd: '2019-02-04T14:47:54'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 04/02/2019 Gimx update #4 Na lang prutsen eindelijk een arduino leonardo kunnen programmeren om als joystick te dienen. Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten '
+- URL: https://www.brixel.be/posts/gimx-update-4/
+- Gepubliceerd: 2019-02-04T14:47:54
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 04/02/2019 Gimx update #4 Na lang prutsen eindelijk een arduino leonardo kunnen programmeren om als joystick te dienen. Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten 
 
 ---
 
@@ -1244,13 +1243,13 @@ Na lang prutsen eindelijk een arduino leonardo kunnen programmeren om als joysti
 
 Waarom is dit belangrijk? de arduino gaat met de raspberry pi praten om de status van de joysticks en knoppen door te geven (en dan verder naar de ps4), en dankzij een usb-switch zal het ook mogelijk zijn om het hele bord ook op de PC te gebruiken voor games te spelen! 🙂
 
-## 'Inktvisjes voor couveuse kindjes'
+## Inktvisjes voor couveuse kindjes
 
-- URL: https://www.brixel.be/posts/'inktvisjes-voor-couveuse-kindjes'/
-- Gepubliceerd: '2019-01-31T08:44:42'
-- Auteur: 'admin'
-- Categorieën: ['haken', 'projects']
-- Samenvatting: 'Gemaakt door: Dorien 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble'
+- URL: https://www.brixel.be/posts/inktvisjes-voor-couveuse-kindjes/
+- Gepubliceerd: 2019-01-31T08:44:42
+- Auteur: admin
+- Categorieën: ["haken","projects"]
+- Samenvatting: Gemaakt door: Dorien 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? In januari 2013 haakte een Deense vrouw een inktvisje voor een veel te vroeg geboren kindje. Dit inktvisje werd bij het kindje in de couveuse gelegd en het ble
 
 Gemaakt door: Dorien
 
@@ -1286,13 +1285,13 @@ Ook was dit een goed project om eens spiraal te haken met 2 verschillende draden
 [https://www.facebook.com/inktvisjes/?ref=br\_rs](https://web.archive.org/web/20231130010017/https://www.facebook.com/inktvisjes/?ref=br_rs)  
 [https://www.facebook.com/groups/inktvisjesvoorcouveusekindjeshaken/](https://web.archive.org/web/20231130010017/https://www.facebook.com/groups/inktvisjesvoorcouveusekindjeshaken/)
 
-## 'gimx update #3'
+## gimx update #3
 
-- URL: https://www.brixel.be/posts/'gimx-update-3'/
-- Gepubliceerd: '2019-01-25T21:58:44'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 25/01/2019 Gimx update #3 Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂 &nbsp;'
+- URL: https://www.brixel.be/posts/gimx-update-3/
+- Gepubliceerd: 2019-01-25T21:58:44
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 25/01/2019 Gimx update #3 Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂 &nbsp;
 
 ---
 
@@ -1306,13 +1305,13 @@ Vandaag toch de bluetooth via de raspberry pi aan de praat gekregen 🙂
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/rzKwPJTDg8U" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-## 'Gimx update #2'
+## Gimx update #2
 
-- URL: https://www.brixel.be/posts/'gimx-update-2'/
-- Gepubliceerd: '2019-01-24T22:04:15'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 24/01/2019 Gimx update #2 weer een avondje aan de gimx setup gewerkt. de usb-hub en arduino pro micro zijn toegekomen. dus de adapterkabel is een stuk kleiner geworden! 🙂 Helaas is de blue'
+- URL: https://www.brixel.be/posts/gimx-update-2/
+- Gepubliceerd: 2019-01-24T22:04:15
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 24/01/2019 Gimx update #2 weer een avondje aan de gimx setup gewerkt. de usb-hub en arduino pro micro zijn toegekomen. dus de adapterkabel is een stuk kleiner geworden! 🙂 Helaas is de blue
 
 ---
 
@@ -1328,13 +1327,13 @@ Helaas is de bluetooth dongle niet geschikt om verbinding te maken 🙁 daar zul
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/J4xIt0Z7Nh0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-## 'Optie 2 voortgang'
+## Optie 2 voortgang
 
-- URL: https://www.brixel.be/posts/'optie-2-voortgang'/
-- Gepubliceerd: '2019-01-22T13:55:49'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 22/01/2019 Er is een klein beetje voortgang in het GIMX project. De raspberry pi en bluetooth dongle zijn aangekomen. Dit zijn de twee belangrijkste onderdelen in dit project. De raspberry '
+- URL: https://www.brixel.be/posts/optie-2-voortgang/
+- Gepubliceerd: 2019-01-22T13:55:49
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 22/01/2019 Er is een klein beetje voortgang in het GIMX project. De raspberry pi en bluetooth dongle zijn aangekomen. Dit zijn de twee belangrijkste onderdelen in dit project. De raspberry 
 
 ---
 
@@ -1358,25 +1357,25 @@ We hebben een eerste test met succes gedaan, en hebben er een filmpje van gemaak
 
 <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Rk2GohHrE_4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
 
-## 'Custom PS4 controller'
+## Custom PS4 controller
 
-- URL: https://www.brixel.be/posts/'custom-ps4-controller'/
-- Gepubliceerd: '2019-01-22T13:48:41'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Voor maxime gaan we proberen een op maat gemaakte ps4 controller te maken. Gezien de playstation niet graag heeft dat er iets anders aan komt te hangen buiten een officiele controller zullen we creati'
+- URL: https://www.brixel.be/posts/custom-ps4-controller/
+- Gepubliceerd: 2019-01-22T13:48:41
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Voor maxime gaan we proberen een op maat gemaakte ps4 controller te maken. Gezien de playstation niet graag heeft dat er iets anders aan komt te hangen buiten een officiele controller zullen we creati
 
 Voor maxime gaan we proberen een op maat gemaakte ps4 controller te maken. Gezien de playstation niet graag heeft dat er iets anders aan komt te hangen buiten een officiele controller zullen we creatief moeten zijn in het verzinnen van een oplossing.
 
 Het verloop van dit project kan je volgen op [deze pagina](/ps4-controller-blog/)
 
-## 'Eerste overzicht'
+## Eerste overzicht
 
-- URL: https://www.brixel.be/posts/'eerste-overzicht'/
-- Gepubliceerd: '2019-01-16T09:02:46'
-- Auteur: 'admin'
-- Categorieën: ['ps4controller']
-- Samenvatting: 'Update van 16/01/2019 Allright, &nbsp; Op dit moment zijn er 2 dingen die we willen proberen om een aangepaste ps4 controller te maken, geen van beide zijn 100% zeker, maar lijken haalbaar te zijn. We'
+- URL: https://www.brixel.be/posts/eerste-overzicht/
+- Gepubliceerd: 2019-01-16T09:02:46
+- Auteur: admin
+- Categorieën: ["ps4controller"]
+- Samenvatting: Update van 16/01/2019 Allright, &nbsp; Op dit moment zijn er 2 dingen die we willen proberen om een aangepaste ps4 controller te maken, geen van beide zijn 100% zeker, maar lijken haalbaar te zijn. We
 
 ---
 
@@ -1421,13 +1420,13 @@ De arduino doet zich voor op de raspberry pi als een game controller, en de rasp
 
 Ook hier zijn er nog wat onderdelen onderweg uit china, maar die zijn al een tijdje eerder besteld dus dit zal iets sneller voortgang maken dan de eerste optie.
 
-## 'Secret santa 2018'
+## Secret santa 2018
 
-- URL: https://www.brixel.be/posts/'secret-santa-2018'/
-- Gepubliceerd: '2019-01-07T09:00:22'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Voor het secret santa event van facebook groep &#8216;make in belgium&#8217; maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D'
+- URL: https://www.brixel.be/posts/secret-santa-2018/
+- Gepubliceerd: 2019-01-07T09:00:22
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Voor het secret santa event van facebook groep &#8216;make in belgium&#8217; maakte we een kerstkadotje voor een willekeurig geselecteerd persoon uit de groep. Onze gelukkige was D
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1463,13 +1462,13 @@ solderen van de ledstrips
 
 solderen van een voeding (voor de ledstrips)
 
-## 'Aangepaste computermuis van Tom'
+## Aangepaste computermuis van Tom
 
-- URL: https://www.brixel.be/posts/'muis-tom'/
-- Gepubliceerd: '2018-12-16T20:04:11'
-- Auteur: 'admin'
-- Categorieën: ['berichten', 'projects']
-- Samenvatting: 'Dankzij het canvas programma Team Scheire vond Tom zijn weg naar Brixel voor een nijpend probleem: Zijn speciaal aangepaste muis zou beter geschikt zijn mits een aanpassing. Ze begon ook tekenen van s'
+- URL: https://www.brixel.be/posts/muis-tom/
+- Gepubliceerd: 2018-12-16T20:04:11
+- Auteur: admin
+- Categorieën: ["berichten","projects"]
+- Samenvatting: Dankzij het canvas programma Team Scheire vond Tom zijn weg naar Brixel voor een nijpend probleem: Zijn speciaal aangepaste muis zou beter geschikt zijn mits een aanpassing. Ze begon ook tekenen van s
 
 Dankzij het canvas programma [Team Scheire](https://web.archive.org/web/20231130015225/https://www.canvas.be/team-scheire) vond [Tom](https://web.archive.org/web/20231130015225/https://www.canvas.be/team-scheire/tom) zijn weg naar Brixel voor een nijpend probleem: Zijn speciaal aangepaste muis zou beter geschikt zijn mits een aanpassing. Ze begon ook tekenen van sleet te vertonen, en had een dringende onderhoudsbeurt nodig
 
@@ -1511,13 +1510,13 @@ Ook de muismat was behoorlijk versleten en aan vervanging toe. Hiervoor namen we
 
 ![](/media/shared/DSC_0709-Large-1024x683.jpg)
 
-## 'Secret Santa'
+## Secret Santa
 
-- URL: https://www.brixel.be/posts/'secret-santa'/
-- Gepubliceerd: '2018-12-03T22:17:01'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Dit jaar doet brixel mee met het secret santa event van de Facebook groep &#8216;make in belgium&#8217;. Het concept is simpel, alle namen van de deelnemers worden samen gevoegd, en er word geloot wie'
+- URL: https://www.brixel.be/posts/secret-santa/
+- Gepubliceerd: 2018-12-03T22:17:01
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Dit jaar doet brixel mee met het secret santa event van de Facebook groep &#8216;make in belgium&#8217;. Het concept is simpel, alle namen van de deelnemers worden samen gevoegd, en er word geloot wie
 
 Dit jaar doet brixel mee met het secret santa event van de Facebook groep 'make in belgium'.
 
@@ -1531,13 +1530,13 @@ Op 23 december mogen we bekend maken wat wij hebben gekregen van onze secret san
 
 We zijn benieuwd en wensen onze secret santa alvast veel plezier met het maken, want daar doen we het tenslotte voor. 🙂
 
-## 'Powertool racer: &#8216;the drag queen&#8217;'
+## Powertool racer: &#8216;the drag queen&#8217;
 
-- URL: https://www.brixel.be/posts/'powertool-racer-the-drag-queen'/
-- Gepubliceerd: '2018-11-27T13:47:30'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De '
+- URL: https://www.brixel.be/posts/powertool-racer-the-drag-queen/
+- Gepubliceerd: 2018-11-27T13:47:30
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een bandschuurmachine omgebouwd tot roze race machine! Voor het belgisch kampioenschap powertool dragracing bouwde brixel deze wagen om deel te nemen. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De 
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1565,13 +1564,13 @@ Montage
 
 Verven
 
-## 'Hack week-end December 2018'
+## Hack week-end December 2018
 
-- URL: https://www.brixel.be/posts/'hack-week-end-december-2018'/
-- Gepubliceerd: '2018-11-27T13:09:19'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Van 14 tot 16 December hebben we weer een hack week-end gepland. Dat betekend dat Brixel een heel week-end lang open zal zijn (mogelijks s&#8217;nachts gesloten, hangt van de groep af) om aan je proje'
+- URL: https://www.brixel.be/posts/hack-week-end-december-2018/
+- Gepubliceerd: 2018-11-27T13:09:19
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Van 14 tot 16 December hebben we weer een hack week-end gepland. Dat betekend dat Brixel een heel week-end lang open zal zijn (mogelijks s&#8217;nachts gesloten, hangt van de groep af) om aan je proje
 
 Van 14 tot 16 December hebben we weer een hack week-end gepland.
 
@@ -1579,13 +1578,13 @@ Dat betekend dat Brixel een heel week-end lang open zal zijn (mogelijks s'nachts
 
 We starten vrijdag 14 December om 19 uur.
 
-## 'Brixel nam deel aan het BK Powertool Dragracing 2018'
+## Brixel nam deel aan het BK Powertool Dragracing 2018
 
-- URL: https://www.brixel.be/posts/'brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018'/
-- Gepubliceerd: '2018-11-26T13:35:12'
-- Auteur: 'admin'
-- Categorieën: ['berichten']
-- Samenvatting: 'Op 25 November (dag van de wetenschap) organiseerde open garage naar jaarlijkse traditie het belgisch kampioenschap powertool dragracing in borsbeek. Het is een wedstrijd waarin zelfgebouwde wagens op'
+- URL: https://www.brixel.be/posts/brixel-deed-mee-aan-het-belgisch-kampioenschap-powertool-dragracing-2018/
+- Gepubliceerd: 2018-11-26T13:35:12
+- Auteur: admin
+- Categorieën: ["berichten"]
+- Samenvatting: Op 25 November (dag van de wetenschap) organiseerde open garage naar jaarlijkse traditie het belgisch kampioenschap powertool dragracing in borsbeek. Het is een wedstrijd waarin zelfgebouwde wagens op
 
 Op 25 November (dag van de wetenschap) organiseerde open garage naar jaarlijkse traditie het belgisch kampioenschap powertool dragracing in borsbeek.
 
@@ -1603,13 +1602,13 @@ De nieuwe belgisch kampioen werd wagen 'BAHRtSJOK' in een spannende finale tegen
 
 De winnaar van de publieksprijs ging naar de hovercraft van FabLab Klein-Brabant.
 
-## 'Yuri Gagarin space suit'
+## Yuri Gagarin space suit
 
-- URL: https://www.brixel.be/posts/'yuri-gagarin-space-suit'/
-- Gepubliceerd: '2018-11-14T10:50:43'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een zelfgemaakt ruimtepak, ongeveer zoals het pak dat Yuri Gagarin (eerste man in de ruimte) droeg tijdens zijn ruimtereis. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De helm is gemaakt van een oud'
+- URL: https://www.brixel.be/posts/yuri-gagarin-space-suit/
+- Gepubliceerd: 2018-11-14T10:50:43
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een zelfgemaakt ruimtepak, ongeveer zoals het pak dat Yuri Gagarin (eerste man in de ruimte) droeg tijdens zijn ruimtereis. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? De helm is gemaakt van een oud
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1637,13 +1636,13 @@ naaien van buis fittings op het pak (met dank aan Dorien)
 
 EVA foam lijmen, verven en bewerken
 
-## 'Barcode hunt'
+## Barcode hunt
 
-- URL: https://www.brixel.be/posts/'barcode-hunt'/
-- Gepubliceerd: '2018-11-07T19:46:21'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een herwerkte versie van het klassieke spel Duck Hunt. Bij Duck Hunt hoorde een pistool waarmee je op eenden moet schieten. Dit pistool werkt echter niet goed meer op moderne telev'
+- URL: https://www.brixel.be/posts/barcode-hunt/
+- Gepubliceerd: 2018-11-07T19:46:21
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een herwerkte versie van het klassieke spel Duck Hunt. Bij Duck Hunt hoorde een pistool waarmee je op eenden moet schieten. Dit pistool werkt echter niet goed meer op moderne telev
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1664,13 +1663,13 @@ Om een klassieker uit de gamegeschiedenis nog eens opnieuw te kunnen spelen met 
 💻 Programmeren (c# in unity)  
 🧠 Creatieve oplossingen voor een probleem bedenken. (Hoe vervang ik de ‘light gun’ door iets wat wel nog werkt op een moderne tv?)
 
-## 'paashaasrace'
+## paashaasrace
 
-- URL: https://www.brixel.be/posts/'paashaasrace'/
-- Gepubliceerd: '2018-11-07T19:37:04'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een spel waarin tot 4 spelers moeten strijden tot de finish doormiddel van het indrukken van knoppen. Een houten paneel met 2 knoppen is voorzien voor elke speler, en door alterner'
+- URL: https://www.brixel.be/posts/paashaasrace/
+- Gepubliceerd: 2018-11-07T19:37:04
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een spel waarin tot 4 spelers moeten strijden tot de finish doormiddel van het indrukken van knoppen. Een houten paneel met 2 knoppen is voorzien voor elke speler, en door alterner
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1694,13 +1693,13 @@ Dit spel is gebruikt tijdens ons bezoek aan [Speelplein Zowiezo](https://web.arc
 
 <iframe loading="lazy" title="Brixel - Paashaas Race" width="640" height="360" src="https://www.youtube.com/embed/iORiAT4n5P0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
 
-## 'Focus spel'
+## Focus spel
 
-- URL: https://www.brixel.be/posts/'focus-spel'/
-- Gepubliceerd: '2018-11-07T19:34:26'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een spel waarbij je een ringetje over een draad die gebogen is moet loodsen zonder de draad aan te raken. Een oude klassieker. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? Een batterij is met 1 pool '
+- URL: https://www.brixel.be/posts/focus-spel/
+- Gepubliceerd: 2018-11-07T19:34:26
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een spel waarbij je een ringetje over een draad die gebogen is moet loodsen zonder de draad aan te raken. Een oude klassieker. 𝐇𝐨𝐞 𝐰𝐞𝐫𝐤𝐭 𝐡𝐞𝐭? Een batterij is met 1 pool 
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1718,13 +1717,13 @@ We zochten een leuke workshop om te organiseren voor jonge kinderen. Dit is zeer
 
 ⚡ Basis elektriciteit: batterijen, hoe werkt een circuit.
 
-## 'LED tekeningen'
+## LED tekeningen
 
-- URL: https://www.brixel.be/posts/'led-tekeningen'/
-- Gepubliceerd: '2018-11-07T19:31:05'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een reeks foto&#8217;s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e'
+- URL: https://www.brixel.be/posts/led-tekeningen/
+- Gepubliceerd: 2018-11-07T19:31:05
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Een reeks foto&#8217;s gemaakt door te schrijven (of tekenen) met een kleine LED voor een camera met een heel lange sluitertijd. Hierdoor ontstaat een speciaal effect waardoor je e
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1747,13 +1746,13 @@ Gewoon voor de fun 😝
 
 ![](/media/posts/led-tekeningen/12901245_739317602837026_4098487020057112818_o-Gemiddeld-300x200.jpg) ![](/media/posts/led-tekeningen/10623675_739317562837030_695660075483867798_o-Gemiddeld-300x200.jpg) ![](/media/posts/led-tekeningen/10623717_739317516170368_103473831272337440_o-Gemiddeld-300x200.jpg) ![](/media/posts/led-tekeningen/12022433_739317599503693_4936454216844782564_o-Gemiddeld-300x200.jpg)
 
-## 'Buster de robot'
+## Buster de robot
 
-- URL: https://www.brixel.be/posts/'buster-de-robot'/
-- Gepubliceerd: '2018-11-07T19:25:47'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Buster is een decoratieve robot van bijna 3 meter hoog gemaakt van PVC buizen en een meubel bescherm hoes. Met een ingebouwde computer, lichtjes en een scherm als gezicht waar anim'
+- URL: https://www.brixel.be/posts/buster-de-robot/
+- Gepubliceerd: 2018-11-07T19:25:47
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? Buster is een decoratieve robot van bijna 3 meter hoog gemaakt van PVC buizen en een meubel bescherm hoes. Met een ingebouwde computer, lichtjes en een scherm als gezicht waar anim
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1785,13 +1784,13 @@ Het zou ook een keer de mogelijkheid bieden om met meerdere mensen tegelijkertij
 
 ![](/media/posts/buster-de-robot/2018-07-10-22.13.35-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_191915-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_191947-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_192051-225x300.jpg) ![](/media/posts/buster-de-robot/IMG_20180514_192110-225x300.jpg)
 
-## 'Mini-B'
+## Mini-B
 
-- URL: https://www.brixel.be/posts/'mini-b'/
-- Gepubliceerd: '2018-11-07T19:21:43'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: '𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry '
+- URL: https://www.brixel.be/posts/mini-b/
+- Gepubliceerd: 2018-11-07T19:21:43
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭? mini-B is de kleine broer van Buster, onze grote robot (staat ook onder de projecten). Hij is gemaakt van een vuilbakje, een achteruitrijcamera scherm, een ledstrip, een Raspberry 
 
 ### 𝐖𝐚𝐭 𝐢𝐬 𝐡𝐞𝐭?
 
@@ -1816,13 +1815,13 @@ Goeie vraag 😃 drang om te creëren denk ik? Tijdens het maken van Buster de r
 
 ![](/media/posts/mini-b/IMG_20180814_025443-225x300.jpg) ![](/media/posts/mini-b/IMG_20180814_025456-225x300.jpg) ![](/media/posts/mini-b/40647538_1515307211904724_2441468021902934016_n-225x300.jpg)
 
-## 'Ludolph the LED-nosed reindeer'
+## Ludolph the LED-nosed reindeer
 
-- URL: https://www.brixel.be/posts/'ludolph-the-led-nosed-reindeer'/
-- Gepubliceerd: '2018-11-07T19:17:08'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? Een ge 3D print rendier met een ledje in zijn neus. Hoe werkt het? In zijn romp kan een knoopcel batterij geplaatst worden die de LED van stroom voorziet. Waarom heb je het gemaakt? Tijden'
+- URL: https://www.brixel.be/posts/ludolph-the-led-nosed-reindeer/
+- Gepubliceerd: 2018-11-07T19:17:08
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? Een ge 3D print rendier met een ledje in zijn neus. Hoe werkt het? In zijn romp kan een knoopcel batterij geplaatst worden die de LED van stroom voorziet. Waarom heb je het gemaakt? Tijden
 
 ### Wat is het?
 
@@ -1844,13 +1843,13 @@ Tijdens een van onze eerste hack week-ends kwamen we op het gekke idee om van 'r
 
 ![](/media/posts/ludolph-the-led-nosed-reindeer/WP_20140801_001-300x225.jpg)![](/media/posts/ludolph-the-led-nosed-reindeer/WP_20140801_002-300x225.jpg)![](/media/posts/ludolph-the-led-nosed-reindeer/WP_20140801_005-300x225.jpg)
 
-## 'Harry plotter'
+## Harry plotter
 
-- URL: https://www.brixel.be/posts/'harry-plotter'/
-- Gepubliceerd: '2018-11-07T19:09:38'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? De HP7475 is een pen plotter, uitgebracht in 1983 met een toenmalig prijskaartje van $1895. We hebben het toestel bestudeerd en uitgezocht uit of we het wat coolere dingen kunnen laten doe'
+- URL: https://www.brixel.be/posts/harry-plotter/
+- Gepubliceerd: 2018-11-07T19:09:38
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? De HP7475 is een pen plotter, uitgebracht in 1983 met een toenmalig prijskaartje van $1895. We hebben het toestel bestudeerd en uitgezocht uit of we het wat coolere dingen kunnen laten doe
 
 ### Wat is het?
 
@@ -1896,13 +1895,13 @@ Originele documentatie van de printer: [http://www.hpmuseum.net/document.php?hwf
 
 ![](/media/posts/harry-plotter/WP_20150407_23_01_32_Pro-1-300x168.jpg) ![](/media/posts/harry-plotter/WP_20150407_23_01_38_Pro-300x168.jpg) ![](/media/posts/harry-plotter/WP_20151218_23_40_33_Pro-300x168.jpg) ![](/media/posts/harry-plotter/WP_20151218_23_40_51_Pro-300x168.jpg)
 
-## 'De tweetende koffiepot'
+## De tweetende koffiepot
 
-- URL: https://www.brixel.be/posts/'de-tweetende-koffiepot'/
-- Gepubliceerd: '2018-11-07T19:01:46'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Wat is het? Een koffiepot die een tweet stuurt als de koffie klaar is. Hoe werkt het? Met een arduino meten we of er nog conductiviteit is tussen 2 draadjes die in het waterreservoir van de kofifepot '
+- URL: https://www.brixel.be/posts/de-tweetende-koffiepot/
+- Gepubliceerd: 2018-11-07T19:01:46
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Wat is het? Een koffiepot die een tweet stuurt als de koffie klaar is. Hoe werkt het? Met een arduino meten we of er nog conductiviteit is tussen 2 draadjes die in het waterreservoir van de kofifepot 
 
 ### Wat is het?
 
@@ -1930,13 +1929,13 @@ Dit kan ook handig zijn als er koffie op een evenement geserveerd word, zo kan i
 
 ![](/media/posts/de-tweetende-koffiepot/WP_20131017_003-180x300.jpg) ![](/media/posts/de-tweetende-koffiepot/WP_20131017_005-180x300.jpg) ![](/media/posts/de-tweetende-koffiepot/WP_20131017_006-180x300.jpg) ![](/media/posts/de-tweetende-koffiepot/WP_20150310_19_07_05_Pro-1-168x300.jpg)
 
-## 'Tandenborstelrobots'
+## Tandenborstelrobots
 
-- URL: https://www.brixel.be/posts/'tandenborstelrobots'/
-- Gepubliceerd: '2018-11-07T18:44:02'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? Tandenborstelrobotjes zijn de kopjes van een tandenborstel, met een trilmotortje en een batterij. Door het trillen van de motor beweegt het geheel. Hoe werkt het? Door het trilmotortje van'
+- URL: https://www.brixel.be/posts/tandenborstelrobots/
+- Gepubliceerd: 2018-11-07T18:44:02
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? Tandenborstelrobotjes zijn de kopjes van een tandenborstel, met een trilmotortje en een batterij. Door het trillen van de motor beweegt het geheel. Hoe werkt het? Door het trilmotortje van
 
 ### Wat is het?
 
@@ -1962,13 +1961,13 @@ Na erover gelezen te hebben in een online magazine leek het mij wel leuk om er z
 
 ['minion' design on thingiverse](https://www.thingiverse.com/thing:280985)
 
-## 'Flesraketten'
+## Flesraketten
 
-- URL: https://www.brixel.be/posts/'flesraketten'/
-- Gepubliceerd: '2018-11-07T18:29:20'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? Een fles voor een deel gevuld met water, opgepompt met lucht tot de druk hoog genoeg is om het water weg te spuiten door de hals van de fles. Hierdoor vliegt de fles meters de lucht in als'
+- URL: https://www.brixel.be/posts/flesraketten/
+- Gepubliceerd: 2018-11-07T18:29:20
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? Een fles voor een deel gevuld met water, opgepompt met lucht tot de druk hoog genoeg is om het water weg te spuiten door de hals van de fles. Hierdoor vliegt de fles meters de lucht in als
 
 ### Wat is het?
 
@@ -1994,13 +1993,13 @@ Als entertainment voor de kinderen op speelpleinwerking zowiezo. Het is een leuk
 
 ![](/media/posts/flesraketten/Waterrocket_6-300x200.jpg) ![](/media/posts/flesraketten/Waterrocket_7-200x300.jpg) ![](/media/posts/flesraketten/Waterrocket_8-200x300.jpg) ![](/media/posts/flesraketten/Waterrocket_intro-300x300.png)
 
-## 'Spionnenspel'
+## Spionnenspel
 
-- URL: https://www.brixel.be/posts/'spionnenspel'/
-- Gepubliceerd: '2018-11-07T18:16:55'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Wat is het? Het spionnenspel werd gemaakt om tijdens ons bezoek aan speelplein zowiezo te gebruiken in 2014. Hoe werkt het? In de bom zit een arduino met een schermpje, een speaker en een numeriek toe'
+- URL: https://www.brixel.be/posts/spionnenspel/
+- Gepubliceerd: 2018-11-07T18:16:55
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Wat is het? Het spionnenspel werd gemaakt om tijdens ons bezoek aan speelplein zowiezo te gebruiken in 2014. Hoe werkt het? In de bom zit een arduino met een schermpje, een speaker en een numeriek toe
 
 ### Wat is het?
 
@@ -2025,13 +2024,13 @@ Als entertainment voor de kinderen op speelpleinwerking zowiezo. Het is leuk én
 
 ![](/media/posts/spionnenspel/WP_20140131_001-300x180.jpg) ![](/media/posts/spionnenspel/WP_20140131_002-300x180.jpg) ![](/media/posts/spionnenspel/WP_20140131_003-300x180.jpg) ![](/media/posts/spionnenspel/WP_20140131_004-300x180.jpg)
 
-## 'Aurora'
+## Aurora
 
-- URL: https://www.brixel.be/posts/'aurora'/
-- Gepubliceerd: '2018-11-07T15:29:27'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Wat is het? Aurora is de LED verlichting in het lokaal. Deze is te bedienen mits 3 draaiknoppen die het aantal rood,groen en blauw in de ledstrips bedienen. Hoe werkt het? Een arduino leest de 3 potme'
+- URL: https://www.brixel.be/posts/aurora/
+- Gepubliceerd: 2018-11-07T15:29:27
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Wat is het? Aurora is de LED verlichting in het lokaal. Deze is te bedienen mits 3 draaiknoppen die het aantal rood,groen en blauw in de ledstrips bedienen. Hoe werkt het? Een arduino leest de 3 potme
 
 ### Wat is het?
 
@@ -2056,13 +2055,13 @@ LED verlichting is leuk als sfeerverlichting en verbruikt gevoelig minder dan de
 
 ![](/media/posts/aurora/WP_20160205_22_36_43_Pro-300x168.jpg) ![](/media/posts/aurora/WP_20160826_19_20_27_Pro-300x168.jpg) ![](/media/posts/aurora/WP_20150829_13_12_48_Pro-300x168.jpg) ![](/media/posts/aurora/WP_20150831_20_02_31_Pro-300x168.jpg)
 
-## 'Arcaduino'
+## Arcaduino
 
-- URL: https://www.brixel.be/posts/'arcaduino'/
-- Gepubliceerd: '2018-11-07T15:08:43'
-- Auteur: 'admin'
-- Categorieën: ['projects']
-- Samenvatting: 'Wat is het? Arcaduino is een zelfbouw arcade controller die je via usb aan de computer/spelconsole kan hangen. Met een joystick, 6 knoppen boven, 2 voor- en 2 knoppen aan de zijkant. Middels een schak'
+- URL: https://www.brixel.be/posts/arcaduino/
+- Gepubliceerd: 2018-11-07T15:08:43
+- Auteur: admin
+- Categorieën: ["projects"]
+- Samenvatting: Wat is het? Arcaduino is een zelfbouw arcade controller die je via usb aan de computer/spelconsole kan hangen. Met een joystick, 6 knoppen boven, 2 voor- en 2 knoppen aan de zijkant. Middels een schak
 
 ### Wat is het?
 
@@ -2098,13 +2097,13 @@ Oude spelkasten zijn pure nostalgie, maar nogal beperkt in hun aantal goede (lee
 
 ![](/media/posts/arcaduino/WP_20140319_001-300x180.jpg) ![](/media/posts/arcaduino/WP_20140319_005-180x300.jpg) ![](/media/posts/arcaduino/WP_20140319_007-300x180.jpg) ![](/media/posts/arcaduino/2012-12-05-21.44.11-300x225.jpg)
 
-## '3D geprinte portal turret'
+## 3D geprinte portal turret
 
-- URL: https://www.brixel.be/posts/'3d-geprinte-portal-turret'/
-- Gepubliceerd: '2018-11-07T14:57:05'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? Een ge 3D printe versie van de &#8216;turret&#8217; uit het spel portal met een ledje in de voorkant. Hoe werkt het? De LED is vastgeplakt met hete lijm, de design is zo gemaakt dat de bat'
+- URL: https://www.brixel.be/posts/3d-geprinte-portal-turret/
+- Gepubliceerd: 2018-11-07T14:57:05
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? Een ge 3D printe versie van de &#8216;turret&#8217; uit het spel portal met een ledje in de voorkant. Hoe werkt het? De LED is vastgeplakt met hete lijm, de design is zo gemaakt dat de bat
 
 ### Wat is het?
 
@@ -2126,13 +2125,13 @@ Ik ben grote fan van het spel portal, het leek mij leuk om zelf eens een design 
 
 ![](/media/posts/3d-geprinte-portal-turret/WP_20140406_003-300x180.jpg) ![](/media/posts/3d-geprinte-portal-turret/WP_20140406_004-300x180.jpg) ![](/media/posts/3d-geprinte-portal-turret/WP_20140406_001-300x180.jpg) ![](/media/posts/3d-geprinte-portal-turret/WP_20140406_002-300x180.jpg)
 
-## '3D geprinte pokébal'
+## 3D geprinte pokébal
 
-- URL: https://www.brixel.be/posts/'3d-geprinte-pokebal'/
-- Gepubliceerd: '2018-11-07T14:39:39'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? Een ge 3D printe pokébal die open kan, en licht geeft. Hoe werkt het? de 2 helften zijn met elkaar verbonden middels een tandenstoker achteraan, een knop vooraan sluit het geheel mooi af. '
+- URL: https://www.brixel.be/posts/3d-geprinte-pokebal/
+- Gepubliceerd: 2018-11-07T14:39:39
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? Een ge 3D printe pokébal die open kan, en licht geeft. Hoe werkt het? de 2 helften zijn met elkaar verbonden middels een tandenstoker achteraan, een knop vooraan sluit het geheel mooi af. 
 
 ### Wat is het?
 
@@ -2156,13 +2155,13 @@ Ik kwam de design tegen op thingiverse ([oringinele link](https://web.archive.or
 
 ![](/media/posts/3d-geprinte-pokebal/WP_20150207_15_01_48_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-pokebal/WP_20150207_15_02_06_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-pokebal/WP_20150207_18_28_04_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-pokebal/WP_20150207_18_28_56_Pro-300x168.jpg)
 
-## '3D geprinte schaakset'
+## 3D geprinte schaakset
 
-- URL: https://www.brixel.be/posts/'3d-geprinte-schaakset'/
-- Gepubliceerd: '2018-11-07T14:15:15'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? Een volledige schaakset inclusief bord zelf getekend en geprint. Hoe werkt het? Het schaakbord is in puzzelvorm gemaakt zodat je de witte en zwarte tegels in elkaar kan klikken. De volledi'
+- URL: https://www.brixel.be/posts/3d-geprinte-schaakset/
+- Gepubliceerd: 2018-11-07T14:15:15
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? Een volledige schaakset inclusief bord zelf getekend en geprint. Hoe werkt het? Het schaakbord is in puzzelvorm gemaakt zodat je de witte en zwarte tegels in elkaar kan klikken. De volledi
 
 ### Wat is het?
 
@@ -2190,13 +2189,13 @@ Toen ik pas de 3D printer had zocht ik een leuke uitdaging om iets ‘nuttig’ 
 
 ![](/media/posts/3d-geprinte-schaakset/WP_20131214_002-300x180.jpg) ![](/media/posts/3d-geprinte-schaakset/WP_20150522_21_27_38_Pro-300x168.jpg) ![](/media/posts/3d-geprinte-schaakset/WP_20131206_006-300x180.jpg)
 
-## '3D Geprinte grondbevochtiger'
+## 3D Geprinte grondbevochtiger
 
-- URL: https://www.brixel.be/posts/'3d-geprinte-grondbevochtiger'/
-- Gepubliceerd: '2018-11-07T10:06:38'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Wat is het? De 3D geprinte grondbevochter is een spuit die je op een standaard frisdrankflesje kan schroeven. Het zal de grond bevochtigen wanneer nodig. Hoe werkt het? Onderaan de spuit zitten gaatje'
+- URL: https://www.brixel.be/posts/3d-geprinte-grondbevochtiger/
+- Gepubliceerd: 2018-11-07T10:06:38
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Wat is het? De 3D geprinte grondbevochter is een spuit die je op een standaard frisdrankflesje kan schroeven. Het zal de grond bevochtigen wanneer nodig. Hoe werkt het? Onderaan de spuit zitten gaatje
 
 ### Wat is het?
 
@@ -2220,13 +2219,13 @@ Ik heb absoluut geen groene vingers, en vergeet regelmatig mijn terrasplanten wa
 
 [Link naar design op thingiverse](http://www.thingiverse.com/thing:1025418)
 
-## '3D Allen Key'
+## 3D Allen Key
 
-- URL: https://www.brixel.be/posts/'3d-allen-key'/
-- Gepubliceerd: '2018-11-06T11:09:10'
-- Auteur: 'admin'
-- Categorieën: ['3d-printing', 'projects']
-- Samenvatting: 'Intro The right tools for the right job! But what if you don&#8217;t have the required tool, but merely a 3D printer? Well, let&#8217;s print the needed tool! For a repair I needed an &#8220;Allen Key'
+- URL: https://www.brixel.be/posts/3d-allen-key/
+- Gepubliceerd: 2018-11-06T11:09:10
+- Auteur: admin
+- Categorieën: ["3d-printing","projects"]
+- Samenvatting: Intro The right tools for the right job! But what if you don&#8217;t have the required tool, but merely a 3D printer? Well, let&#8217;s print the needed tool! For a repair I needed an &#8220;Allen Key
 
 ### Intro
 
@@ -2397,9 +2396,9 @@ cube([4*Bocht,2*Maat,2*Bocht],center=false);
 
 ---
 
-## 'Veiligheidstips'
+## Veiligheidstips
 
-- URL: https://www.brixel.be/'veiligheidstips'/
+- URL: https://www.brixel.be/veiligheidstips/
 
 Samen houden we het veilig (Tips van Hackerspace Brixel)
 
@@ -2457,9 +2456,9 @@ Weet je het niet zeker? Vraag hulp aan een familielid, buur of vriend(in). Beter
 
 Hou het veilig!
 
-## 'Ledenactie 2024'
+## Ledenactie 2024
 
-- URL: https://www.brixel.be/'ledenactie-2024'/
+- URL: https://www.brixel.be/ledenactie-2024/
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2473,9 +2472,9 @@ Notice: JavaScript is required for this content.
 > Voor de ledenactie van dit jaar, of als je lid wilt worden, mail naar
 > [info@brixel.be](mailto:info@brixel.be) of kom langs op een open avond.
 
-## 'Sample Page'
+## Sample Page
 
-- URL: https://www.brixel.be/'sample-page'/
+- URL: https://www.brixel.be/sample-page/
 
 This is an example page. It’s different from a blog post because it will stay in one place and will show up in your site navigation (in most themes). Most people start with an About page that introduces them to potential site visitors. It might say something like this:
 
@@ -2487,17 +2486,17 @@ This is an example page. It’s different from a blog post because it will stay 
 
 As a new WordPress user, you should go to [your dashboard](/) to delete this page and create new pages for your content. Have fun!
 
-## 'Kerstmarkt feedback'
+## Kerstmarkt feedback
 
-- URL: https://www.brixel.be/'kerstmarkt-feedback'/
+- URL: https://www.brixel.be/kerstmarkt-feedback/
 
 Notice: JavaScript is required for this content.
 
 No Fields Found.
 
-## 'ledenactie 2023'
+## ledenactie 2023
 
-- URL: https://www.brixel.be/'ledenactie-2023'/
+- URL: https://www.brixel.be/ledenactie-2023/
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2512,9 +2511,9 @@ Notice: JavaScript is required for this content.
 
 No Fields Found.
 
-## 'ledenactie 2022'
+## ledenactie 2022
 
-- URL: https://www.brixel.be/'ledenactie-2022'/
+- URL: https://www.brixel.be/ledenactie-2022/
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2545,9 +2544,9 @@ Notice: JavaScript is required for this content.
 
 No Fields Found.
 
-## 'ledenactie 2021'
+## ledenactie 2021
 
-- URL: https://www.brixel.be/'ledenactie-2021'/
+- URL: https://www.brixel.be/ledenactie-2021/
 
 Elk jaar doen we in september een ledenactie om leden aan te moedigen hun lidgeld meteen voor een jaar te betalen. In ruil hiervoor krijgen ze een gadget of korting.
 
@@ -2560,9 +2559,9 @@ of:
 
 Inschrijvingen zijn gesloten.
 
-## 'ledenactie 2020 &#8211; extra shirts'
+## ledenactie 2020 &#8211; extra shirts
 
-- URL: https://www.brixel.be/'ledenactie-2020-extra-shirts'/
+- URL: https://www.brixel.be/ledenactie-2020-extra-shirts/
 
 Wil je extra t-shirts bestellen voor de workshop vinyl snijden en t-shirts persen? Gelieve dan onderstaand formulier in te vullen.
 
@@ -2570,9 +2569,9 @@ Extra shirts zijn 10€/stuk.
 
 De inschrijvingen  zijn gesloten.
 
-## 'ledenactie2020'
+## ledenactie2020
 
-- URL: https://www.brixel.be/'ledenactie2020'/
+- URL: https://www.brixel.be/ledenactie2020/
 
 ### Ledenactie 2020
 
@@ -2586,9 +2585,9 @@ Dit jaar hebben we 3 keuzes:
 
 De inschrijvingen zijn gesloten.
 
-## 'T-shirts &#038; hoodies 2019'
+## T-shirts &#038; hoodies 2019
 
-- URL: https://www.brixel.be/'t-shirts-hoodies-2019'/
+- URL: https://www.brixel.be/t-shirts-hoodies-2019/
 
 ## Groepsaankoop t-shirts en hoodies!
 
@@ -2630,9 +2629,9 @@ Alles gelezen en goed begrepen? dan kan je hieronder bestellen:
 
 **Bestellingen zijn gesloten 🙁**
 
-## 'PS4 controller blog'
+## PS4 controller blog
 
-- URL: https://www.brixel.be/'ps4-controller-blog'/
+- URL: https://www.brixel.be/ps4-controller-blog/
 
 # PS4 controller blog
 
@@ -3009,9 +3008,9 @@ Ook hier zijn er nog wat onderdelen onderweg uit china, maar die zijn al een tij
 
 Posted [8 years ago](/posts/eerste-overzicht/ '09:02') by [admin](/ 'View all posts by admin').
 
-## 'Bekende belgen'
+## Bekende belgen
 
-- URL: https://www.brixel.be/'bekende-belgen'/
+- URL: https://www.brixel.be/bekende-belgen/
 
 Als belgische hackerspace zijn we trots op wat bepaalde belgen hebben bereikt.
 
@@ -3370,15 +3369,23 @@ klik op hun naam voor meer info (externe link).
 
 ---
 
-## 'Cookie policy'
+## Cookie policy
 
-- URL: https://www.brixel.be/'cookie-policy'/
+- URL: https://www.brixel.be/cookie-policy/
 
-\## Cookies Deze website plaatst \*\*geen cookies\*\* en gebruikt geen tracking. We gebruiken geen advertenties, geen analysecookies en geen consent-banner. Bezoekersstatistieken worden geanonimiseerd verzameld met Cloudflare Web Analytics, dat werkt zonder cookies en zonder persoonsgegevens. Heb je toch vragen? Mail naar \[info@brixel.be\](mailto:info@brixel.be).
+## Cookies
 
-## 'statuten'
+Deze website plaatst **geen cookies** en gebruikt geen tracking.
 
-- URL: https://www.brixel.be/'statuten'/
+We gebruiken geen advertenties, geen analysecookies en geen consent-banner.
+Bezoekersstatistieken worden geanonimiseerd verzameld met Cloudflare Web
+Analytics, dat werkt zonder cookies en zonder persoonsgegevens.
+
+Heb je toch vragen? Mail naar [info@brixel.be](mailto:info@brixel.be).
+
+## statuten
+
+- URL: https://www.brixel.be/statuten/
 
 Bekijk onze statuten op de website van het staatsblad: [https://www.ejustice.just.fgov.be/tsv\_pdf/2021/07/30/21092165.pdf](https://www.ejustice.just.fgov.be/tsv_pdf/2023/04/20/23054244.pdf)
 
@@ -3508,9 +3515,9 @@ Gedaan te Hasselt,
 
 Op 05 December 2025
 
-## 'Huisregels'
+## Huisregels
 
-- URL: https://www.brixel.be/'huisregels'/
+- URL: https://www.brixel.be/huisregels/
 
 Huisregels Brixel Versie 1.1 d.d. 2014/04/29.
 
@@ -3528,8 +3535,8 @@ Huisregels Brixel Versie 1.1 d.d. 2014/04/29.
 
 ## Wijzigingen
 
-- De huisregels kunnen te allen tijde door het bestuur gewijzigd worden. Alvorens deze bekrachtigd kunnen worden, moet de Raad van Bestuur deze goedkeuren. Deze beslissing tot wijziging zal gecommuniceerd worden via de publieke mailinglijst.
-- Het bestuur, of de sleutelhouder, heeft het recht om in uitzonderlijke en dwingende omstandigheden noodmaatregelen te nemen om de goede organisatorische werking of de veiligheid te garanderen, of de eigendommen van Brixel VZW te vrijwaren van schade en/of misbruik. Iedere genomen noodmaatregel die ingaat tegen de andere bepalingen in dit huisreglement heeft voorrang op dit huisreglement en zal binnen 24 uur bekend gemaakt worden via de publieke mailinglist en de gebruikelijke publicatie. De noodmaatregel kan maar maximaal duren tot de volgende Algemene Vergadering waar er beslist zal worden of deze maatregel permanent wordt, afgeschaft wordt, of vervangen wordt door andere maatregelen of regels.
+- De huisregels kunnen te allen tijde door het bestuur gewijzigd worden. Alvorens deze bekrachtigd kunnen worden, moet de Raad van Bestuur deze goedkeuren. Deze beslissing tot wijziging zal gecommuniceerd worden via onze Slack en de website.
+- Het bestuur, of de sleutelhouder, heeft het recht om in uitzonderlijke en dwingende omstandigheden noodmaatregelen te nemen om de goede organisatorische werking of de veiligheid te garanderen, of de eigendommen van Brixel VZW te vrijwaren van schade en/of misbruik. Iedere genomen noodmaatregel die ingaat tegen de andere bepalingen in deze huisregels heeft voorrang op deze huisregels en zal binnen 24 uur bekend gemaakt worden via de publieke mailinglist en de gebruikelijke publicatie. De noodmaatregel kan maar maximaal duren tot de volgende Algemene Vergadering waar er beslist zal worden of deze maatregel permanent wordt, afgeschaft wordt, of vervangen wordt door andere maatregelen of regels.
 
 ## Sleutels / Toegang
 
@@ -3595,9 +3602,9 @@ Huisregels Brixel Versie 1.1 d.d. 2014/04/29.
 - Het uitvoeren van illegale handelingen kan door het bestuur gesanctioneerd worden door een onmiddellijke ontzegging van toegang tot de hackerspace of georganiseerd evenement. Deze beslissing moet door de Raad van Bestuur bevestigd worden en kan resulteren in een permanente ontzegging van toegang tot de hackerspace en zijn evenementen, uitsluiting van verder lidmaatschap, en/of gerechterlijke vervolging.
 - Sancties kunnen nooit aanleiding geven tot een schadevergoeding of teruggave van lid- en/of inschrijvingsgeld.
 
-## 'Lid worden'
+## Lid worden
 
-- URL: https://www.brixel.be/'lid-worden'/
+- URL: https://www.brixel.be/lid-worden/
 
 ### Lid worden
 
@@ -3621,14 +3628,14 @@ Als je niet in staat bent om dit tarief te betalen mag je altijd iemand van het 
 
 Soms hebben we ook speciale acties op het inschrijvingsgeld. Zo is het vaak voordeliger om in september meteen voor een jaar te betalen. Houd hiervoor de [website](/) of [facebook](https://www.facebook.com/Brixel.Hasselt/) in de gaten rond september.
 
-Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en ons [huisreglement](/huisregels/) gelezen te hebben.
+Bij het inschrijven word je verondersteld om onze [statuten](/statuten/) en onze [huisregels](/huisregels/) gelezen te hebben.
 
 ### Voordelen van lid te worden
 
 Door lid te worden geniet je van volgende voordelen:
 
 - Verzekering:  
-  Is je experiment misgelopen waardoor je schade aangericht hebt? Geen probleem. Alle brixel leden zijn verzekerd met een wettelijke-aansprakelijkheidsverzekering. Dit geld ook tijdens evenementen georganiseerd door brixel.
+  Is je experiment misgelopen waardoor je schade aangericht hebt? Geen probleem. Alle brixel leden zijn verzekerd met een wettelijke-aansprakelijkheidsverzekering. Dit geldt ook tijdens evenementen georganiseerd door brixel.
 - Vrije toegang tot onze toestellen:  
   Je mag vrij gebruik maken van al ons gereedschap en toestellen. Voor sommige toestellen dien je wel eerst een cursus te volgen of heb je speciale goedkeuring van de eigenaar nodig.
 - Toegang tot verbruiksmateriaal:  
@@ -3647,338 +3654,111 @@ Door lid te worden geniet je van volgende voordelen:
 Heb je dit allemaal gelezen en ben je overtuigd om lid te worden? **super!**
 
 - Zit je al op onze [slack](/slack/)? Dit is in principe de virtuele hackerspace! We praten er dagelijks over tech/geek onderwerpen, helpen elkaar verder met vraagstukken en bespreken we de details van evenementen die we organiseren.
-- Heb je de [huisreglementen](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
-- Heb je jezelf al ingeschreven op onze [mailinglist](https://discuss.brixel.be/mailman/listinfo/brixel-public)? deze is niet heel actief meer maar we gebruiken hem nog steeds.
+- Heb je de [huisregels](/huisregels/) en [statuten](/statuten/) al gelezen? Dit is vereist als je het inschrijvingsformulier ondertekend!
 
 ### Betalingsinformatie
 
 Rekeningnummer van brixel vergeten? je vind hem op de [contact](/contact/) pagina!
 
-## 'Locatie'
-
-- URL: https://www.brixel.be/'locatie'/
-
-### Locatie
-
-Hackerspace Brixel is gelegen op de spalbeekstraat nummer 34 in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek) ([Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(Belgi%C3%AB)>)).
-
-De ingang bevind zich aan de achterzijde van het gebouw.
-
-### Coördinaten
-
-GPS Coördinaten:  
-Lat: 50.9476864  
-Lon: 5.2201131
-
-W3W: [///welders.unlock.sealable](https://what3words.com/welders.unlock.sealable)
-
-Google Pluscode: [X62J+C7 Hasselt](https://www.google.com/maps/place/X62J%2BC7,+Hasselt)
-
-Brixel Spalbeek
-
-loading map - please wait...
-
-**Map could not be loaded - please enable Javascript!**  
-[→ more information](https://www.mapsmarker.com/js-disabled)
-
-Brixel HQ: 50.951019, 5.230629
-
-Parking school: 50.952081, 5.231906
-
-Parking Brixel HQ: 50.951085, 5.230809
-
-![marker icon](/media/pages/locatie/communitycentre.png)
-
-[![icon-car.png](https://www.brixel.be/wp-content/plugins/leaflet-maps-marker/inc/img/icon-car.png)](https://maps.google.com/maps?daddr=50.951019,5.230629&t=m&layer=1&doflg=ptk&om=0 'Get directions')
-
-Brixel HQ  
-Het gebouw van de space is een oud jeugdhuis, met twee ingangen. Gewoonlijk is de deur aan de achterkant van het gebouw open tijdens evenementen en open dagen. Kom gerust binnen. Als het je eerste keer is, loop links de gang in en dan kom je in het meest gebruikte lokaal.
-
-![marker icon](/media/shared/parking.png)
-
-[![icon-car.png](https://www.brixel.be/wp-content/plugins/leaflet-maps-marker/inc/img/icon-car.png)](https://maps.google.com/maps?daddr=50.952081,5.231906&t=m&layer=1&doflg=ptk&om=0 'Get directions')
-
-Parking school  
-Parking aan de school de Sprankel. Met de auto richting het noorden, en dan een smal straatje in.  
-Er loopt een voetpad "'t Geheugenlaantje" tot aan de space.
-
-![marker icon](/media/shared/parking.png)
-
-[![icon-car.png](https://www.brixel.be/wp-content/plugins/leaflet-maps-marker/inc/img/icon-car.png)](https://maps.google.com/maps?daddr=50.951085,5.230809&t=m&layer=1&doflg=ptk&om=0 'Get directions')
-
-Parking Brixel HQ  
-Parking op het terrein van Brixel. Plaats voor ongeveer 10-14 auto's. Kan druk zijn bij start en einde van de school. Wordt ook gebruikt door de buren.
-
-Wagen
-
-Brixel is goed bereikbaar met de wagen en er is parkeergelegenheid achter het gebouw.
-
-Fiets
-
-Brixel is goed bereikbaar met de fiets en er is een fietsenrek beschikbaar.
-
-Trein
-
-[Treinstation Hasselt](http://www.belgianrail.be/nl/stations-en-trein/zoek-een-station/3/hasselt.aspx) is het kortst bijzijnde station om ons met de trein te bereiken.  
-Van hieruit kan je makkelijk met de bus verder reizen.
-
-Bus
-
-Er zijn 3 bus stopplaatsen op wandelafstand van Brixel:
-
-Spalbeek Centrum  
-Stop ID: [403317](https://www.delijn.be/nl/haltes/halte/403317/Spalbeek_Centrum)  
-Bussen: [35c](https://www.delijn.be/nl/lijnen/lijn/4/353/10/35c_Hasselt_-_Tessenderlo_Diest), [91](https://www.delijn.be/nl/lijnen/lijn/4/91/10/91_Hasselt_-_Hulst), [414](https://www.delijn.be/nl/lijnen/lijn/4/414/11/414_Hasselt_-_Tessenderlo_-_Beringen) en [H21](https://www.delijn.be/nl/lijnen/lijn/4/521/11/H21_Stokrooie_-_Kermt_-_Spalbeek_-_Hasselt_Station)
-
-Spalbeek Kerk  
-Stop ID: [407593](https://www.delijn.be/nl/haltes/halte/407593/Spalbeek_Kerk)  
-Bussen: [H12](https://www.delijn.be/nl/lijnen/lijn/4/512/10/H12_Spalbeek_-_Kermt_-_Stokrooie_-_Hasselt_Station), [H21](https://www.delijn.be/nl/lijnen/lijn/4/521/11/H21_Stokrooie_-_Kermt_-_Spalbeek_-_Hasselt_Station)
-
-Spalbeek Spalbeekstraat  
-Stop ID: [403322](https://www.delijn.be/nl/haltes/halte/403322/Spalbeek_Spalbeekstraat)  
-Bussen: [35c](https://www.delijn.be/nl/lijnen/lijn/4/353/10/35c_Hasselt_-_Tessenderlo_Diest) en [299](https://www.delijn.be/nl/lijnen/lijn/4/299/10/299_Hasselt_-_Geel)
-
-Boot
-
-Als je van plan bent naar brixel te komen met de boot kan je aanmeren in de [sportjachthaven van Hasselt](http://www.vvwhasselt.be/).  
-Van hieruit kan je met de bus via het station van Hasselt naar brixel.
-
-Vliegtuig (commercieël)
-
-Je kan brixel het makkelijkst bereiken via de luchthavens van [zaventem](http://www.flightradar24.com/airport/bru/arrivals), [charleroi](http://www.flightradar24.com/airport/crl/arrivals) of [maastricht](http://www.flightradar24.com/airport/mst/arrivals).  
-Van hieruit kan je via het openbaar vervoer tot in hasselt station geraken, om vandaar met de bus te komen.
-
-Vliegtuig (privé)
-
-Als je met je eigen vliegtuig komt kan je landen op het [sportvliegveld van kiewit](http://www.aero-kiewit.org/en/information-landing-feeld/). Van hieruit kan je makkelijk met het openbaar vervoer tot aan het station van Hasselt geraken, om van daar met de bus verder te reizen.
-
-Raket, vliegende taxi of drone
-
-Brixel beschikt helaas nog niet over een platform om met je raket, vliegende taxi of drone te landen.
-
-Teleportatie
-
-Gezien een recent ongeluk met een verkeerd gelopen teleportatie is het niet meer toegestaan om rechtstreeks binnen te teleporteren. Het veiligste is om op het dak aan te komen, maar let op de schouw en roep even als je aangekomen bent zodat we een ladder kunnen halen.
-
-Wagen
-
-Brixel is goed bereikbaar met de wagen en er is parkeergelegenheid achter het gebouw.
-
-### Beschikbaar materiaal
-
-Brixel is uitgerust met:
-
-- Ongeveer 20 werkplekken (tafel met voldoende plaats om comfortabel te werken + stroom/netwerk voorziening). In dit lokaal is ook een projector en projectiescherm aanwezig.
-- Een set handgereedschap (assortiment schroevendraaiers, tangen, zagen, vijlen,...)
-- Elektrisch handgereedschap (schroefmachine, boormachine, wipzaag, hete lijm pistool, schuurmachine, multi-tool ("dremel"), ...)
-- Een soldeerhoek met een soldeerbout, desoldeerbout, mantis microscoop, gewone (kleine) microscoop, oscilloscoop, multimeter, labovoeding en hoop materialen (weerstanden, kabeltjes, componentjes,...).
-- Een werkplaats voor hout/metaal bewerking en verven met onder andere een afkortzaag, lintzaag, tafelzaag, kolomboormachine en 2 werkbanken.
-- Een relax area met sofa's en een TV.
-- Kleine keuken (4 kookplaten + oven en een microgolfoven).
-- 3D printer hoek met (momenteel) 3 printers en een assortiment filamenten om mee te printen.
-- Varia materiaal: set om printplaten te etsen, belichtingsbak voor printplaten te etsen, lockpick set en een assortiment sloten.
-
-![](/media/pages/locatie/DSC_0116-scaled.jpg 'dsc_0116')
-
-## 'Projecten'
-
-- URL: https://www.brixel.be/'projecten'/
-
-### Projecten
-
-Projecten waar onze leden zoal mee bezig zijn (geweest):
-
-![](/media/shared/dungeontiles.jpg)
-
-[Dungeon Tiles](/posts/dungeon-tiles/)
-
-![](/media/pages/projecten/WP_20140319_001-1024x614.jpg)
-
-[Arcaduino](/posts/arcaduino/)
-
-![](/media/shared/bustersword.jpg)
-
-[Buster Sword](/posts/buster-sword/)
-
-![](/media/pages/projecten/meowsic-re-1024x461.jpg)
-
-[purrChestrion](/posts/purrchestrion/)
-
-![](/media/shared/pannenlappen.jpg)
-
-[Gehaakte pannenlappen](/posts/gehaakte-pannenlappen/)
-
-![](/media/shared/softcircuits.jpg)
-
-[Soft Circuits](/posts/soft-circuits/)
-
-![](/media/shared/busterrobot.jpg)
-
-[Buster de robot](/posts/buster-de-robot/)
-
-![](/media/shared/c64recap.jpg)
-
-[c64 recap and ram replacement](/posts/c64-recap-and-ram-replacement/)
-
-![](/media/shared/ledtekeningen.jpg)
-
-[LED tekeningen](/posts/led-tekeningen/)
-
-![](/media/pages/projecten/133009582_2883442818555851_6057668449008385621_n-1024x768.jpg)
-
-[Secret santa 2020](/posts/secret-santa-2020/)
-
-![](/media/pages/projecten/WP_20150920_18_17_28_Pro-575x1024.jpg)
-
-[3D Geprinte grondbevochtiger](/posts/3d-geprinte-grondbevochtiger/)
-
-![](/media/shared/gagarin.jpg)
-
-[Yuri Gagarin space suit](/posts/yuri-gagarin-space-suit/)
-
-![](/media/pages/projecten/WP_20150407_23_01_38_Pro-1024x575.jpg)
-
-[Harry plotter](/posts/harry-plotter/)
-
-![](/media/pages/projecten/allenkey-1024x681.png)
-
-[3D Allen Key](/posts/3d-allen-key/)
-
-![](/media/shared/barcodehunt.png)
-
-[Barcode hunt](/posts/barcode-hunt/)
-
-![](/media/shared/revenge.jpg)
-
-[Revenge arcadekast](/posts/revenge-arcadekast/)
-
-![](/media/shared/customPS4.jpg)
-
-[Custom PS4 controller](/posts/custom-ps4-controller-2/)
-
-![](/media/pages/projecten/515669532_10162979351539197_5222669275683520956_n-1024x768.jpg)
-
-[Secret santa 2023](/posts/secret-santa-2023/)
-
-![](/media/pages/projecten/WP_20150207_15_02_33_Pro-575x1024.jpg)
-
-[3D geprinte pokébal](/posts/3d-geprinte-pokebal/)
-
-![](/media/shared/linkmastersword-rotated.jpg)
-
-[Link’s master sword](/posts/links-master-sword/)
-
-![](/media/shared/Waterrocket_intro.png)
-
-[Flesraketten](/posts/flesraketten/)
-
-![](/media/pages/projecten/WP_20140325_004-1024x614.jpg)
-
-[Tandenborstelrobots](/posts/tandenborstelrobots/)
-
-![](/media/pages/projecten/476837728_8567351000033608_8217521738773063197_n-1024x915.jpg)
-
-[Secret santa 2021](/posts/secret-santa-2021/)
-
-![](/media/shared/kamelenrace.jpg)
-
-[kamelenrace spel](/posts/kamelenrace2/)
-
-![](/media/shared/paashaasrace.png)
-
-[paashaasrace](/posts/paashaasrace/)
-
-![](/media/pages/projecten/WP_20131214_002-1024x614.jpg)
-
-[3D geprinte schaakset](/posts/3d-geprinte-schaakset/)
-
-![](/media/shared/secretsanta2018.jpg)
-
-[Secret santa 2018](/posts/secret-santa-2018/)
-
-![](/media/shared/powertool.jpg)
-
-[Powertool racer: ‘the drag queen’](/posts/powertool-racer-the-drag-queen/)
-
-![](/media/shared/inktvisjes.jpg)
-
-[Inktvisjes voor couveuse kindjes](/posts/inktvisjes-voor-couveuse-kindjes/)
-
-![](/media/shared/gamecheater.jpg)
-
-[Android Game Cheater](/posts/android-game-cheater/)
-
-![](/media/shared/quizbtns.jpg)
-
-[Quiz knoppen](/posts/quiz-knoppen/)
-
-![](/media/shared/espapparatenteller.jpg)
-
-[ESP32 Apparatenteller](/posts/esp32-apparatenteller/)
-
-![](/media/shared/DSC_0709-Large-1024x683.jpg)
-
-[Aangepaste computermuis van Tom](/posts/muis-tom/)
-
-![](/media/shared/64pibreadbin.jpg)
-
-[64pi Breadbin](/posts/64pibreadbin/)
-
-![Houten frame met ledstrip hangend op de custom mount](/media/shared/PXL_20250726_113306568.jpg_compressed-1024x768.jpeg)
-
-[DIY ambient led-kader](/posts/diy-ambient-led-kader/)
-
-![](/media/shared/focusspel.jpg)
-
-[Focus spel](/posts/focus-spel/)
-
-![](/media/pages/projecten/WP_20160205_22_36_43_Pro-1024x575.jpg)
-
-[Aurora](/posts/aurora/)
-
-![](/media/pages/projecten/WP_20140406_002-1024x614.jpg)
-
-[3D geprinte portal turret](/posts/3d-geprinte-portal-turret/)
-
-![](/media/pages/projecten/image6-1024x661.png)
-
-[Soldeerkit autoloze zondag](/posts/soldeerkit-autoloze-zondag/)
-
-![](/media/shared/udmx-rotated.jpg)
-
-[uDMX Blinkenleds](/posts/udmx-blinkenleds/)
-
-![](/media/shared/pixelportal.png)
-
-[Pixel Portal](/posts/pixel-portal/)
-
-![](/media/pages/projecten/WP_20140801_008-1024x768.jpg)
-
-[Ludolph the LED-nosed reindeer](/posts/ludolph-the-led-nosed-reindeer/)
-
-![](/media/pages/projecten/WP_20140131_003-1024x614.jpg)
-
-[Spionnenspel](/posts/spionnenspel/)
-
-![](/media/shared/40647538_1515307211904724_2441468021902934016_n.jpg)
-
-[Mini-B](/posts/mini-b/)
-
-![](/media/pages/projecten/WP_20131017_003-614x1024.jpg)
-
-[De tweetende koffiepot](/posts/de-tweetende-koffiepot/)
-
-![](/media/shared/IMG_0405-rotated.jpg)
-
-[Secret santa 2019](/posts/secret-santa-2019/)
-
-![](/media/shared/Screenshot_2024-12-21-23-50-18-54_92460851df6f172a4592fca41cc2d2e6-1024x465.jpg)
-
-[MiniPops drumcomputer](/posts/minipops-drumcomputer/)
-
-## 'Opendeurdag'
-
-- URL: https://www.brixel.be/'opendeurdag'/
+## Locatie
+
+- URL: https://www.brixel.be/locatie/
+
+Hackerspace Brixel is gelegen op de Spalbeekstraat 34 in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek) ([Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(Belgi%C3%AB)>)). De ingang bevindt zich aan de achterzijde van het gebouw.
+
+Data (frontmatter):
+
+```yaml
+locatie:
+  lat: 50.951
+  lon: 5.2306
+  w3w:
+    label: ///welders.unlock.sealable
+    url: https://what3words.com/welders.unlock.sealable
+  pluscode:
+    label: X62J+C7 Hasselt
+    url: https://www.google.com/maps/place/X62J%2BC7,+Hasselt
+  address:
+    - Spalbeekstraat 34
+    - 3510 Spalbeek (Hasselt)
+    - België
+  firstVisit: Eerste keer? De deur aan de achterkant is open tijdens open avonden.
+    Loop links de gang in en je komt in het meest gebruikte lokaal.
+  train:
+    name: Station Hasselt
+    url: https://www.belgianrail.be/nl/stations-en-trein/zoek-een-station/3/hasselt.aspx
+    note: is het dichtstbijzijnde station. Van daaruit reis je makkelijk verder met
+      de bus.
+  parking:
+    - name: Parking Brixel HQ
+      lat: 50.951085
+      lon: 5.230809
+      note: Parking op het terrein van Brixel. Plaats voor ongeveer 10-14 auto's. Kan
+        druk zijn bij start en einde van de school. Wordt ook gebruikt door de
+        buren.
+    - name: Parking school de Sprankel
+      lat: 50.952081
+      lon: 5.231906
+      note: Parking aan de school. Met de auto richting het noorden, en dan een smal
+        straatje in. Voetpad 't Geheugenlaantje loopt tot aan de space.
+  busStops:
+    - name: Spalbeek Centrum
+      id: 403317
+      url: https://www.delijn.be/nl/haltes/halte/403317/Spalbeek_Centrum
+      lines: 35c, 91, 414, H21
+    - name: Spalbeek Kerk
+      id: 407593
+      url: https://www.delijn.be/nl/haltes/halte/407593/Spalbeek_Kerk
+      lines: H12, H21
+    - name: Spalbeek Spalbeekstraat
+      id: 403322
+      url: https://www.delijn.be/nl/haltes/halte/403322/Spalbeek_Spalbeekstraat
+      lines: 35c, 299
+  funTransport:
+    - title: Boot
+      body: Aanmeren in de sportjachthaven van Hasselt, daarna met de bus via het
+        station van Hasselt.
+    - title: Vliegtuig (commercieel)
+      body: Via de luchthavens van Zaventem, Charleroi of Maastricht, daarna met het
+        openbaar vervoer tot Hasselt station en de bus richting Spalbeek.
+    - title: Vliegtuig (privé)
+      body: Land op het sportvliegveld van Kiewit, dan met het openbaar vervoer naar
+        station Hasselt en de bus verder.
+    - title: Raket, vliegende taxi of drone
+      body: Brixel beschikt helaas nog niet over een landingsplatform voor deze
+        vervoersmiddelen.
+    - title: Teleportatie
+      body: Na een recent ongeluk met een verkeerd gelopen teleportatie is
+        rechtstreeks binnen teleporteren verboden. Kom veilig aan op het dak,
+        let op de schouw en roep even zodat we een ladder kunnen halen.
+  materiaal:
+    - Ongeveer 20 werkplekken met stroom en netwerk, projector en projectiescherm
+    - "Handgereedschap: schroevendraaiers, tangen, zagen, vijlen, ..."
+    - "Elektrisch gereedschap: schroefmachine, boormachine, wipzaag, hete
+      lijmpistool, schuurmachine, multi-tool"
+    - "Soldeerhoek: soldeerbout, desoldeerbout, mantis-microscoop, oscilloscoop,
+      multimeter, labovoeding en componenten"
+    - "Werkplaats voor hout/metaal en verven: afkortzaag, lintzaag, tafelzaag,
+      kolomboormachine, 2 werkbanken"
+    - Relaxarea met sofa's en TV
+    - Kleine keuken (4 kookplaten, oven, microgolfoven)
+    - 3D-printerhoek met 3 printers en een assortiment filament
+    - "Varia: printplaten etsen, belichtingsbak, lockpickset en een assortiment
+      sloten"
+  photo:
+    src: /media/pages/locatie/DSC_0116-scaled.jpg
+    alt: Binnenkant van de ruimte van hackerspace Brixel
+```
+
+## Projecten
+
+- URL: https://www.brixel.be/projecten/
+
+Projecten waar onze leden zoal mee bezig zijn (geweest) — van oud naar nieuw onderaan, nieuwste bovenaan.
+
+## Opendeurdag
+
+- URL: https://www.brixel.be/opendeurdag/
 
 Op 20 september 2025 organiseren we naar goede gewoonte onze jaarlijkse opendeurdag.
 
@@ -3993,27 +3773,17 @@ Dit mag je zeker verwachten:
 
 Inschrijven voor de BBQ zijn gesloten!
 
-## 'Foto&#8217;s'
+## Slack
 
-- URL: https://www.brixel.be/'fotos'/
+- URL: https://www.brixel.be/slack/
 
-### Fotogalerij
+Dagelijkse communicatie tussen onze leden loopt hoofdzakelijk via onze Slack: tech/geek-onderwerpen, hulp bij vraagstukken en de details van onze evenementen.
 
-Hier vind je foto's van onze space en van evenementen.
+De uitnodigingslink staat achter een Turnstile-check (anti-spam). Vink hieronder "Ik ben geen robot" aan en klik daarna op de knop om de link te zien.
 
-## 'Slack'
+## WorkshopDay
 
-- URL: https://www.brixel.be/'slack'/
-
-### Slack toegang
-
-Dagelijkse communicatie tussen onze leden loopt hoofdzakelijk via onze Slack.
-
-Klik op de link om je te  registreren op onze Slack: [https://join.slack.com/t/brixel/shared\_invite/zt-2xdgxf1k2-lFrJmpvv0x2HqSXyxmS1Qw](https://join.slack.com/t/brixel/shared_invite/zt-2xdgxf1k2-lFrJmpvv0x2HqSXyxmS1Qw)
-
-## 'WorkshopDay'
-
-- URL: https://www.brixel.be/'workshopday'/
+- URL: https://www.brixel.be/workshopday/
 
 ### WorkshopDay
 
@@ -4050,15 +3820,15 @@ Vuurwerk variant: [https://editor.p5js.org/steven.rkm/sketches/R9\_HG5mBZ](https
 
 Op 26 november 2016 en 28 april 2018 organiseerde Brixel al eerder een Workshopday.
 
-Foto's zijn terug te vinden op [/fotos/](/fotos/)
+Foto's zijn terug te vinden op de homepage
 
 ---
 
 Ook op 13 Mei 2016 organiseerden we een Workshopday met als thema: Internet Of Things.
 
-## 'Evenementen'
+## Evenementen
 
-- URL: https://www.brixel.be/'events'/
+- URL: https://www.brixel.be/events/
 
 ## Onze eigen evenementen
 
@@ -4095,460 +3865,24 @@ Voorlopig is facebook de makkelijkste manier om onze agenda te controleren:
 
 https://www.facebook.com/Brixel.Hasselt/events
 
-## 'Meme Kitchen'
+## Contact
 
-- URL: https://www.brixel.be/'meme-kitchen'/
-
-### Meme Kitchen
-
-We hebben in de space ons eigen fornuis.  
-Er kan dus ook gekookt worden, er is dus meer mogelijk dan frieten uit de plaatselijke frituur.
-
-Onder de noemer **Meme Kitchen** gaan we (proberen om) wekelijks iets lekkers op tafel te toveren. Hieronder vind je naast de menu voor komende meeting ook het inschrijvingsformulier terug.
-
-Als je voor jezelf iets wil koken of opwarmen kan dat ook hier. Er is een basis aan materialen aanwezig om mee te koken.
-
----
-
-# Geen meme-kitchen event gepland?
-
-Hieronder vind je een lijst met take-out restaurants in de buurt:
-
-### Frituur / snackbars: (klik voor meer info)
-
-Frituur 'Fritstop' Spalbeek
-
-[![fritstop2](/media/pages/meme-kitchen/fritstop2-300x202.jpg)](/media/pages/meme-kitchen/fritstop2.jpg)
-
-Adres: [Diestersteenweg 357, 3510 Kermt](https://www.google.be/maps/place/Fritstop/@50.9478247,5.2289979,18.4z/data=!4m5!3m4!1s0x0:0x17088a72293aab06!8m2!3d50.9475321!4d5.2299213)
-
-Type: Frituur
-
-Afstand: 400m
-
-Parkeergelegenheid: Ja
-
-Website: [www.fritstop.be](http://www.fritstop.be)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (011/35.13.11)
-
-Bancontact: Ja
-
-Maaltijdcheques: Ja
-
-Openingsuren:
-
-MA: Gesloten
-
-DI: 11:30-14:00 | 16:00-22:30
-
-WO: 11:30-22:30
-
-DO: 11:30-14:00 | 16:00-22:30
-
-VR: 11:30-22:30
-
-ZA: 11:30-22:30
-
-ZO: 11:30-22:30
-
-Frituur 'Chanry' Kermt
-
-[![chanry](/media/pages/meme-kitchen/chanry-300x207.png)](/media/pages/meme-kitchen/chanry.png)
-
-Adres: [Diestersteenweg 181, 3510 Kermt](https://www.google.be/maps/place/Chanry+bvba/@50.9476629,5.2516041,18.4z/data=!4m5!3m4!1s0x0:0x2568b8df0c974f03!8m2!3d50.947094!4d5.254485)
-
-Type: Frituur
-
-Afstand: 2.2 Km
-
-Parkeergelegenheid: Ja
-
-Website: Geen (chanry.be is NIET (meer?) van de chanry in kermt)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (011/87.20.50 )
-
-Bancontact: Ja
-
-Maaltijdcheques: Ja
-
-Openingsuren: Onbekend (als iemand een folderke meebrengt, gelieve deze pagina te updaten!).
-
-Frituur 't specialleke' Berbroek
-
-[![tspecialleke](/media/pages/meme-kitchen/tspecialleke-300x186.png)](/media/pages/meme-kitchen/tspecialleke.png)
-
-Adres: [Steenweg 93, 3540 Herk-de-Stad](https://www.google.be/maps/@50.947012,5.2032307,18.4z)
-
-Type: Frituur
-
-Afstand: 2,0 Km
-
-Parkeergelegenheid: Ja
-
-Website: Geen
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Mogelijk/niet zeker (013/30.55.29)
-
-Bancontact: Onbekend
-
-Maaltijdcheques: Onbekend
-
-Openingsuren:
-
-MA: Gesloten
-
-DI: 11:30-22:30
-
-WO: 11:30-22:30
-
-DO: 11:30-22:30
-
-VR: 11:30-22:30
-
-ZA: 11:30-22:30
-
-ZO: 11:30-22:30
-
-Frituur 't berbroekeneerke' Berbroek
-
-[![tberbroekeneerke](/media/pages/meme-kitchen/tberbroekeneerke-2-300x194.png)](/media/pages/meme-kitchen/tberbroekeneerke-2.png)
-
-Adres: [Kapelstraat 42, 3540 berbroek (Herk-de-Stad)](https://www.google.be/maps/@50.9502166,5.2080621,18.4z)
-
-Type: Frituur
-
-Afstand: 1,7 Km
-
-Parkeergelegenheid: Ja
-
-Website: Geen
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Mogelijk/niet zeker (013/55.54.37)
-
-Bancontact: Onbekend
-
-Maaltijdcheques: Onbekend
-
-Openingsuren:  
-MA: 11:30 - 14:00 / 16:30 - 23:00  
-DI: **gesloten**  
-WO: 11:30 - 14:00 / 16:30 - 23:00  
-DO: 11:30 - 14:00 / 16:30 - 23:00  
-VR: 11:30 - 14:00 / 16:30 - 23:00  
-ZA: 11:30 - 14:00 / 16:30 - 23:00  
-ZO: 11:30 - 22:30
-
-Frituur 'Chanry' Herk de stad
-
-[![chanry](/wp-content/uploads/2020/02/chanry-herk-1024x794.png)](/wp-content/uploads/2020/02/chanry-herk-1024x794.png)
-
-Adres: [Diestsesteenweg 16, 3540 Herk-de-Stad](https://www.google.be/maps/place/Chanry+Herk+De+Stad/@50.9410041,5.1618263,17z/data=!4m13!1m7!3m6!1s0x47c13d2590e043cd:0x242f24b89165172e!2s3540+Herk-de-Stad!3b1!8m2!3d50.93923!4d5.16712!3m4!1s0x47c13c4b39037c35:0xd2391c277302ab7d!8m2!3d50.9409584!4d5.161588)
-
-Type: Frituur
-
-Afstand: 5.3 Km
-
-Parkeergelegenheid: Ja
-
-Website: Geen
-
-Menukaart: [Front](/wp-content/uploads/2020/02/Chanry-Herk-1.jpg) | [P1](/wp-content/uploads/2020/02/Chanry-Herk-2.jpg) | [P2](/wp-content/uploads/2020/02/Chanry-Herk-3.jpg) | [P3](/wp-content/uploads/2020/02/Chanry-Herk-4.jpg)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (013/55.28.97)
-
-Bancontact: Ja
-
-Maaltijdcheques: Ja (Sodexo, Edenred & monizze)
-
-Openingsuren:
-
-MA: 11:30-22:30
-
-DI: 11:30-22:30
-
-WO: 11:30-22:30
-
-DO: GESLOTEN
-
-VR: 11:30-22:30
-
-ZA: 11:30-22:30
-
-ZO: 17:00-21:30
-
-Feestdagen: 17:00-21:30
-
-### Stoemp Deluxe 24/7 automaten met vegan food (Klik voor meer info)
-
-Diestersteenweg 4, Kuringen (Tools & Fixings)
-
-![](/media/pages/meme-kitchen/stoemdeluxe-diestersteenweg-300x205.png)
-
-Adres: [Diestersteenweg 4, Kuringen](https://maps.app.goo.gl/xH6dPYiK8x2cFDzw7)
-
-Type: Afhaalautomaat
-
-Afstand: 4km (~7 minuten rijden)
-
-Parkeergelegenheid: Ja
-
-Website: [www.stoempdeluxe.be](https://www.stoempdeluxe.be/take-away)
-
-Online bestellen: Neen
-
-Bancontact: Ja
-
-24/7 open, automaat met verse kant en klaarmaaltijden. Kunnen opgewarmd worden met de microgolfoven in de space.
-
-Stevoortse Kiezel 119, Kuringen (Speeltuin Kindcentrum Straal)
-
-![](/media/pages/meme-kitchen/stoemp-kuringen-stevoortsekiezel-300x300.png)
-
-Adres: [Stevoortse Kiezel 119, Kuringen](https://maps.app.goo.gl/XotFuCL4Li4sLXgn6)
-
-Type: Afhaalautomaat
-
-Afstand: 5.1km (~10 minuten rijden)
-
-Parkeergelegenheid: Ja
-
-Website: [www.stoempdeluxe.be](https://www.stoempdeluxe.be/take-away)
-
-Online bestellen: Neen
-
-Bancontact: Ja
-
-24/7 open, automaat met verse kant en klaarmaaltijden. Kunnen opgewarmd worden met de microgolfoven in de space.
-
-### Wereldkeuken (klik voor meer info)
-
-Ali Baba Kermt
-
-[![alibaba](/wp-content/uploads/2020/02/56158145_2099298023510418_1560906065871110144_n.jpg)](/wp-content/uploads/2020/02/56158145_2099298023510418_1560906065871110144_n.jpg)
-
-Adres: [Diestersteenweg 147, 3510 Hasselt](https://www.google.be/maps/place/Ali+Baba+Doner+Kebab/@50.9456423,5.2570557,17z/data=!3m1!4b1!4m5!3m4!1s0x47c12322af8a0a41:0x105c946123518744!8m2!3d50.9456423!4d5.2592444)
-
-Type: Kebab / grill / pizza
-
-Afstand: 2,4 Km
-
-Parkeergelegenheid: Ja
-
-Website: [https://www.facebook.com/Alibabakermt1997/](https://www.facebook.com/Alibabakermt1997/)
-
-Menukaart: [Front](/wp-content/uploads/2020/02/Ali-_2020_1.jpg) | [P1](/wp-content/uploads/2020/02/Ali-_2020_2.jpg) | [P2](/wp-content/uploads/2020/02/Ali-_2020_3.jpg) | [P3](/wp-content/uploads/2020/02/Ali-_2020_4.jpg) | [P4](/wp-content/uploads/2020/02/Ali-_2020_5.jpg) | [P5](/wp-content/uploads/2020/02/Ali-_2020_6.jpg)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (011/87 34 68) | 0478415823
-
-Bancontact: **neen**
-
-Maaltijdcheques: **neen**
-
-Openingsuren:
-
-MA: Gesloten
-
-DI: 16:00-00:00
-
-WO: 16:00-00:00
-
-DO: 16:00-00:00
-
-VR: 16:00-01:00
-
-ZA: 16:00-01:00
-
-ZO: 16:00-23:00
-
-Eethuis Spalbeek
-
-[![eethuisspalbeek](/media/pages/meme-kitchen/eethuisspalbeek-1-300x300.png)](/media/pages/meme-kitchen/eethuisspalbeek-1.png)
-
-Adres: [Diestersteenweg 315, 3510 Spalbeek](https://www.google.be/maps/@50.9477773,5.2351645,18.4z)
-
-Type: Traditioneel / Balkan gerechten / klassieke keuken / Varia
-
-Afstand: 550m
-
-Parkeergelegenheid: Ja
-
-Website: [http://eethuisspalbeek.be/](http://eethuisspalbeek.be/)
-
-Menukaart: [Ja](http://eethuisspalbeek.be/?q=menu)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (011/76.70/02)
-
-Bancontact: Ja
-
-Maaltijdcheques: Ja
-
-Openingsuren:
-
-MA: 17:00-21:00
-
-DI: 11:00-21:00
-
-WO: GESLOTEN
-
-DO: 11:00-21:00
-
-VR: 11:00-21:00
-
-ZA: 11:00-21:00
-
-ZO: 11:00-21:00
-
-Tasty wok Berbroek
-
-[![tasty-logo](/media/pages/meme-kitchen/tasty-logo-2-300x165.jpg)](/media/pages/meme-kitchen/tasty-logo-2.jpg)
-
-Adres: [Steenweg 54 Berbroek (Herk-de-Stad)](https://www.google.be/maps/@50.9474241,5.2080071,19.9z)Type: Chinees Wokresteurant
-
-Afstand: 1.9 Km
-
-Parkeergelegenheid: Ja
-
-Website: [http://tastywok.be/](http://tastywok.be/)
-
-Menukaart: [http://tastywok.be/](http://tastywok.be/)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (013/66.63.11)
-
-Bancontact: Ja
-
-Maaltijdcheques: Niet zeker
-
-Openingsuren:
-
-MA: 17:00-21:00
-
-DI: 17:00-21:00
-
-WO: GESLOTEN
-
-DO: 17:00-21:00
-
-VR: 11:30-13:30 | 17:00-21:00
-
-ZA: 11:30-13:30 | 17:00-21:00
-
-ZO: 11:30-13:30 | 17:00-21:00
-
-Little India Berbroek
-
-[![little\_india](/media/pages/meme-kitchen/little_india-2-300x234.png)](/media/pages/meme-kitchen/little_india-2.png)
-
-Adres: [Steenweg 27 - 3540 Berbroek](https://www.google.be/maps/@50.9480428,5.2125496,18.27z)
-
-Type: Indische take-out
-
-Afstand: 1,3 Km
-
-Parkeergelegenheid: Ja (op de pechstrook)
-
-Website: [http://www.littleindiarestaurant.be/](http://www.littleindiarestaurant.be/)
-
-Menukaart: [http://www.littleindiarestaurant.be/](http://www.littleindiarestaurant.be/) | [P1](/wp-content/uploads/2020/02/little-india-1.jpg) | [P2](/wp-content/uploads/2020/02/little-india-2.jpg)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: Ja (013/29.70.59) | 0487420653
-
-Bancontact: Ja
-
-Maaltijdcheques: Onbekend
-
-Openingsuren:
-
-MA: Gesloten
-
-DI: 16:30-21:00
-
-WO: 16:30-21:00
-
-DO: 16:30-21:00
-
-VR: 16:30-21:30
-
-ZA: 16:30-21:30
-
-ZO: 16:30-21:30
-
-Antalya Kermt
-
-[![antalya](/media/pages/meme-kitchen/antalya-2-300x291.png)](/media/pages/meme-kitchen/antalya-2.png)
-
-Type: Kebab / grill / pizza
-
-Afstand: 1,8 Km
-
-Parkeergelegenheid: Ja
-
-Website: Geen
-
-Menukaart: [Front](/wp-content/uploads/2020/02/Antalya_2020_1.png) | [P1](/wp-content/uploads/2020/02/Antalya_2020_2.jpg) | [P2](/wp-content/uploads/2020/02/Antalya_2020_3.jpg) | [P3](/wp-content/uploads/2020/02/Antalya_2020_4.jpg) | [P4](/wp-content/uploads/2020/02/Antalya_2020_5.jpg) | [P5](/wp-content/uploads/2020/02/Antalya_2020_6.jpg)
-
-Online bestellen: Neen
-
-Telefonisch bestellen: 011/75.48.07
-
-Bancontact: Ja
-
-Maaltijdcheques: Onbekend
-
-Openingsuren:
-
-MA: Gesloten
-
-DI: 11:30-13:30 | 16:30-23:00
-
-WO: 11:30-13:30 | 16:30-23:00
-
-DO: 11:30-13:30 | 16:30-23:00
-
-VR: 11:30-13:30 | 16:30-23:00
-
-ZA: 11:30-13:30 | 16:30-23:00
-
-ZO: 16:30-23:00
-
-## 'Contact'
-
-- URL: https://www.brixel.be/'contact'/
+- URL: https://www.brixel.be/contact/
 
 ## Get in touch!
 
-Hackerspace brixel is gelegen in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek),  een rustig dorpje in [Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(Belgi%C3%AB)>).
+Hackerspace brixel is gelegen in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbeek), een rustig dorpje in [Hasselt](<https://nl.wikipedia.org/wiki/Hasselt_(België)>).
 
-Ons adres is:  
-Spalbeekstraat 34  
-3510 Spalbeek (Hasselt)  
+Ons adres is:
+Spalbeekstraat 34
+3510 Spalbeek (Hasselt)
 [Statuten van Brixel VZW](/statuten/)
 
-Map en routebeschrijving: [google](https://www.google.be/maps/place/Spalbeekstraat+34,+3510+Hasselt/@50.9509395,5.2304809,17z/data=!3m1!4b1!4m2!3m1!1s0x47c13ccc0b9d69c3:0x95108d154eb182bc) - [openstreetmap](http://www.openstreetmap.org/#map=18/50.95112/5.23115)
+Ondernemingsnummer (KBO): BE 0568.955.775
 
 Bereik ons via E-mail: [info@brixel.be](mailto:info@brixel.be)
 
-Of volg ons op sociale media: [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) \- [Meetup](http://www.meetup.com/Brixel-Hackerspace-Meetup-Spalbeek-Hasselt) - [Instagram](https://www.instagram.com/hackerspacebrixel/)
+Of volg ons op sociale media: [Bluesky](https://bsky.app/profile/brixel.be) - [Twitter](https://twitter.com/hs_hasselt/) - [Facebook](https://www.facebook.com/Brixel.Hasselt/) \- [YouTube](https://www.youtube.com/channel/UCJPDDbp0vxdMGEfJhfR6Kzg) - [Instagram](https://www.instagram.com/hackerspacebrixel/) - [Mastodon](https://mastodon.social/@brixel)
 
-Voor onze huisregels, [klik hier](/huisregels/)
-
-Wil je bijdragen aan onze werking? Giften zijn altijd welkom op het rekeningnummer  
+Wil je bijdragen aan onze werking? Giften zijn altijd welkom op het rekeningnummer
 BE57 6718 0737 5935.
