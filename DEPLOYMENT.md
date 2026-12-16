@@ -22,7 +22,7 @@ Deployment runs from **GitHub Actions** (`.github/workflows/deploy.yml`), not fr
 the Cloudflare dashboard:
 
 - **push to `main`** → `pnpm check` → `pnpm build` → `wrangler deploy` (Worker `website`, assets from `.svelte-kit/cloudflare/client`).
-- **pull request** → same checks/build → `wrangler deploy --env preview`
+- **pull request** → same checks, `pnpm build` with `CLOUDFLARE_ENV=preview` → `wrangler deploy`
   (Worker `website-preview`, at `https://website-preview.<account>.workers.dev`).
 
 ### One-time setup
@@ -50,8 +50,10 @@ the Cloudflare dashboard:
    It is the origin of every absolute URL: canonical, `og:url`/`og:image`,
    sitemap, RSS, `robots.txt` and `llms.txt` (declared in `src/env.ts`).
 
-Local equivalent: `pnpm build && pnpm exec wrangler deploy` (`--env preview` for a
-preview), `pnpm preview` for a local `wrangler dev`.
+Local equivalent: `pnpm build && pnpm exec wrangler deploy` (for a preview, build
+with `CLOUDFLARE_ENV=preview`: `--env preview` on `wrangler deploy` is ignored
+because the Vite plugin fixes the environment at build time), `pnpm preview`
+for a local `wrangler dev`.
 
 ## Post-deploy (Cloudflare dashboard)
 
