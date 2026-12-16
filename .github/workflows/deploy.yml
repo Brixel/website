@@ -24,14 +24,14 @@ jobs:
     name: Check & build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      # Installs Node.js + pnpm (version from packageManager) and runs
+      # `pnpm install --frozen-lockfile` in one step.
+      - uses: pnpm/setup@v3
         with:
-          node-version: 26
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 12
-      - run: pnpm install --frozen-lockfile
+          runtime: node@26
+          cache: true
+          require-lockfile: true
       - run: pnpm check
       - run: pnpm build
       - run: node scripts/verify-migration.mjs
@@ -43,14 +43,12 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: pnpm/setup@v3
         with:
-          node-version: 26
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 12
-      - run: pnpm install --frozen-lockfile
+          runtime: node@26
+          cache: true
+          require-lockfile: true
       - run: pnpm build
       - name: Sync worker secrets (if set as repo secrets)
         env:
@@ -71,14 +69,12 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v5
+      - uses: actions/checkout@v7
+      - uses: pnpm/setup@v3
         with:
-          node-version: 26
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 12
-      - run: pnpm install --frozen-lockfile
+          runtime: node@26
+          cache: true
+          require-lockfile: true
       - run: pnpm build
       - name: Deploy preview
         env:
