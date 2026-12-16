@@ -10,7 +10,11 @@
 		{ href: '/contact/', label: 'Contact' }
 	];
 
+	// Pages grouped under the "Varia" dropdown.
+	const varia = [{ href: '/bekende-belgen/', label: 'Bekende Belgen' }];
+
 	let menuOpen = $state(false);
+	let variaOpen = $state(false);
 </script>
 
 <header class="sticky top-0 z-20 border-b border-border bg-bg/90 backdrop-blur">
@@ -29,6 +33,39 @@
 					{item.label}
 				</a>
 			{/each}
+			<details class="group relative">
+				<summary
+					class="flex cursor-pointer list-none items-center gap-1 rounded-md px-3 py-2
+						text-sm font-medium text-muted transition-colors marker:content-none
+						hover:bg-surface-alt hover:text-text [&::-webkit-details-marker]:hidden"
+				>
+					Varia
+					<svg
+						viewBox="0 0 24 24"
+						class="size-3 transition-transform group-open:rotate-180"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						aria-hidden="true"
+					>
+						<path d="m6 9 6 6 6-6" />
+					</svg>
+				</summary>
+				<div
+					class="absolute right-0 top-full z-30 mt-1 w-52 rounded-md border border-border
+						bg-surface p-1 shadow-lg"
+				>
+					{#each varia as item (item.href)}
+						<a
+							href={item.href}
+							class="block rounded-md px-3 py-2 text-sm font-medium text-muted
+								transition-colors hover:bg-surface-alt hover:text-text"
+						>
+							{item.label}
+						</a>
+					{/each}
+				</div>
+			</details>
 		</nav>
 
 		<div class="ml-auto flex items-center gap-2 md:ml-2">
@@ -102,6 +139,37 @@
 					{item.label}
 				</a>
 			{/each}
+			<button
+				type="button"
+				class="flex w-full items-center gap-1 rounded-md px-3 py-2.5 text-left text-sm
+					font-medium text-muted hover:bg-surface-alt hover:text-text"
+				aria-expanded={variaOpen}
+				onclick={() => (variaOpen = !variaOpen)}
+			>
+				Varia
+				<svg
+					viewBox="0 0 24 24"
+					class="ml-auto size-3 transition-transform {variaOpen ? 'rotate-180' : ''}"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					aria-hidden="true"
+				>
+					<path d="m6 9 6 6 6-6" />
+				</svg>
+			</button>
+			{#if variaOpen}
+				{#each varia as item (item.href)}
+					<a
+						href={item.href}
+						class="block rounded-md py-2 pl-8 pr-3 text-sm font-medium text-muted
+							hover:bg-surface-alt hover:text-text"
+						onclick={() => (menuOpen = false)}
+					>
+						{item.label}
+					</a>
+				{/each}
+			{/if}
 		</nav>
 	{/if}
 </header>
