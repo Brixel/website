@@ -6,8 +6,14 @@
 	const dateFmt = new Intl.DateTimeFormat('nl-BE', { dateStyle: 'long' });
 </script>
 
+<!--
+	The whole card is clickable: the title link's ::after is stretched over the card
+	(`relative` here + `after:absolute after:inset-0` on the link), so one real link is
+	still the only focusable target for the card itself.
+-->
 <article
-	class="overflow-hidden rounded-lg border border-border bg-surface transition-colors hover:border-accent"
+	class="relative overflow-hidden rounded-lg border border-border bg-surface transition-colors
+		focus-within:border-accent hover:border-accent"
 >
 	{#if image}
 		<img
@@ -28,7 +34,12 @@
 			{/if}
 		</div>
 		<h3 class="mt-2 font-display text-lg font-bold">
-			<a href="/posts/{post.slug}" class="hover:text-accent">{post.title}</a>
+			<a
+				href="/posts/{post.slug}"
+				class="after:absolute after:inset-0 after:content-[''] hover:text-accent"
+			>
+				{post.title}
+			</a>
 		</h3>
 		{#if post.description}
 			<p class="mt-2 line-clamp-3 text-sm text-muted">{post.description}</p>
@@ -38,8 +49,8 @@
 				{#each post.categories as cat (cat)}
 					<a
 						href="/category/{cat}"
-						class="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted
-							transition-colors hover:border-accent hover:text-text"
+						class="relative rounded-full border border-border px-2.5 py-0.5 font-mono text-xs
+							text-muted transition-colors hover:border-accent hover:text-text"
 					>
 						{cat}
 					</a>
