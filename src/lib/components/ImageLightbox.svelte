@@ -1,5 +1,8 @@
 <script lang="ts">
-	// Click any image inside rendered content (.prose) to view it full size.
+	// Click any image inside rendered content (.prose), or marked with data-lightbox,
+	// to view it full size.
+	const ZOOMABLE = '[data-lightbox], .prose img';
+
 	let dialog = $state<HTMLDialogElement>();
 	let images = $state<HTMLImageElement[]>([]);
 	let index = $state(0);
@@ -16,8 +19,8 @@
 	);
 
 	function open(img: HTMLImageElement) {
-		const scope = img.closest('.prose');
-		images = scope ? [...scope.querySelectorAll<HTMLImageElement>('img')] : [img];
+		const scope = img.closest('article') ?? img.closest('.prose');
+		images = scope ? [...scope.querySelectorAll<HTMLImageElement>(ZOOMABLE)] : [img];
 		index = Math.max(0, images.indexOf(img));
 		dialog?.showModal();
 	}
@@ -28,7 +31,7 @@
 		const target = event.target;
 		if (!(target instanceof HTMLImageElement)) return;
 		// Images that are links keep their link behaviour.
-		if (!target.closest('.prose') || target.closest('a')) return;
+		if (!target.matches(ZOOMABLE) || target.closest('a')) return;
 		event.preventDefault();
 		open(target);
 	}

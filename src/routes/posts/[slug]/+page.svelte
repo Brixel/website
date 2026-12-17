@@ -75,7 +75,8 @@
 				alt=""
 				aria-hidden="true"
 				decoding="async"
-				class="max-h-64 w-32 shrink-0 rounded-lg border border-border object-cover sm:w-52"
+				data-lightbox
+				class="max-h-64 w-32 shrink-0 cursor-zoom-in rounded-lg border border-border object-cover sm:w-52"
 			/>
 		{/if}
 	</header>
