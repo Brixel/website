@@ -57,7 +57,7 @@ locatie:
     - "Relaxarea met sofa's en TV"
     - 'Kleine keuken (4 kookplaten, oven, microgolfoven)'
     - '3D-printerhoek met 3 printers en een assortiment filament'
-    - 'Varia: printplaten etsen, belichtingsbak, lockpickset en een assortiment sloten'
+    - 'Varia: lockpickset en een assortiment sloten'
   photo:
     src: './DSC_0116-scaled.jpg'
     alt: 'Binnenkant van de ruimte van hackerspace Brixel'
