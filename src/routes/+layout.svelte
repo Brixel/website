@@ -5,6 +5,7 @@
 	import '@fontsource-variable/jetbrains-mono';
 	import Header from '#lib/components/Header.svelte';
 	import Footer from '#lib/components/Footer.svelte';
+	import ImageLightbox from '#lib/components/ImageLightbox.svelte';
 	import { page } from '$app/state';
 	import { SITE_ORIGIN } from '$app/env/public';
 	import type { LayoutProps } from './$types';
@@ -52,3 +53,4 @@
 	</main>
 	<Footer />
 </div>
+<ImageLightbox />

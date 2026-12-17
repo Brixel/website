@@ -131,6 +131,15 @@
 	border-radius: 0.5rem;
 }
 
+/* Unlinked content images open in the lightbox (ImageLightbox.svelte). */
+.prose img {
+	cursor: zoom-in;
+}
+
+.prose a img {
+	cursor: pointer;
+}
+
 /* Runs of consecutive images in a post become a masonry grid (CSS columns).
    The .masonry wrapper is emitted by groupImages() in src/lib/server/content.ts. */
 .prose .masonry {
