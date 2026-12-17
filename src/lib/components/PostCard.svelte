@@ -4,6 +4,12 @@
 	let { post, image = null }: { post: ContentMeta; image?: string | null } = $props();
 
 	const dateFmt = new Intl.DateTimeFormat('nl-BE', { dateStyle: 'long' });
+
+	// Every news post is "berichten" and every project is "projects" (they are what
+	// the Nieuws and Projecten listings are built from), and "uncategorized" is just
+	// WordPress's default, so those tags say nothing on a card.
+	const IMPLICIT_CATEGORIES = new Set(['berichten', 'projects', 'uncategorized']);
+	const categories = $derived(post.categories.filter((cat) => !IMPLICIT_CATEGORIES.has(cat)));
 </script>
 
 <!--
@@ -44,9 +50,9 @@
 		{#if post.description}
 			<p class="mt-2 line-clamp-3 text-sm text-muted">{post.description}</p>
 		{/if}
-		{#if post.categories.length}
+		{#if categories.length}
 			<div class="mt-3 flex flex-wrap gap-2">
-				{#each post.categories as cat (cat)}
+				{#each categories as cat (cat)}
 					<a
 						href="/category/{cat}"
 						class="relative rounded-full border border-border px-2.5 py-0.5 font-mono text-xs
