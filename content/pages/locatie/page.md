@@ -64,7 +64,6 @@ locatie:
   food:
     intro:
       - 'In de space staat ons eigen fornuis: er kan dus gekookt worden, meer dan frieten uit de plaatselijke frituur.'
-      - 'Onder de noemer Meme Kitchen proberen we wekelijks iets lekkers op tafel te toveren. Schrijf je in via de events pagina.'
       - 'Zelf iets koken of opwarmen? Er is een basis aan kookmateriaal aanwezig in de keuken.'
     takeout:
       - title: 'Frituur / snackbar'

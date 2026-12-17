@@ -132,9 +132,8 @@
 		<p>
 			Als je een laptop wil gebruiken kan je gebruik maken van onze WiFi netwerk. De naam en
 			wachtwoord voor de wifi vind je op het prikbord naast de ingang. Iets drinken is ook altijd
-			een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te verkrijgen.
-			Indien er een <a href="/locatie#food">meme-kitchen event</a> gepland is, kan je ook inschrijven
-			om mee te eten. In de keuken is het huiselijk en gezellig.
+			een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te verkrijgen. In
+			de keuken is het huiselijk en gezellig.
 		</p>
 		<p>
 			<em>
