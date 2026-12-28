@@ -43,7 +43,7 @@
 				'https://www.instagram.com/brixel/',
 				'https://mastodon.social/@brixel',
 				'https://x.com/hs_hasselt',
-				'https://www.youtube.com/@brixel3510',
+				'https://www.youtube.com/@hackerspace-brixel',
 				'https://github.com/Brixel',
 				'https://bsky.app/profile/brixel.be'
 			]

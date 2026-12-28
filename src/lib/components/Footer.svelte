@@ -4,7 +4,7 @@
 		{ href: 'https://www.instagram.com/brixel/', label: 'Instagram' },
 		{ href: 'https://mastodon.social/@brixel', label: 'Mastodon' },
 		{ href: 'https://x.com/hs_hasselt', label: 'X' },
-		{ href: 'https://www.youtube.com/@brixel3510', label: 'YouTube' },
+		{ href: 'https://www.youtube.com/@hackerspace-brixel', label: 'YouTube' },
 		{ href: 'https://github.com/Brixel', label: 'GitHub' },
 		{ href: 'https://bsky.app/profile/brixel.be', label: 'Bluesky' },
 		{ href: '/slack', label: 'Slack' }
