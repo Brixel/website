@@ -18,7 +18,7 @@ Hackerspace brixel is gelegen in [Spalbeek](https://nl.wikipedia.org/wiki/Spalbe
 Ons adres is:  
 Spalbeekstraat 34  
 3510 Spalbeek (Hasselt)  
-[Statuten van Brixel VZW](/statuten)  
+[Statuten van Brixel VZW](/statuten)
 
 Ondernemingsnummer (KBO): BE 0568.955.775
 

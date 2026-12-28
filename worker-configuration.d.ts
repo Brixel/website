@@ -3,7 +3,7 @@
 // Runtime types generated with workerd@1.20261201.1 2026-12-06 nodejs_als
 interface __BaseEnv_Env {
 	ASSETS: Fetcher;
-	PUBLIC_TURNSTILE_SITE_KEY: "0x4AAAAAAGzAIrGYwx6GHqEL";
+	PUBLIC_TURNSTILE_SITE_KEY: '0x4AAAAAAGzAIrGYwx6GHqEL';
 }
 declare namespace Cloudflare {
 	interface Env extends __BaseEnv_Env {}
@@ -13,29 +13,29 @@ type StringifyValues<EnvType extends Record<string, unknown>> = {
 	[Binding in keyof EnvType]: EnvType[Binding] extends string ? EnvType[Binding] : string;
 };
 declare namespace NodeJS {
-	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, "PUBLIC_TURNSTILE_SITE_KEY">> {}
+	interface ProcessEnv extends StringifyValues<Pick<Cloudflare.Env, 'PUBLIC_TURNSTILE_SITE_KEY'>> {}
 }
-declare module "*.txt" {
+declare module '*.txt' {
 	const value: string;
 	export default value;
 }
-declare module "*.html" {
+declare module '*.html' {
 	const value: string;
 	export default value;
 }
-declare module "*.sql" {
+declare module '*.sql' {
 	const value: string;
 	export default value;
 }
-declare module "*.bin" {
+declare module '*.bin' {
 	const value: ArrayBuffer;
 	export default value;
 }
-declare module "*.wasm" {
+declare module '*.wasm' {
 	const value: WebAssembly.Module;
 	export default value;
 }
-declare module "*.wasm?module" {
+declare module '*.wasm?module' {
 	const value: WebAssembly.Module;
 	export default value;
 }

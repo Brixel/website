@@ -1,9 +1,8 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
-
+@custom-variant dark (&:where(.dark, .dark *));
 /*
- * Brixel design language: clean makerspace base with terminal/retro-hacker
- * accents, light theme only.
+ * Brixel design language: clean makerspace base with terminal/retro-hacker accents
  */
 
 /* Raw palette. */
@@ -19,6 +18,20 @@
 	--brix-accent-contrast: #ffffff;
 	--brix-danger: #b3382f;
 	--brix-code-bg: #edede6;
+}
+/* Dark palette (activated by .dark on <html>). */
+.dark {
+	--brix-bg: #111311;
+	--brix-surface: #181b18;
+	--brix-surface-alt: #222622;
+	--brix-text: #eef0ec;
+	--brix-text-muted: #a3aba3;
+	--brix-border: #2e342e;
+	/* Brighter terminal green so it has strong contrast on dark surfaces. */
+	--brix-accent: #4ade80;
+	--brix-accent-contrast: #0b140e;
+	--brix-danger: #f87171;
+	--brix-code-bg: #1b201b;
 }
 
 /* Design tokens exposed to Tailwind. `inline` keeps the runtime-var reference. */

@@ -59,16 +59,11 @@
 		Hackerspace Hasselt · Spalbeek
 	</p>
 	<h1 class="mt-3 font-display text-4xl font-bold tracking-tight sm:text-5xl">
-		Brixel<span
-			class="animate-blink text-accent"
-			aria-hidden="true"
-		>
-			_
-		</span>
+		Brixel<span class="animate-blink text-accent" aria-hidden="true"> _ </span>
 	</h1>
 	<p class="mx-auto mt-4 max-w-2xl text-lg text-muted">
-		Een plek waar makers samenkomen: elektronica, 3D-printen, lasercutting, haken, coderen en
-		alles daartussen. Iedereen is welkom.
+		Een plek waar makers samenkomen: elektronica, 3D-printen, lasercutting, haken, coderen en alles
+		daartussen. Iedereen is welkom.
 	</p>
 	<div class="mt-6 flex flex-wrap items-center justify-center gap-3">
 		<StatusBadge />
@@ -118,7 +113,6 @@
 	</div>
 </section>
 
-
 <section class="mt-14" id="kom-kennis-maken">
 	<h2 class="font-mono text-xs tracking-widest text-muted uppercase">Kom kennis maken!</h2>
 	<div
@@ -132,8 +126,8 @@
 		<p>
 			Als je een laptop wil gebruiken kan je gebruik maken van onze WiFi netwerk. De naam en
 			wachtwoord voor de wifi vind je op het prikbord naast de ingang. Iets drinken is ook altijd
-			een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te verkrijgen. In
-			de keuken is het huiselijk en gezellig.
+			een mogelijkheid. Er is altijd wel een assortiment frisdranken, bier en chips te verkrijgen.
+			In de keuken is het huiselijk en gezellig.
 		</p>
 		<p>
 			<em>
@@ -233,9 +227,8 @@
 				</p>
 			</div>
 		</details>
-			</div>
+	</div>
 </section>
-
 
 <section class="mt-14">
 	<div class="flex items-baseline justify-between">

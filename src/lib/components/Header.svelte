@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { afterNavigate } from '$app/navigation';
 	import StatusBadge from './StatusBadge.svelte';
+	import { theme } from '#lib/theme.svelte';
+	import ThemeToggle from '#lib/components/ThemeToggle.svelte';
 
 	const nav = [
 		{ href: '/posts', label: 'Nieuws' },
@@ -43,13 +45,7 @@
 <header class="sticky top-0 z-20 border-b border-border bg-bg/90 backdrop-blur">
 	<div class="mx-auto flex h-16 max-w-5xl items-center gap-4 px-4">
 		<a href="/" class="flex items-center" aria-label="Brixel home">
-			<img
-				src="/logo-full.svg"
-				alt="Brixel"
-				class="h-8 w-auto"
-				width="600"
-				height="195"
-			/>
+			<img src={theme.isDark ? '/logo-full-dark.svg' : '/logo-full.svg'} alt="Brixel" class="h-8 w-auto" width="600" height="195" />
 		</a>
 
 		<nav class="ml-auto hidden items-center gap-1 md:flex" aria-label="Hoofdmenu">
@@ -100,6 +96,7 @@
 
 		<div class="ml-auto flex items-center gap-2 md:ml-2">
 			<StatusBadge />
+			<ThemeToggle />
 			<a
 				href="/zoek"
 				aria-label="Zoeken"
