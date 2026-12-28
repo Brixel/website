@@ -4,6 +4,18 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="text-scale" content="scale" />
+		<!-- anti-flash script for dark mode -->
+		<script>
+			(() => {
+				try {
+					const stored = localStorage.getItem('theme');
+					const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+					const isDark = stored === 'dark' || (!stored && prefersDark);
+					document.documentElement.classList.toggle('dark', isDark);
+					document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+				} catch {}
+			})();
+		</script>
 		%sveltekit.head%
 		<!-- Cloudflare Web Analytics (cookieless): uncomment and paste your token
 		     from the Cloudflare dashboard (Analytics & Logs > Web Analytics).
