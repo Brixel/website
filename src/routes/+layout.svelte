@@ -48,7 +48,7 @@
 
 <div class="flex min-h-screen flex-col bg-bg font-sans text-text">
 	<Header />
-	<main id="main" class="mx-auto w-full max-w-5xl flex-1 px-4 py-10">
+	<main id="main" class="mx-auto w-full max-w-5xl flex-1 px-4 py-10 wrap-break-word">
 		{@render children()}
 	</main>
 	<Footer />
