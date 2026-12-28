@@ -36,7 +36,7 @@ Naast de occasionele workshops die wel eens ad-hoc op een open avond gegeven wor
 
 #### Zelf iets organiseren bij Brixel?
 
-Als je zelf eens iets wil organiseren bij brixel, aarzel dan niet om contact op te nemen via  [info@brixel.be](mailto://info@brixel.be) met een beschrijving wat je wil gaan doen.
+Als je zelf eens iets wil organiseren bij brixel, aarzel dan niet om contact op te nemen via [info@brixel.be](mailto:info@brixel.be) met een beschrijving wat je wil gaan doen.
 
 We gaan dan samen bekijken of we dit kunnen organiseren.
 
