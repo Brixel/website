@@ -20,5 +20,11 @@
 		"vars": {
 			"PUBLIC_TURNSTILE_SITE_KEY": "0x4AAAAAAGzAIrGYwx6GHqEL"
 		}
+	},
+	"observability": {
+		"logs": {
+			"enabled": true,
+			"invocation_logs": true
+		}
 	}
 }
